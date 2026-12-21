@@ -1,0 +1,25 @@
+<div align="center">
+<a href="https://snowman64.itch.io/rollin-millie" target="_blank">
+  <img align="center" src="Repository/logo.png" alt="Rollin' Millie">
+</a>
+</div>
+<br>
+<a href="https://gamemaker.io"><img src="https://img.shields.io/badge/GameMaker-000?logo=gamemaker&logoColor=fff" height="28" alt="GameMaker"></a>
+<a href="https://manual.gamemaker.io/lts/en/GameMaker_Language.htm"><img src="https://img.shields.io/badge/GML-&logoColor=fff" height="28" alt="GML"></a>
+<a href="https://www.gnu.org/licenses/gpl-3.0.en.html"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" height="28" alt="GNU General Public License v3.0"></a>
+<br>
+
+### An isometric puzzle game, made with [GameMaker](https://gamemaker.io), for [Week Week Jam #3](https://itch.io/jam/week-week-jam-3).
+## About
+TBA
+## Compiling
+### GameMaker
+This game was made with [GameMaker](https://gamemaker.io), and must be installed in order to modify the game.
+
+The game's code uses [GML](https://manual.gamemaker.io/lts/en/GameMaker_Language.htm), GameMaker's scripting language.
+## Credits
+- [Snowman64](https://github.com/SnowmanSixtyFour) | <b>Creator</b> & Lead Programmer
+# Copyright
+Created by Snowman64 2026. Code is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
+
+GameMaker is owned by YoYo Games.
