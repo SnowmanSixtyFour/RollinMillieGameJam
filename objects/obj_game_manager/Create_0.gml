@@ -22,11 +22,15 @@ global.virtual =
 
 // Set Global Variables
 
+// Game Properties
 global.version = "0.1.0";
+global.debug = true;
 
+// Visuals
 global.font_height = 11;
 
 // Load Data
+
 load_options();
 load_file();
 

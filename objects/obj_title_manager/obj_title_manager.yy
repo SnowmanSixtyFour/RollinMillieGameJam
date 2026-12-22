@@ -11,8 +11,8 @@
   "name":"obj_title_manager",
   "overriddenProperties":[],
   "parent":{
-    "name":"Scenes",
-    "path":"folders/Objects/Scenes.yy",
+    "name":"Managers",
+    "path":"folders/Objects/Managers.yy",
   },
   "parentObjectId":null,
   "persistent":false,

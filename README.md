@@ -1,6 +1,6 @@
 <div align="center">
 <a href="https://snowman64.itch.io/rollin-millie" target="_blank">
-  <img align="center" src="Repository/logo.png" alt="Rollin' Millie">
+  <img align="center" src="Repository/Doc/logo.png" alt="Rollin' Millie">
 </a>
 </div>
 <br>
@@ -18,11 +18,13 @@ This game was made with [GameMaker](https://gamemaker.io), and must be installed
 
 The game's code uses [GML](https://manual.gamemaker.io/lts/en/GameMaker_Language.htm), GameMaker's scripting language.
 ## Downloads
-Download the 0.1.0 release of the game in [releases](https://github.com/SnowmanSixtyFour/GhostTowerGameJam/releases).
+Download the game jam release of the game in [releases](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/releases).
 
 Alternatively, download the game's latest release on [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 ## Credits
-- [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b> & Lead Programmer
+- [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b>, Programmer, Sprite Artist
+
+No AI was used in the making of this game.
 # Copyright
 Created by Snowman64 2026. Source code is free to use and edit under its [license](https://github.com/SnowmanSixtyFour/RollinMillieGameJam?tab=License-1-ov-file).
 
