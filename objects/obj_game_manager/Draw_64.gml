@@ -1,0 +1,1 @@
+if (global.show_fps) draw_text(text_padding, text_padding, "FPS: " + string(fps));

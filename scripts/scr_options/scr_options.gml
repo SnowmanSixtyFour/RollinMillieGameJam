@@ -1,0 +1,75 @@
+function save_options()
+{
+	if (variable_global_exists("width")) global.width = window_get_width();
+	else global.width = global.preset.width;
+	
+	if (variable_global_exists("height")) global.height = window_get_height();
+	else global.height = global.preset.height;
+	
+	global.fullscreen = window_get_fullscreen();
+	
+	if (!variable_global_exists("show_fps")) global.show_fps = global.preset.show_fps;
+	if (!variable_global_exists("pixel_smoothing")) global.pixel_smoothing = global.preset.pixel_smoothing;
+	
+	// Save to JSON File
+	var file = file_text_open_write(global.file.options);
+	
+	var struct =
+	{
+		Width: global.width,
+		Height: global.height,
+		Fullscreen: global.fullscreen,
+		ShowFPS: global.show_fps,
+		PixelSmoothing: global.pixel_smoothing
+	};
+	
+	var stringify = json_stringify(struct);
+	file_text_write_string(file, stringify);
+	
+	// Finish Writing
+	file_text_close(file);
+}
+
+function load_options()
+{
+	if (file_exists(global.file.options))
+	{
+		// Read File Data
+		var file = file_text_open_read(global.file.options);
+		var json = file_text_read_string(file);
+		var struct = json_parse(json);
+		
+		// Set Game Data to Options
+		try
+		{
+			global.width = struct.Width;
+			global.height = struct.Height;
+			global.fullscreen = struct.Fullscreen;
+			global.show_fps = struct.ShowFPS;
+			global.pixel_smoothing = struct.PixelSmoothing;
+			
+			window_set_fullscreen(global.fullscreen);
+		}
+		
+		// Invalid Options
+		catch (e)
+		{
+			show_debug_message(e);
+			
+			// Rewrite Options
+			save_options();
+		}
+		
+		// Finish Reading
+		file_text_close(file);
+	}
+	
+	// Create Options if does not exist
+	else
+	{
+		save_options();
+		
+		// Load New Options
+		load_options();
+	}
+}
