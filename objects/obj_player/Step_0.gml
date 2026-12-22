@@ -13,30 +13,30 @@ if (horizontal_movement != 0 or vertical_movement != 0)
 	// Up
 	if (vertical_movement < 0)
 	{
-		if (horizontal_movement != 0) sprite_index = spr_millie_walk_uphoriz
-		else sprite_index = spr_millie_walk_up;
+		if (horizontal_movement != 0) set_sprite(spr_millie_walk_uphoriz);
+		else set_sprite(spr_millie_walk_up);
 	}
 	
 	// Down
 	else if (vertical_movement > 0)
 	{
-		if (horizontal_movement != 0) sprite_index = spr_millie_walk_downhoriz;
-		else sprite_index = spr_millie_walk_down;
+		if (horizontal_movement != 0) set_sprite(spr_millie_walk_downhoriz);
+		else set_sprite(spr_millie_walk_down);
 	}
 	
 	// Horizontal
-	else if (horizontal_movement != 0) sprite_index = spr_millie_walk_horiz;
+	else if (horizontal_movement != 0) set_sprite(spr_millie_walk_horiz);
 	
 	// Mirror Sprite
-	if (horizontal_movement > 0) image_xscale = -1;
-	else image_xscale = 1;
+	if (horizontal_movement > 0) image_xscale = -1; // Right
+	else image_xscale = 1; // Left or Vertical
 }
 
 else
 {
-	if (sprite_index == spr_millie_walk_up) sprite_index = spr_millie_up;
-	if (sprite_index == spr_millie_walk_uphoriz) sprite_index = spr_millie_uphoriz;
-	if (sprite_index == spr_millie_walk_horiz) sprite_index = spr_millie_horiz;
-	if (sprite_index == spr_millie_walk_downhoriz) sprite_index = spr_millie_downhoriz;
-	if (sprite_index == spr_millie_walk_down) sprite_index = spr_millie_down;
+	if (sprite_index == spr_millie_walk_up) set_sprite(spr_millie_up);
+	else if (sprite_index == spr_millie_walk_uphoriz) set_sprite(spr_millie_uphoriz);
+	else if (sprite_index == spr_millie_walk_horiz) set_sprite(spr_millie_horiz);
+	else if (sprite_index == spr_millie_walk_downhoriz) set_sprite(spr_millie_downhoriz);
+	else if (sprite_index == spr_millie_walk_down) set_sprite(spr_millie_down); 
 }
