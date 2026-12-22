@@ -43,5 +43,5 @@ surface_resize(application_surface, global.virtual.width, global.virtual.height)
 // Set Variables
 global.default_padding = 1;
 
-// Go to Title
-room_goto(rm_title);
+// Go to Watermark
+room_goto(rm_watermark);
