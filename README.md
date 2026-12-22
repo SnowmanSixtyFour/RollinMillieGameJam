@@ -17,6 +17,10 @@ TBA
 This game was made with [GameMaker](https://gamemaker.io), and must be installed in order to modify the game.
 
 The game's code uses [GML](https://manual.gamemaker.io/lts/en/GameMaker_Language.htm), GameMaker's scripting language.
+## Downloads
+Download the 0.1.0 release of the game in [releases](https://github.com/SnowmanSixtyFour/GhostTowerGameJam/releases).
+
+Alternatively, download the game's latest release on [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 ## Credits
 - [Snowman64](https://github.com/SnowmanSixtyFour) | <b>Creator</b> & Lead Programmer
 # Copyright

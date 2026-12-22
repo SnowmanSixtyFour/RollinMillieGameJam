@@ -9,7 +9,6 @@ function save_options()
 	global.fullscreen = window_get_fullscreen();
 	
 	if (!variable_global_exists("show_fps")) global.show_fps = global.preset.show_fps;
-	if (!variable_global_exists("pixel_smoothing")) global.pixel_smoothing = global.preset.pixel_smoothing;
 	
 	// Save to JSON File
 	var file = file_text_open_write(global.file.options);
@@ -19,8 +18,7 @@ function save_options()
 		Width: global.width,
 		Height: global.height,
 		Fullscreen: global.fullscreen,
-		ShowFPS: global.show_fps,
-		PixelSmoothing: global.pixel_smoothing
+		ShowFPS: global.show_fps
 	};
 	
 	var stringify = json_stringify(struct);
@@ -46,7 +44,6 @@ function load_options()
 			global.height = struct.Height;
 			global.fullscreen = struct.Fullscreen;
 			global.show_fps = struct.ShowFPS;
-			global.pixel_smoothing = struct.PixelSmoothing;
 			
 			window_set_fullscreen(global.fullscreen);
 		}

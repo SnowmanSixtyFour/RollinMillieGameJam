@@ -1,1 +1,1 @@
-if (global.show_fps) draw_text(text_padding, text_padding, "FPS: " + string(fps));
+if (global.show_fps) draw_text(global.default_padding, global.default_padding, "FPS: " + string(fps));

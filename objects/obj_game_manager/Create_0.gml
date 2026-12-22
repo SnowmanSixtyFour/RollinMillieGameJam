@@ -11,10 +11,20 @@ global.preset =
 	// Options
 	width: 768,
 	height: 432,
-	show_fps: true,
-	pixel_smoothing: true,
+	show_fps: false,
 };
 
+global.virtual =
+{
+	width: 256,
+	height: 144,
+};
+
+// Set Global Variables
+
+global.version = "0.1.0";
+
+global.font_height = 11;
 
 // Load Data
 load_options();
@@ -24,15 +34,14 @@ load_file();
 window_set_size(global.width, global.height);
 window_center();
 
-if (global.pixel_smoothing) surface_resize(application_surface, 768, 432);
-else surface_resize(application_surface, 256, 144);
-
 // Load Assets
 fnt_press_start = font_add_sprite_ext(spr_font_press_start, " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]", true, 0);
 draw_set_font(fnt_press_start);
 
+surface_resize(application_surface, global.virtual.width, global.virtual.height);
+
 // Set Variables
-text_padding = 4;
+global.default_padding = 1;
 
 // Go to Title
 room_goto(rm_title);
