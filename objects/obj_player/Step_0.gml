@@ -1,34 +1,34 @@
 // Move Player
 
-var horizontal_movement = keyboard_check(ord("D")) - keyboard_check(ord("A"));
-var vertical_movement = keyboard_check(ord("S")) - keyboard_check(ord("W"));
+var horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
+var vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
 
-// move_and_collide(horizontal_movement * move_speed, vertical_movement * move_speed, tilemap);
-move_and_collide(horizontal_movement * move_speed, vertical_movement * move_speed, all);
+// move_and_collide(horiz_move * move_speed, vert_move * move_speed, tilemap);
+move_and_collide(horiz_move * move_speed, vert_move * move_speed, all);
 
 // Animate Player
 
-if (horizontal_movement != 0 or vertical_movement != 0)
+if (horiz_move != 0 or vert_move != 0)
 {
 	// Up
-	if (vertical_movement < 0)
+	if (vert_move < 0)
 	{
-		if (horizontal_movement != 0) set_sprite(spr_millie_walk_uphoriz);
+		if (horiz_move != 0) set_sprite(spr_millie_walk_uphoriz);
 		else set_sprite(spr_millie_walk_up);
 	}
 	
 	// Down
-	else if (vertical_movement > 0)
+	else if (vert_move > 0)
 	{
-		if (horizontal_movement != 0) set_sprite(spr_millie_walk_downhoriz);
+		if (horiz_move != 0) set_sprite(spr_millie_walk_downhoriz);
 		else set_sprite(spr_millie_walk_down);
 	}
 	
 	// Horizontal
-	else if (horizontal_movement != 0) set_sprite(spr_millie_walk_horiz);
+	else if (horiz_move != 0) set_sprite(spr_millie_walk_horiz);
 	
 	// Mirror Sprite
-	if (horizontal_movement > 0) image_xscale = -1; // Right
+	if (horiz_move > 0) image_xscale = -1; // Right
 	else image_xscale = 1; // Left or Vertical
 }
 
@@ -39,4 +39,18 @@ else
 	else if (sprite_index == spr_millie_walk_horiz) set_sprite(spr_millie_horiz);
 	else if (sprite_index == spr_millie_walk_downhoriz) set_sprite(spr_millie_downhoriz);
 	else if (sprite_index == spr_millie_walk_down) set_sprite(spr_millie_down); 
+}
+
+// Camera Movement
+
+if (follow_player)
+{
+	var new_cam_x = x - (global.virtual.width / 2);
+	var new_cam_y = y - (global.virtual.height / 2);
+	
+	// Prevent camera from leaving room
+	new_cam_x = clamp(new_cam_x, 0, room_width - global.virtual.width);
+	new_cam_y = clamp(new_cam_y, 0, room_height - global.virtual.height);
+	
+	camera_set_view_pos(player_camera, new_cam_x, new_cam_y);
 }

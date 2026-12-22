@@ -14,6 +14,19 @@ global.preset =
 	show_fps: false,
 };
 
+global.keybinds =
+{
+	up: vk_up,
+	down: vk_down,
+	left: vk_left,
+	right: vk_right,
+	
+	up_alt: "W",
+	down_alt: "S",
+	left_alt: "A",
+	right_alt: "D",
+};
+
 global.virtual =
 {
 	width: 256,

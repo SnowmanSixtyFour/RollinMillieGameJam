@@ -18,7 +18,12 @@ function save_options()
 		Width: global.width,
 		Height: global.height,
 		Fullscreen: global.fullscreen,
-		ShowFPS: global.show_fps
+		ShowFPS: global.show_fps,
+		
+		KeyUp: global.keybinds.up,
+		KeyDown: global.keybinds.down,
+		KeyLeft: global.keybinds.left,
+		KeyRight: global.keybinds.right,
 	};
 	
 	var stringify = json_stringify(struct);
@@ -44,6 +49,11 @@ function load_options()
 			global.height = struct.Height;
 			global.fullscreen = struct.Fullscreen;
 			global.show_fps = struct.ShowFPS;
+			
+			global.keybinds.up = struct.KeyUp;
+			global.keybinds.down = struct.KeyDown;
+			global.keybinds.left = struct.KeyLeft;
+			global.keybinds.right = struct.KeyRight;
 			
 			window_set_fullscreen(global.fullscreen);
 		}
