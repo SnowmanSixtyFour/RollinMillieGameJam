@@ -22,8 +22,8 @@ Download the 0.1.0 release of the game in [releases](https://github.com/SnowmanS
 
 Alternatively, download the game's latest release on [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 ## Credits
-- [Snowman64](https://github.com/SnowmanSixtyFour) | <b>Creator</b> & Lead Programmer
+- [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b> & Lead Programmer
 # Copyright
-Created by Snowman64 2026. Code is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
+Created by Snowman64 2026. Source code is free to use and edit under its [license](https://github.com/SnowmanSixtyFour/RollinMillieGameJam?tab=License-1-ov-file).
 
 GameMaker is owned by YoYo Games.
