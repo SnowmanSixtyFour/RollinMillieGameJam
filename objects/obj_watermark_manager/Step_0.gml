@@ -22,3 +22,9 @@ if (fade_out_complete)
 		room_goto(rm_title);
 	}
 }
+
+// Skip Watermark
+if (keyboard_check_pressed(global.keybinds.confirm))
+{
+	room_goto(rm_title);
+}

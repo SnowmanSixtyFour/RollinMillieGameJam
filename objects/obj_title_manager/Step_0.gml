@@ -18,3 +18,9 @@ if (press_start_timer >= (press_start_countdown * 2))
 	
 	press_start_visible = true;
 }
+
+// Go to Level
+if (keyboard_check_pressed(global.keybinds.confirm))
+{
+	room_goto(rm_lvl_winter);
+}

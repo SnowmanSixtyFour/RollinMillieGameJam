@@ -24,6 +24,7 @@ function save_options()
 		KeyDown: global.keybinds.down,
 		KeyLeft: global.keybinds.left,
 		KeyRight: global.keybinds.right,
+		KeyConfirm: global.keybinds.confirm,
 	};
 	
 	var stringify = json_stringify(struct);
@@ -37,14 +38,14 @@ function load_options()
 {
 	if (file_exists(global.file.options))
 	{
-		// Read File Data
-		var file = file_text_open_read(global.file.options);
-		var json = file_text_read_string(file);
-		var struct = json_parse(json);
-		
 		// Set Game Data to Options
 		try
 		{
+			// Read File Data
+			var file = file_text_open_read(global.file.options);
+			var json = file_text_read_string(file);
+			var struct = json_parse(json);
+			
 			global.width = struct.Width;
 			global.height = struct.Height;
 			global.fullscreen = struct.Fullscreen;
@@ -54,6 +55,7 @@ function load_options()
 			global.keybinds.down = struct.KeyDown;
 			global.keybinds.left = struct.KeyLeft;
 			global.keybinds.right = struct.KeyRight;
+			global.keybinds.confirm = struct.KeyConfirm;
 			
 			window_set_fullscreen(global.fullscreen);
 		}
@@ -64,6 +66,7 @@ function load_options()
 			show_debug_message(e);
 			
 			// Rewrite Options
+			file_delete(global.file.options);
 			save_options();
 		}
 		

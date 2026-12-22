@@ -20,11 +20,7 @@ global.keybinds =
 	down: vk_down,
 	left: vk_left,
 	right: vk_right,
-	
-	up_alt: "W",
-	down_alt: "S",
-	left_alt: "A",
-	right_alt: "D",
+	confirm: vk_enter,
 };
 
 global.virtual =
