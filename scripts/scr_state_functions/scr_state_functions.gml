@@ -1,3 +1,8 @@
+function restart_game()
+{
+	global.presents = 0;
+}
+
 function set_fullscreen(fullscreen)
 {
 	window_set_fullscreen(fullscreen);

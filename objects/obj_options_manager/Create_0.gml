@@ -2,8 +2,10 @@
 
 bg_colour = #5501AB;
 
+// BG
+
 bg_position = 0;
-bg_move_speed = 0.05;
+bg_move_speed = 0.25;
 
 // Text
 
@@ -17,7 +19,7 @@ disabled = "OFF";
 selected_button = 0;
 max_buttons = 3;
 
-selection_padding = 10;
+selection_padding = 12;
 
 options_pos = 32;
 option_padding = 16;

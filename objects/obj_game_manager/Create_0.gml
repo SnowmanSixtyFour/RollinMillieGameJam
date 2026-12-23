@@ -55,8 +55,10 @@ global.debug = true;
 // Flags for events
 global.hd_music_toggled = false;
 
-// Load Data
+// Game Data
+restart_game();
 
+// Load Data
 load_options();
 load_file();
 
