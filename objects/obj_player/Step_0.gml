@@ -11,8 +11,14 @@ if (!grabbed_present)
 
 // Animate Player
 
+// Grabbed Present
+if (grabbed_present)
+{
+	set_sprite(spr_millie_collect);
+}
+
 // Movement
-if (!grabbed_present)
+else
 {
 	if (horiz_move != 0 or vert_move != 0)
 	{
@@ -46,12 +52,6 @@ if (!grabbed_present)
 		else if (sprite_index == spr_millie_walk_downhoriz) set_sprite(spr_millie_downhoriz);
 		else if (sprite_index == spr_millie_walk_down) set_sprite(spr_millie_down); 
 	}
-}
-
-// Grabbed Present
-else
-{
-	set_sprite(spr_millie_collect);
 }
 
 // Camera Movement
