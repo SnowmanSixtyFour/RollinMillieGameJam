@@ -1,0 +1,1 @@
+collision_tilemap = layer_get_id("Tiles_Col");

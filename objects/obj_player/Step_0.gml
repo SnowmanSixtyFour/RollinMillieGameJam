@@ -6,7 +6,16 @@ var vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.key
 // If can move
 if (!grabbed_present)
 {
-	move_and_collide(horiz_move * move_speed, vert_move * move_speed, tilemap);
+	move_and_collide(
+		horiz_move * move_speed,
+		vert_move * move_speed,
+		collision_tilemap,
+		undefined,
+		undefined,
+		undefined,
+		move_speed,
+		move_speed
+	);
 }
 
 // Animate Player

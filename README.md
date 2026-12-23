@@ -11,7 +11,7 @@
 
 ### An isometric puzzle game, made with [GameMaker](https://gamemaker.io), for [Week Week Jam #3](https://itch.io/jam/week-week-jam-3).
 
-<a><img align="center" src="Repository/Doc/media.png" alt="Media"></a>
+<div align="center"><a href="https://github.com/SnowmanSixtyFour/RollinMillieGameJam"><img src="Repository/Doc/media.png" alt="Media"></a></div>
 ## About
 TBA
 ## Compiling
