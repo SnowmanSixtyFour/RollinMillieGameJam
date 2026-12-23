@@ -4,6 +4,9 @@ background_position += background_move_speed;
 // Rotate Circle
 circle_rotation += circle_rotation_speed;
 
+// Play Music
+play_music(mus_title);
+
 // Press Start Timer
 press_start_timer++;
 
@@ -22,5 +25,7 @@ if (press_start_timer >= (press_start_countdown * 2))
 // Go to Level
 if (keyboard_check_pressed(global.keybinds.confirm))
 {
-	room_goto(rm_lvl_winter);
+	audio_stop_sound(mus_title);
+	
+	room_goto(rm_lvl_test);
 }

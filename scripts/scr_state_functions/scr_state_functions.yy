@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_state_functions",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_state_functions",
+  "parent":{
+    "name":"State",
+    "path":"folders/Scripts/State.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

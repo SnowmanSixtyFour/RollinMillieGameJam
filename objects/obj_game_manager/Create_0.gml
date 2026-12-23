@@ -1,3 +1,16 @@
+/*
+Rollin' Millie
+
+Created by Snowman64
+Music by River347
+
+Made for Week Week Jam #3
+https://itch.io/jam/week-week-jam-3
+
+Assets Used
+Key Value to String - u/thatsmytrunks
+*/
+
 // Set Groups
 
 global.file =

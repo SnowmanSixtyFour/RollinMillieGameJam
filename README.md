@@ -23,6 +23,7 @@ Download the game jam release of the game in [releases](https://github.com/Snowm
 Alternatively, download the game's latest release on [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 ## Credits
 - [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b>, Programmer, Sprite Artist
+- [River347](https://river347.bandcamp.com/) - Musician
 
 No AI was used in the making of this game.
 # Copyright
