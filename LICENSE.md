@@ -2,6 +2,8 @@
 
 The source code of Rollin' Millie's game jam release is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
+All non-code assets, such as art and music, are owned by their respective creators.
+
 [GameMaker](https://gamemaker.io) is copyright [YoYo Games](https://yoyogames.com). Its terms, policies, and agreements can be found under its [legal documents](https://gamemaker.io/en/legal).
 
 ## GNU General Public License v3.0

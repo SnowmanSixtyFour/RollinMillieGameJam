@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"mus_title",
   "parent":{
-    "name":"Music",
-    "path":"folders/Music.yy",
+    "name":"Base",
+    "path":"folders/Music/Base.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

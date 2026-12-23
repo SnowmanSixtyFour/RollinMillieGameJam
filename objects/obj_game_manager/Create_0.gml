@@ -25,6 +25,7 @@ global.preset =
 	width: 768,
 	height: 432,
 	show_fps: false,
+	hd_music: false,
 };
 
 global.keybinds =
@@ -34,6 +35,8 @@ global.keybinds =
 	left: vk_left,
 	right: vk_right,
 	confirm: vk_enter,
+	jump: ord("Z"),
+	run: ord("X"),
 };
 
 global.virtual =
