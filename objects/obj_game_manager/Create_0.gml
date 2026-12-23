@@ -67,8 +67,9 @@ window_set_size(global.width, global.height);
 window_center();
 
 // Load Assets
-fnt_press_start = font_add_sprite_ext(spr_font_press_start, " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]", true, 0);
-fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]", true, 0);
+var alphabet = " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]";
+fnt_press_start = font_add_sprite_ext(spr_font_press_start, alphabet, true, 0);
+fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, true, 0);
 draw_set_font(fnt_press_start);
 
 surface_resize(application_surface, global.virtual.width, global.virtual.height);
