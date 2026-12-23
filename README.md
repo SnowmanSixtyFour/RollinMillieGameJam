@@ -10,6 +10,8 @@
 <br>
 
 ### An isometric puzzle game, made with [GameMaker](https://gamemaker.io), for [Week Week Jam #3](https://itch.io/jam/week-week-jam-3).
+
+<a><img align="center" src="Repository/Doc/media.png" alt="Media"></a>
 ## About
 TBA
 ## Compiling

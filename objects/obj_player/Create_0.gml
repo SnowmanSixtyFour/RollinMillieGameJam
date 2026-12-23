@@ -37,7 +37,7 @@ view_camera[player_viewport] = player_camera;
 
 view_enabled = true;
 
-// tilemap = layer_tilemap_get_id("Tiles_Col");
+tilemap = layer_tilemap_get_id("Tiles_Level");
 
 // Functions
 

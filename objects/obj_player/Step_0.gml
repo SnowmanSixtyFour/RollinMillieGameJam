@@ -3,10 +3,10 @@
 var horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
 var vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
 
+// If can move
 if (!grabbed_present)
 {
-	// move_and_collide(horiz_move * move_speed, vert_move * move_speed, tilemap);
-	move_and_collide(horiz_move * move_speed, vert_move * move_speed, all);
+	move_and_collide(horiz_move * move_speed, vert_move * move_speed, tilemap);
 }
 
 // Animate Player
