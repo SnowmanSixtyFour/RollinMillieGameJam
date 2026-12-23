@@ -35,6 +35,7 @@ global.keybinds =
 	left: vk_left,
 	right: vk_right,
 	confirm: vk_enter,
+	cancel: vk_escape,
 	jump: ord("Z"),
 	run: ord("X"),
 };
@@ -51,8 +52,8 @@ global.virtual =
 global.version = "0.1.0";
 global.debug = true;
 
-// Visuals
-global.font_height = 11;
+// Flags for events
+global.hd_music_toggled = false;
 
 // Load Data
 

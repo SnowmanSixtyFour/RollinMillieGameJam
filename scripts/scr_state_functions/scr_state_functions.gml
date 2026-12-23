@@ -1,3 +1,8 @@
+function set_fullscreen(fullscreen)
+{
+	window_set_fullscreen(fullscreen);
+}
+
 function play_music(music, priority = 1, loop = false)
 {
 	if (!audio_is_playing(music))

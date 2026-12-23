@@ -28,6 +28,7 @@ function save_options()
 		KeyLeft: global.keybinds.left,
 		KeyRight: global.keybinds.right,
 		KeyConfirm: global.keybinds.confirm,
+		KeyCancel: global.keybinds.cancel,
 		KeyJump: global.keybinds.jump,
 		KeyRun: global.keybinds.run,
 	};
@@ -62,10 +63,11 @@ function load_options()
 			global.keybinds.left = struct.KeyLeft;
 			global.keybinds.right = struct.KeyRight;
 			global.keybinds.confirm = struct.KeyConfirm;
+			global.keybinds.cancel = struct.KeyCancel;
 			global.keybinds.jump = struct.KeyJump;
 			global.keybinds.run = struct.KeyRun;
 			
-			window_set_fullscreen(global.fullscreen);
+			set_fullscreen(global.fullscreen);
 			
 			// Finish Reading
 			file_text_close(file);
