@@ -1,1 +1,6 @@
-if (global.show_fps) draw_text(global.default_padding, global.default_padding, "FPS: " + string(fps));
+if (global.show_fps)
+{
+	draw_set_font(fnt_vcr_osd_mono);
+	draw_text(3, 1, "FPS: " + string(fps));
+	draw_set_font(fnt_press_start);
+}

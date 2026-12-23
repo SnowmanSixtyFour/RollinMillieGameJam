@@ -17,7 +17,7 @@ max_buttons = 2;
 selecting = false;
 
 // Positions
-bottom_of_screen = (global.virtual.height - 11 - global.default_padding);
+bottom_of_screen = (global.virtual.height - 12);
 
 // Timers
 press_start_timer = 0;

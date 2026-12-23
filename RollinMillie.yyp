@@ -71,6 +71,7 @@
     {"id":{"name":"sfx_grab_present","path":"sounds/sfx_grab_present/sfx_grab_present.yy",},},
     {"id":{"name":"sfx_watermark","path":"sounds/sfx_watermark/sfx_watermark.yy",},},
     {"id":{"name":"spr_font_press_start","path":"sprites/spr_font_press_start/spr_font_press_start.yy",},},
+    {"id":{"name":"spr_font_vcr_osd_mono","path":"sprites/spr_font_vcr_osd_mono/spr_font_vcr_osd_mono.yy",},},
     {"id":{"name":"spr_item_present","path":"sprites/spr_item_present/spr_item_present.yy",},},
     {"id":{"name":"spr_jam_watermark_fade_in","path":"sprites/spr_jam_watermark_fade_in/spr_jam_watermark_fade_in.yy",},},
     {"id":{"name":"spr_jam_watermark_fade_out","path":"sprites/spr_jam_watermark_fade_out/spr_jam_watermark_fade_out.yy",},},

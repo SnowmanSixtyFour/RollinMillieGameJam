@@ -68,12 +68,10 @@ window_center();
 
 // Load Assets
 fnt_press_start = font_add_sprite_ext(spr_font_press_start, " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]", true, 0);
+fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]", true, 0);
 draw_set_font(fnt_press_start);
 
 surface_resize(application_surface, global.virtual.width, global.virtual.height);
-
-// Set Variables
-global.default_padding = 1;
 
 // Go to Watermark
 room_goto(rm_watermark);

@@ -10,7 +10,7 @@ draw_sprite(spr_logo, image_index, 52, 12);
 
 if (!selecting)
 {
-	draw_text(global.default_padding, bottom_of_screen, string(global.version));
+	draw_text(1, bottom_of_screen, string(global.version));
 	
 	draw_set_halign(fa_right);
 	draw_text(global.virtual.width - 1, bottom_of_screen - 15, "SNOWMAN64 2026\nMusic by RIVER347");
