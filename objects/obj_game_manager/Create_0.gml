@@ -60,6 +60,7 @@ global.score = 0;
 global.coin_score = 5;
 
 global.max_stamina = 100;
+global.max_score = 9999;
 
 // Game data
 restart_game();

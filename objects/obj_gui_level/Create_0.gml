@@ -1,3 +1,8 @@
+// Text
+
+score_digits = 4;
+display_score = "";
+
 // Sprites
 
 // Present Counter

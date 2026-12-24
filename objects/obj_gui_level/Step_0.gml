@@ -1,3 +1,8 @@
+// Score Number
+
+display_score =
+string_repeat("0", max(0, score_digits - string_length(string(global.score)))) + string(global.score);
+
 // Stamina Bar Width
 
 new_width = (bar_width * global.stamina) / global.max_stamina;

@@ -1,6 +1,6 @@
 // Score
 draw_set_halign(fa_center);
-draw_text((global.virtual.width / 2), 4, global.score);
+draw_text((global.virtual.width / 2), 2, display_score);
 draw_set_halign(fa_left);
 
 // Present Counter
