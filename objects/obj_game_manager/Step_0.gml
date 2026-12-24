@@ -1,3 +1,9 @@
+// Debug Toggle
+if (keyboard_check_pressed(vk_f3))
+{
+	global.debug = !global.debug;
+}
+
 // HD Music Toggle
 if (global.hd_music_toggled)
 {

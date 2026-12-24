@@ -8,7 +8,10 @@ run_anim_speed = 13;
 move_speed = walk_speed;
 anim_speed = walk_anim_speed;
 
-present_y = -20;
+stamina_to_remove = 0.5;
+stamina_to_replenish = 0.35;
+
+global.stamina = global.max_stamina;
 
 // Sprite Variables
 x_scale = 1;
@@ -32,6 +35,7 @@ follow_player = true;
 // Animations
 
 grabbed_present = false;
+present_y = -20;
 
 grabbed_present_timer = 0;
 grabbed_present_max_time = 30; // How long to hold up present
@@ -51,4 +55,36 @@ function set_sprite(sprite_name)
 {
 	sprite_index = sprite_name;
 	sprite_set_speed(sprite_index, anim_speed, spritespeed_framespersecond);
+}
+
+function set_walking()
+{
+	move_speed = walk_speed;
+	anim_speed = walk_anim_speed;
+}
+
+function set_running()
+{
+	move_speed = run_speed;
+	anim_speed = run_anim_speed;
+}
+
+function max_out_stamina()
+{
+	global.stamina = global.max_stamina;
+}
+
+function deplete_stamina()
+{
+	new_stamina = global.stamina - stamina_to_remove;
+	
+	if (new_stamina >= 0) global.stamina = new_stamina;
+	else if (new_stamina < 1) global.stamina = 0;
+}
+
+function recover_stamina()
+{
+	new_stamina = global.stamina + stamina_to_replenish;
+	
+	if (new_stamina <= global.max_stamina) global.stamina = new_stamina;
 }

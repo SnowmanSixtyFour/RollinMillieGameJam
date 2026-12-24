@@ -13,15 +13,31 @@ var collisions =
 ];
 
 // Run
-if (keyboard_check(global.keybinds.run))
+if (global.stamina > 0)
 {
-	move_speed = run_speed;
-	anim_speed = run_anim_speed;
+	if (horiz_move != 0 or vert_move != 0)
+	{
+		if (keyboard_check(global.keybinds.run))
+		{
+			set_running();
+		
+			deplete_stamina();
+		}
+		else
+		{
+			set_walking();
+		}
+	}
 }
 else
 {
-	move_speed = walk_speed;
-	anim_speed = walk_anim_speed;
+	set_walking();
+}
+
+// Recover stamina if not moving
+if (!(horiz_move != 0 or vert_move != 0))
+{
+	recover_stamina();
 }
 
 // If can move
@@ -37,6 +53,12 @@ if (!grabbed_present)
 		move_speed,
 		move_speed
 	);
+}
+
+// Grabbed Present
+else
+{
+	max_out_stamina()
 }
 
 // Animate Player

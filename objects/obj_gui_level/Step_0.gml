@@ -1,0 +1,23 @@
+// Stamina Bar Width
+
+new_width = (bar_width * global.stamina) / global.max_stamina;
+
+// Stamina Bar Colours
+
+// Under three quarters
+if (global.stamina <= (global.max_stamina / 3))
+{
+	bar_stamina_colour = stamina_red;
+}
+
+// Under half
+else if (global.stamina <= (global.max_stamina / 2))
+{
+	bar_stamina_colour = stamina_yellow;
+}
+
+// Above half
+else
+{
+	bar_stamina_colour = stamina_green;
+}
