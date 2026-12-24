@@ -9,8 +9,8 @@
   "name":"obj_item_present",
   "overriddenProperties":[],
   "parent":{
-    "name":"Items",
-    "path":"folders/Objects/Level/Items.yy",
+    "name":"Objects",
+    "path":"folders/Objects/Level/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

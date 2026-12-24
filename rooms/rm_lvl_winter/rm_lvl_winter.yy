@@ -16,6 +16,7 @@
     {"name":"inst_3AB54D5","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
     {"name":"inst_1F2F3EA6","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
     {"name":"inst_47A98AFB","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
+    {"name":"inst_67FA3BE7","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -30,6 +31,7 @@
         {"$GMRInstance":"v4","%Name":"inst_3AB54D5","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3AB54D5","objectId":{"name":"obj_item_present","path":"objects/obj_item_present/obj_item_present.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":352.0,"y":80.0,},
         {"$GMRInstance":"v4","%Name":"inst_1F2F3EA6","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1F2F3EA6","objectId":{"name":"obj_item_present","path":"objects/obj_item_present/obj_item_present.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":80.0,"y":528.0,},
         {"$GMRInstance":"v4","%Name":"inst_47A98AFB","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_47A98AFB","objectId":{"name":"obj_gui_level","path":"objects/obj_gui_level/obj_gui_level.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":48.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_67FA3BE7","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_67FA3BE7","objectId":{"name":"obj_christmas_tree","path":"objects/obj_christmas_tree/obj_christmas_tree.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":448.0,"y":448.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":true,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Col","depth":5,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Col","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":46,"SerialiseWidth":56,"TileCompressedData":[
           -186,-2147483648,-5,2,-5,-2147483648,-2,2,-43,-2147483648,1,3,-5,-2147483648,1,5,-3,-2147483648,4,3,

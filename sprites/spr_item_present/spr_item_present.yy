@@ -26,8 +26,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Items",
-    "path":"folders/Sprites/Levels/Items.yy",
+    "name":"Objects",
+    "path":"folders/Sprites/Levels/Objects.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
