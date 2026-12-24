@@ -1,5 +1,8 @@
 function restart_game()
 {
+	global.score = 0;
+	
+	global.stamina = global.max_stamina;
 	global.presents = 0;
 }
 

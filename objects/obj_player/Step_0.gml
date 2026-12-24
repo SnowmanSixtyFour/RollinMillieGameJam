@@ -9,7 +9,7 @@ var collisions =
 	collision_tilemap,
 	
 	// Objects
-	obj_christmas_tree
+	obJ_tree
 ];
 
 // Run
@@ -141,6 +141,14 @@ if (grabbed_present)
 if (place_meeting(x, y, obj_item_present))
 {
 	global.presents++;
+	add_to_score(100);
 	
 	grabbed_present = true;
+}
+
+if (place_meeting(x, y, obj_item_coin))
+{
+	add_to_score(global.coin_score);
+	
+	buff_stamina();
 }

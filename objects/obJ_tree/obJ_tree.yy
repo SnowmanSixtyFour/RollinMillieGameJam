@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_christmas_tree",
+  "%Name":"obJ_tree",
   "eventList":[],
   "managed":true,
-  "name":"obj_christmas_tree",
+  "name":"obJ_tree",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_christmas_tree",
-    "path":"sprites/spr_christmas_tree/spr_christmas_tree.yy",
+    "name":"spr_tree",
+    "path":"sprites/spr_tree/spr_tree.yy",
   },
   "spriteMaskId":null,
   "visible":true,

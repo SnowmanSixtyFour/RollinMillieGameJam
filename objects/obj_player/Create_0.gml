@@ -8,8 +8,9 @@ run_anim_speed = 13;
 move_speed = walk_speed;
 anim_speed = walk_anim_speed;
 
-stamina_to_remove = 0.5;
-stamina_to_replenish = 0.35;
+stamina_to_remove = 0.5; // Stamina to lose while sprinting
+stamina_to_replenish = 0.35; // Stamina recovery while not moving
+stamina_buff = 6; // Stamina to add when grabbing coin
 
 global.stamina = global.max_stamina;
 
@@ -87,4 +88,12 @@ function recover_stamina()
 	new_stamina = global.stamina + stamina_to_replenish;
 	
 	if (new_stamina <= global.max_stamina) global.stamina = new_stamina;
+}
+
+function buff_stamina()
+{
+	new_stamina = global.stamina + stamina_buff;
+	
+	if (new_stamina <= global.max_stamina) global.stamina = new_stamina;
+	else global.stamina = global.max_stamina;
 }
