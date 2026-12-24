@@ -23,8 +23,14 @@ x = 47;
 y = 56;
 
 // Functions
+
 function set_sprite(sprite_name)
 {
 	sprite_index = sprite_name;
 	sprite_set_speed(sprite_index, anim_speed, spritespeed_framespersecond);
+}
+
+function end_watermark()
+{
+	room_goto(rm_title);
 }

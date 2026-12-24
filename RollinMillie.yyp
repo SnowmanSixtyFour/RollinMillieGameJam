@@ -55,6 +55,7 @@
   "name":"RollinMillie",
   "resources":[
     {"id":{"name":"obj_christmas_tree","path":"objects/obj_christmas_tree/obj_christmas_tree.yy",},},
+    {"id":{"name":"obj_credits_manager","path":"objects/obj_credits_manager/obj_credits_manager.yy",},},
     {"id":{"name":"obj_game_manager","path":"objects/obj_game_manager/obj_game_manager.yy",},},
     {"id":{"name":"obj_gui_level","path":"objects/obj_gui_level/obj_gui_level.yy",},},
     {"id":{"name":"obj_item_present","path":"objects/obj_item_present/obj_item_present.yy",},},
@@ -65,6 +66,7 @@
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_title_manager","path":"objects/obj_title_manager/obj_title_manager.yy",},},
     {"id":{"name":"obj_watermark_manager","path":"objects/obj_watermark_manager/obj_watermark_manager.yy",},},
+    {"id":{"name":"rm_credits","path":"rooms/rm_credits/rm_credits.yy",},},
     {"id":{"name":"rm_initialize","path":"rooms/rm_initialize/rm_initialize.yy",},},
     {"id":{"name":"rm_lvl_winter","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},},
     {"id":{"name":"rm_options","path":"rooms/rm_options/rm_options.yy",},},
@@ -122,6 +124,7 @@
     {"roomId":{"name":"rm_title","path":"rooms/rm_title/rm_title.yy",},},
     {"roomId":{"name":"rm_options","path":"rooms/rm_options/rm_options.yy",},},
     {"roomId":{"name":"rm_lvl_winter","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},},
+    {"roomId":{"name":"rm_credits","path":"rooms/rm_credits/rm_credits.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

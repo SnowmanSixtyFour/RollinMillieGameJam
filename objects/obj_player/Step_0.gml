@@ -3,13 +3,34 @@
 var horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
 var vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
 
+var collisions =
+[
+	// Tilemaps
+	collision_tilemap,
+	
+	// Objects
+	obj_christmas_tree
+];
+
+// Run
+if (keyboard_check(global.keybinds.run))
+{
+	move_speed = run_speed;
+	anim_speed = run_anim_speed;
+}
+else
+{
+	move_speed = walk_speed;
+	anim_speed = walk_anim_speed;
+}
+
 // If can move
 if (!grabbed_present)
 {
 	move_and_collide(
 		horiz_move * move_speed,
 		vert_move * move_speed,
-		collision_tilemap,
+		collisions,
 		undefined,
 		undefined,
 		undefined,

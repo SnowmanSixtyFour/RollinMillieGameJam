@@ -9,7 +9,7 @@ below_logo = 86;
 options_pos = 82;
 padding = 16;
 
-selection_padding = 70;
+selection_padding = 40;
 
 // Buttons
 selected_button = 0;

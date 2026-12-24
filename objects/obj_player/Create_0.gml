@@ -1,12 +1,18 @@
 // Set Variables
 
-move_speed = 1;
-anim_speed = 10;
+walk_speed = 1;
+run_speed = 2;
+walk_anim_speed = 9;
+run_anim_speed = 13;
+
+move_speed = walk_speed;
+anim_speed = walk_anim_speed;
 
 present_y = -20;
 
 // Sprite Variables
 x_scale = 1;
+depth = -10;
 
 // Camera
 
@@ -28,7 +34,7 @@ follow_player = true;
 grabbed_present = false;
 
 grabbed_present_timer = 0;
-grabbed_present_max_time = 50; // How long to hold up present
+grabbed_present_max_time = 30; // How long to hold up present
 
 // Room Properties
 view_visible[player_viewport] = true;

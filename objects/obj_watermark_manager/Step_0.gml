@@ -19,12 +19,12 @@ if (fade_out_complete)
 {
 	if (timer >= time_until_fadeout + extra_time_until_leave)
 	{
-		room_goto(rm_title);
+		end_watermark();
 	}
 }
 
 // Skip Watermark
 if (keyboard_check_pressed(global.keybinds.confirm))
 {
-	room_goto(rm_title);
+	end_watermark();
 }
