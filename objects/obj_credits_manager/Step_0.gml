@@ -1,8 +1,16 @@
+// Move Credits
 if (y_pos < end_value)
 {
-	room_goto(rm_watermark);
+	end_credits();
 }
 else
 {
 	y_pos -= add_to_y;
+}
+
+// Skip Credits
+
+if (keyboard_check_pressed(global.keybinds.confirm))
+{
+	end_credits();
 }

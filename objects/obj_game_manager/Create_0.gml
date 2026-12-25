@@ -9,6 +9,10 @@ https://itch.io/jam/week-week-jam-3
 
 Assets Used
 Key Value to String - u/thatsmytrunks
+
+Code is licensed under the GNU GPL v3.0.
+All non-code assets (such as art and music)
+are owned by their respective creators.
 */
 
 // Set Groups
@@ -50,7 +54,7 @@ global.virtual =
 
 // Game Properties
 global.version = "0.1.0";
-global.debug = false;
+global.debug = true;
 
 // Flags for events
 global.hd_music_toggled = false;

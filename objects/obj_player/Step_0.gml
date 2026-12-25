@@ -160,8 +160,14 @@ if (place_meeting(x, y, obj_item_coin))
 // Spring
 if (place_meeting(x, y, obj_spring))
 {
-	target_x = instance_nearest(x, y, obj_spring).goal_x;
-	target_y = instance_nearest(x, y, obj_spring).goal_y;
+	var spring = instance_nearest(x, y, obj_spring);
+	
+	// Set destination
+	target_x = spring.goal_x;
+	target_y = spring.goal_y;
+	
+	spring.timer = 0;
+	spring.springing = true; // Animate spring
 	
 	if (!bouncing)
 	{
@@ -187,5 +193,28 @@ if (bouncing)
 		
 		x = target_x;
 		y = target_y;
+	}
+}
+
+// Exit Door
+if (place_meeting(x, y, obj_exit_door))
+{
+	if (room != secret_room)
+	{
+		room_goto(secret_room);
+	}
+}
+
+// Christmas Tree Presents
+if (place_meeting(x, y, obj_tree_presents))
+{
+	if (global.presents > 0 && !grabbed_present)
+	{
+		grabbed_present = true;
+		
+		global.presents--;
+		obj_tree_presents.presents_under_tree++;
+		
+		audio_play_sound(sfx_place_present, 1, false);
 	}
 }

@@ -20,6 +20,8 @@ stamina_buff = 7; // Stamina to add when grabbing coin
 
 global.stamina = global.max_stamina;
 
+secret_room = rm_lvl_test;
+
 // Sprite Variables
 x_scale = 1;
 depth = -10;

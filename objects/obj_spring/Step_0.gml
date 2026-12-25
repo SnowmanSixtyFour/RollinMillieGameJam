@@ -7,5 +7,7 @@ if (springing)
 	{
 		// End bouncing
 		springing = false;
+		
+		timer = 0;
 	}
 }

@@ -16,6 +16,8 @@ selected_button = 0;
 max_buttons = 2;
 selecting = false;
 
+level = rm_lvl_winter;
+
 // Positions
 bottom_of_screen = (global.virtual.height - 12);
 
