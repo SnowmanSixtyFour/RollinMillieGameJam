@@ -1,11 +1,15 @@
 // Score
 draw_set_halign(fa_center);
 draw_text((global.virtual.width / 2), 2, display_score);
-draw_set_halign(fa_left);
+
+// Timer
+draw_set_halign(fa_right);
+draw_text((global.virtual.width - timer_padding), 2, display_timer);
 
 // Present Counter
 draw_sprite(collectable_sprite, image_index, present_x, present_y);
 draw_sprite(spr_gui_x, image_index, present_x + 14, present_y);
+draw_set_halign(fa_left);
 draw_text(present_x + 30, present_y + 2, global.presents);
 
 // Stamina Bar

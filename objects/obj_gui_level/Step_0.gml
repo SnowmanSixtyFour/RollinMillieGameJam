@@ -1,5 +1,7 @@
-// Score Number
+// Timer
+display_timer = convert_to_time(obj_level_manager.level_time);
 
+// Score
 display_score =
 string_repeat("0", max(0, score_digits - string_length(string(global.score)))) + string(global.score);
 

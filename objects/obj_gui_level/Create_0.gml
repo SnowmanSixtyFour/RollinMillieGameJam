@@ -1,7 +1,28 @@
 // Text
 
-score_digits = 4;
 display_score = "";
+score_digits = 4;
+
+display_timer = "";
+timer_padding = 6;
+
+// Timer
+
+function convert_to_time(num)
+{
+	var total_time = num / 60;
+	
+	var minutes = total_time / 60;
+	var seconds = total_time % 60;
+	
+	if (seconds >= 10) seconds_string = $"{int64(seconds)}";
+	else seconds_string = $"0{int64(seconds)}";
+	
+	timer_display = $"{int64(minutes)}:{seconds_string}";
+	
+	if (minutes < 10) return timer_display;
+	else return "9:59";
+}
 
 // Sprites
 
