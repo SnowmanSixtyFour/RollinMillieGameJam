@@ -1,0 +1,36 @@
+// Variables
+
+// Text Position
+text_x = (global.virtual.width / 2);
+text_y = global.virtual.height;
+
+text_target_x = text_x;
+text_target_y = (global.virtual.height / 2) - 20;
+
+text_speed = 0.1;
+
+// Timer Events
+win_screen_timer = 0; // Timer
+time_until_done = 240; // Time until leaving
+
+fade_time = 10 * 1000; // Time to fade out music for
+
+// Play Music
+audio_stop_all()
+if (!global.hd_music) audio_play_sound(mus_win, 1, false);
+else audio_play_sound(mus_win_hd, 1, false);
+
+// Restart Music Fade
+audio_sound_gain(mus_win, 1, 0);
+audio_sound_gain(mus_win_hd, 1, 0);
+
+// Functions
+
+function end_win_screen()
+{
+	room_goto(rm_credits);
+	
+	// Fade Out Music
+	audio_sound_gain(mus_win, 0, fade_time);
+	audio_sound_gain(mus_win_hd, 0, fade_time);
+}

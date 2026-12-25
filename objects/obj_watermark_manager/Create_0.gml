@@ -18,6 +18,9 @@ sfx_hasnt_played = true;
 fade_out = false;
 fade_out_complete = false;
 
+// Kill all previous sound
+audio_stop_all();
+
 // Watermark Properties
 x = 47;
 y = 56;

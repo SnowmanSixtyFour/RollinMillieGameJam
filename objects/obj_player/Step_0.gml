@@ -216,5 +216,11 @@ if (place_meeting(x, y, obj_tree_presents))
 		obj_tree_presents.presents_under_tree++;
 		
 		audio_play_sound(sfx_place_present, 1, false);
+		
+		// End Level
+		if (obj_tree_presents.presents_under_tree >= obj_level_manager.max_presents)
+		{
+			room_goto(rm_win_screen);
+		}
 	}
 }

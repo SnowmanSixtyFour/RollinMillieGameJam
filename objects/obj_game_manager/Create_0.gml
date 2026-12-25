@@ -54,7 +54,7 @@ global.virtual =
 
 // Game Properties
 global.version = "0.1.0";
-global.debug = true;
+global.debug = false;
 
 // Flags for events
 global.hd_music_toggled = false;
