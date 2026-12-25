@@ -8,9 +8,15 @@ run_anim_speed = 13;
 move_speed = walk_speed;
 anim_speed = walk_anim_speed;
 
+bounce_speed = 8;
+
+bouncing = false;
+target_x = 0;
+target_y = 0;
+
 stamina_to_remove = 0.5; // Stamina to lose while sprinting
 stamina_to_replenish = 0.35; // Stamina recovery while not moving
-stamina_buff = 6; // Stamina to add when grabbing coin
+stamina_buff = 7; // Stamina to add when grabbing coin
 
 global.stamina = global.max_stamina;
 
@@ -50,13 +56,15 @@ view_enabled = true;
 
 collision_tilemap = layer_tilemap_get_id("Tiles_Col");
 
-// Functions
+// Animations
 
 function set_sprite(sprite_name)
 {
 	sprite_index = sprite_name;
 	sprite_set_speed(sprite_index, anim_speed, spritespeed_framespersecond);
 }
+
+// Movement
 
 function set_walking()
 {
@@ -69,6 +77,8 @@ function set_running()
 	move_speed = run_speed;
 	anim_speed = run_anim_speed;
 }
+
+// Stamina
 
 function max_out_stamina()
 {
@@ -88,6 +98,7 @@ function recover_stamina()
 	new_stamina = global.stamina + stamina_to_replenish;
 	
 	if (new_stamina <= global.max_stamina) global.stamina = new_stamina;
+	else if (new_stamina > (global.max_stamina - 1)) global.stamina = global.max_stamina;
 }
 
 function buff_stamina()

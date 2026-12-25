@@ -138,6 +138,7 @@ if (grabbed_present)
 
 // Collect Items
 
+// Present
 if (place_meeting(x, y, obj_item_present))
 {
 	global.presents++;
@@ -146,9 +147,45 @@ if (place_meeting(x, y, obj_item_present))
 	grabbed_present = true;
 }
 
+// Coin
 if (place_meeting(x, y, obj_item_coin))
 {
 	add_to_score(global.coin_score);
 	
 	buff_stamina();
+}
+
+// Touch Objects
+
+// Spring
+if (place_meeting(x, y, obj_spring))
+{
+	target_x = instance_nearest(x, y, obj_spring).goal_x;
+	target_y = instance_nearest(x, y, obj_spring).goal_y;
+	
+	if (!bouncing)
+	{
+		audio_play_sound(sfx_spring, 1, false);
+		
+		bounce_speed = 8;
+		bouncing = true;
+	}
+}
+
+if (bouncing)
+{
+	if (point_distance(x, y, target_x, target_y) > bounce_speed)
+	{
+		move_towards_point(target_x, target_y, bounce_speed);
+	}
+	else
+	{
+		bounce_speed = 0;
+		speed = 0;
+		
+		bouncing = false;
+		
+		x = target_x;
+		y = target_y;
+	}
 }
