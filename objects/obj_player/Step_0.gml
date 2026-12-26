@@ -142,7 +142,7 @@ if (grabbed_present)
 if (place_meeting(x, y, obj_item_present))
 {
 	global.presents++;
-	add_to_score(100);
+	add_to_score(global.present_score);
 	
 	grabbed_present = true;
 }

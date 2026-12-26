@@ -61,6 +61,7 @@ global.hd_music_toggled = false;
 
 // Game values
 global.score = 0;
+global.present_score = 100;
 global.coin_score = 5;
 
 global.max_stamina = 100;
