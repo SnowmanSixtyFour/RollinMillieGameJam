@@ -42,10 +42,13 @@ if (keyboard_check_pressed(global.keybinds.confirm))
 		// Level
 		if (selected_button == 0)
 		{
-			audio_stop_sound(mus_title);
-			audio_stop_sound(mus_title_hd);
+			if (global.beat_tutorial)
+			{
+				audio_stop_sound(mus_title);
+				audio_stop_sound(mus_title_hd);
 			
-			room_goto(level);
+				room_goto(level);
+			}
 		}
 		
 		// Tutorial

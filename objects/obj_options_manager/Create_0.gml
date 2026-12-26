@@ -24,6 +24,9 @@ selection_padding = 12;
 options_pos = 32;
 option_padding = 16;
 
+if (global.best_rank == "S" or global.best_rank == "A") hd_music_colour = c_white;
+else hd_music_colour = #ABABAB;
+
 // Functions
 
 function leave_options()

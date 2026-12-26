@@ -37,8 +37,11 @@ if (keyboard_check_pressed(global.keybinds.confirm))
 	// HD Music
 	if (selected_button == 2)
 	{
-		global.hd_music = !global.hd_music;
-		global.hd_music_toggled = true;
+		if (global.best_rank == "S" or global.best_rank == "A")
+		{
+			global.hd_music = !global.hd_music;
+			global.hd_music_toggled = true;
+		}
 	}
 	
 	// Back

@@ -30,6 +30,10 @@ global.preset =
 	height: 432,
 	show_fps: false,
 	hd_music: false,
+	
+	// Save File
+	beat_tutorial: false,
+	best_rank: "",
 };
 
 global.keybinds =

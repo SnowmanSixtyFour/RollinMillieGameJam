@@ -27,6 +27,17 @@ if (has_rank)
 	else audio_play_sound(mus_title_hd, 1, false);
 }
 
+// Save
+if (!has_rank)
+{
+	global.beat_tutorial = true;
+}
+else
+{
+	global.best_rank = global.final_rank;
+}
+save_file();
+
 // Restart Music Fade
 audio_sound_gain(mus_title, 1, 0);
 audio_sound_gain(mus_title_hd, 1, 0);

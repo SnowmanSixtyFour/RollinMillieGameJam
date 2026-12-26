@@ -1,13 +1,15 @@
 function save_file()
 {
-	// if (!variable_global_exists("intro")) global.intro = global.preset.intro;
+	if (!variable_global_exists("beat_tutorial")) global.beat_tutorial = global.preset.beat_tutorial;
+	if (!variable_global_exists("best_rank")) global.best_rank = global.preset.best_rank;
 	
 	// Save to JSON File
 	var file = file_text_open_write(global.file.save);
 	
 	var struct =
 	{
-		// Intro: global.intro
+		BeatTutorial: global.beat_tutorial,
+		BestRank: global.best_rank,
 	};
 	
 	var stringify = json_stringify(struct);
@@ -29,8 +31,8 @@ function load_file()
 		// Set Game Data to Options
 		try
 		{
-			// Save Data
-			// global.intro = struct.Intro;
+			global.beat_tutorial = struct.BeatTutorial;
+			global.best_rank = struct.BestRank;
 		}
 		
 		// Invalid Options

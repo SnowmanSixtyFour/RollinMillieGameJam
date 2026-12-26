@@ -19,6 +19,16 @@ selecting = false;
 level = rm_lvl_winter;
 tutorial = rm_lvl_tutorial;
 
+if (global.beat_tutorial) level_button_colour = c_white;
+else level_button_colour = #ABABAB;
+
+// Prevent cheaters from using HD music without the proper rank
+if (!(global.best_rank == "S" or global.best_rank == "A"))
+{
+	global.hd_music = false;
+	global.hd_music_toggled = true;
+}
+
 // Positions
 bottom_of_screen = (global.virtual.height - 12);
 
