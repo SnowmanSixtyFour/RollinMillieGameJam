@@ -20,9 +20,12 @@ time_until_done = 240; // Time until leaving
 fade_time = 10 * 1000; // Time to fade out music for
 
 // Play Music
-audio_stop_all()
-if (!global.hd_music) audio_play_sound(mus_title, 1, false);
-else audio_play_sound(mus_title_hd, 1, false);
+if (has_rank)
+{
+	audio_stop_all()
+	if (!global.hd_music) audio_play_sound(mus_title, 1, false);
+	else audio_play_sound(mus_title_hd, 1, false);
+}
 
 // Restart Music Fade
 audio_sound_gain(mus_title, 1, 0);
@@ -32,9 +35,19 @@ audio_sound_gain(mus_title_hd, 1, 0);
 
 function end_win_screen()
 {
-	room_goto(rm_credits);
+	// End of tutorial
+	if (!has_rank)
+	{
+		room_goto(rm_title);
+	}
 	
-	// Fade Out Music
-	audio_sound_gain(mus_title, 0, fade_time);
-	audio_sound_gain(mus_title_hd, 0, fade_time);
+	// End of actual game
+	else
+	{
+		room_goto(rm_credits);
+		
+		// Fade Out Music
+		audio_sound_gain(mus_title, 0, fade_time);
+		audio_sound_gain(mus_title_hd, 0, fade_time);
+	}
 }

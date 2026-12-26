@@ -9,7 +9,8 @@ var collisions =
 	collision_tilemap,
 	
 	// Objects
-	obJ_tree
+	obj_tree,
+	obj_enemy_snowman
 ];
 
 // Run
@@ -222,5 +223,36 @@ if (place_meeting(x, y, obj_tree_presents))
 		{
 			finish_level();
 		}
+	}
+}
+
+if (place_meeting(x, y, obj_snowball))
+{
+	hit = true;
+}
+
+if (hit)
+{
+	global.hit_at_all = true;
+	
+	flicker_timer++;
+	flicker_done_timer++;
+	
+	if (flicker_timer >= time_to_flicker_for)
+	{
+		if (visible) visible = false;
+		else visible = true;
+		
+		flicker_timer = 0;
+	}
+	
+	if (flicker_done_timer >= time_until_flicker_done)
+	{
+		hit = false;
+		
+		visible = true;
+		
+		flicker_timer = 0;
+		flicker_done_timer = 0;
 	}
 }

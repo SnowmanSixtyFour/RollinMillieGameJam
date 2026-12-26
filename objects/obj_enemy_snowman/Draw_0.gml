@@ -1,17 +1,7 @@
 if (global.debug)
 {
 	// Radius
-	draw_rectangle_colour(
-		(x - radius),
-		(y - radius),
-		(x + radius),
-		(y + radius),
-		debug_radius_colour,
-		debug_radius_colour,
-		debug_radius_colour,
-		debug_radius_colour,
-		false
-	);
+	draw_sprite(spr_snowman_radius, image_index, x - radius, y - radius);
 }
 
 draw_sprite(sprite_index, image_index, x, y);

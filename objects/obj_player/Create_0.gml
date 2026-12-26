@@ -9,10 +9,15 @@ move_speed = walk_speed;
 anim_speed = walk_anim_speed;
 
 bounce_speed = 8;
-
 bouncing = false;
 target_x = 0;
 target_y = 0;
+
+flicker_timer = 0;
+flicker_done_timer = 0;
+time_to_flicker_for = 8;
+time_until_flicker_done = 30;
+hit = false;
 
 stamina_to_remove = 0.5; // Stamina to lose while sprinting
 stamina_to_replenish = 0.35; // Stamina recovery while not moving

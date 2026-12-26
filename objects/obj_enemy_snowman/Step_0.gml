@@ -15,7 +15,9 @@ if (timer >= time_until_throw_snowball)
 	{
 		// Throw snowball at player
 		new_snowball = instance_create_depth(x + snowball_start_x, (y - 10), (depth + snowball_depth), obj_snowball);
-	
+		
+		audio_play_sound(sfx_throw_snowball, 1, false);
+		
 		new_snowball.traject(player.x, player.y);
 	}
 }
