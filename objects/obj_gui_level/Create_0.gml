@@ -42,9 +42,9 @@ outline = 1;
 
 new_width = bar_width;
 
-stamina_green = #55FF55;
-stamina_yellow = #FFFF01;
-stamina_red = #FF0101;
+stamina_green = #55FFFF;
+stamina_yellow = #01ABFF;
+stamina_red = #0155FF;
 
 bar_outline_colour = c_black;
 bar_inner_colour = #555555;

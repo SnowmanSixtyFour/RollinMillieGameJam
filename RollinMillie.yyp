@@ -123,6 +123,7 @@
     {"id":{"name":"spr_side_profile","path":"sprites/spr_side_profile/spr_side_profile.yy",},},
     {"id":{"name":"spr_snow_bg","path":"sprites/spr_snow_bg/spr_snow_bg.yy",},},
     {"id":{"name":"spr_snow_fg","path":"sprites/spr_snow_fg/spr_snow_fg.yy",},},
+    {"id":{"name":"spr_snow_sunset","path":"sprites/spr_snow_sunset/spr_snow_sunset.yy",},},
     {"id":{"name":"spr_snowball","path":"sprites/spr_snowball/spr_snowball.yy",},},
     {"id":{"name":"spr_snowman_collision","path":"sprites/spr_snowman_collision/spr_snowman_collision.yy",},},
     {"id":{"name":"spr_snowman_down","path":"sprites/spr_snowman_down/spr_snowman_down.yy",},},
