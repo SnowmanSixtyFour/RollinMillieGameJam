@@ -87,8 +87,6 @@
     {"id":{"name":"mus_level","path":"sounds/mus_level/mus_level.yy",},},
     {"id":{"name":"mus_title_hd","path":"sounds/mus_title_hd/mus_title_hd.yy",},},
     {"id":{"name":"mus_title","path":"sounds/mus_title/mus_title.yy",},},
-    {"id":{"name":"mus_win_hd","path":"sounds/mus_win_hd/mus_win_hd.yy",},},
-    {"id":{"name":"mus_win","path":"sounds/mus_win/mus_win.yy",},},
     {"id":{"name":"sfx_grab_coin","path":"sounds/sfx_grab_coin/sfx_grab_coin.yy",},},
     {"id":{"name":"sfx_grab_present","path":"sounds/sfx_grab_present/sfx_grab_present.yy",},},
     {"id":{"name":"sfx_place_present","path":"sounds/sfx_place_present/sfx_place_present.yy",},},

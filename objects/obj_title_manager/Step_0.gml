@@ -4,6 +4,10 @@ background_position += background_move_speed;
 // Rotate Circle
 circle_rotation += circle_rotation_speed;
 
+// Restart Music Fade
+audio_sound_gain(mus_title, 1, 0);
+audio_sound_gain(mus_title_hd, 1, 0);
+
 // Play Music
 if (!global.hd_music) play_music(mus_title);
 else play_music(mus_title_hd);
