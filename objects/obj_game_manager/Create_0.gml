@@ -65,8 +65,10 @@ global.hd_music_toggled = false;
 
 // Game values
 global.score = 0;
+
 global.present_score = 100;
 global.coin_score = 5;
+global.snowball_score_subtraction = 10;
 
 global.max_stamina = 100;
 global.max_score = 9999;

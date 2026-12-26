@@ -34,11 +34,13 @@ else
 	// Options
 	draw_set_halign(fa_center);
 	draw_text_colour((global.virtual.width / 2), options_pos, "Play Winter Demo",
-	level_button_colour, level_button_colour, level_button_colour, level_button_colour, true);
+		level_button_colour, level_button_colour, level_button_colour, level_button_colour, true);
 	draw_text((global.virtual.width / 2), options_pos + padding, "Tutorial");
 	draw_text((global.virtual.width / 2), options_pos + (padding * 2), "Options");
 	draw_text((global.virtual.width / 2), options_pos + (padding * 3), "Quit");
+	
 	draw_set_halign(fa_left);
+	if (best_rank_valid()) draw_text((global.virtual.width - 28), options_pos, $"[{global.best_rank}]");
 	
 	// Selection
 	draw_text(selection_padding, (options_pos + (padding * selected_button + 1)), "-");

@@ -34,7 +34,18 @@ if (!has_rank)
 }
 else
 {
-	global.best_rank = global.final_rank;
+	// This logic is TERRIBLE, I know, but it's for the game jam
+	
+	if (
+		(global.best_rank == "A" and global.final_rank == "S")
+		or (global.best_rank == "B" and global.final_rank == "A")
+		or (global.best_rank == "C" and global.final_rank == "B")
+		or (global.best_rank == "D" and global.final_rank == "C")
+		or (global.best_rank == "F" and global.final_rank == "D")
+		)
+	{
+		global.best_rank = global.final_rank;
+	}
 }
 save_file();
 
