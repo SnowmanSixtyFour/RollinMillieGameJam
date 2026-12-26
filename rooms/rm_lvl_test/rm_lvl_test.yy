@@ -26,6 +26,7 @@
     {"name":"inst_762ADB76","path":"rooms/rm_lvl_test/rm_lvl_test.yy",},
     {"name":"inst_3D56C38A","path":"rooms/rm_lvl_test/rm_lvl_test.yy",},
     {"name":"inst_7DD05FB","path":"rooms/rm_lvl_test/rm_lvl_test.yy",},
+    {"name":"inst_11061D1E","path":"rooms/rm_lvl_test/rm_lvl_test.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -61,6 +62,7 @@
         {"$GMRInstance":"v4","%Name":"inst_762ADB76","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_762ADB76","objectId":{"name":"obj_item_present","path":"objects/obj_item_present/obj_item_present.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":240.0,"y":192.0,},
         {"$GMRInstance":"v4","%Name":"inst_3D56C38A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3D56C38A","objectId":{"name":"obj_item_present","path":"objects/obj_item_present/obj_item_present.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":264.0,"y":192.0,},
         {"$GMRInstance":"v4","%Name":"inst_7DD05FB","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7DD05FB","objectId":{"name":"obj_tree_presents","path":"objects/obj_tree_presents/obj_tree_presents.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":564.0,"y":42.0,},
+        {"$GMRInstance":"v4","%Name":"inst_11061D1E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_11061D1E","objectId":{"name":"obj_enemy_snowman","path":"objects/obj_enemy_snowman/obj_enemy_snowman.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":542.0,"y":216.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":true,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Col","depth":5,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Col","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":32,"SerialiseWidth":63,"TileCompressedData":[
           -34,-2147483648,-2,2,-60,-2147483648,4,3,-2147483648,-2147483648,5,-58,-2147483648,1,2,-4,-2147483648,

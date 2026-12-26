@@ -19,6 +19,7 @@ stamina_to_replenish = 0.35; // Stamina recovery while not moving
 stamina_buff = 7; // Stamina to add when grabbing coin
 
 global.stamina = global.max_stamina;
+global.hit_at_all = false;
 
 secret_room = rm_lvl_test;
 
@@ -69,10 +70,27 @@ function finish_level()
 	var time = obj_level_manager.level_time;
 	var best_time = obj_level_manager.best_time;
 	
+	// In the game jam, ranks are not dependant on score
+	// Simply dont get hit, and beat the best time
+	
+	// Player passed best time
 	if (time <= best_time)
 	{
-		rank = "S";
+		// If player was not hit
+		if (!global.hit_at_all)
+		{
+			// Perfect S rank
+			rank = "S";
+		}
+		
+		// If player was hit
+		else
+		{
+			// Lock out of S rank
+			rank = "A";
+		}
 	}
+	// Player is under best time (ranks A-F)
 	else if (time <= (best_time * 2))
 	{
 		rank = "A";
