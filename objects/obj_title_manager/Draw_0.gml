@@ -34,8 +34,9 @@ else
 	// Options
 	draw_set_halign(fa_center);
 	draw_text((global.virtual.width / 2), options_pos, "Play Winter Demo");
-	draw_text((global.virtual.width / 2), options_pos + padding, "Options");
-	draw_text((global.virtual.width / 2), options_pos + (padding * 2), "Quit");
+	draw_text((global.virtual.width / 2), options_pos + padding, "Tutorial");
+	draw_text((global.virtual.width / 2), options_pos + (padding * 2), "Options");
+	draw_text((global.virtual.width / 2), options_pos + (padding * 3), "Quit");
 	draw_set_halign(fa_left);
 	
 	// Selection

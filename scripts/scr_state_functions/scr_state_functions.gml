@@ -7,6 +7,8 @@ function restart_game()
 	
 	global.final_time = "0:00";
 	global.final_rank = "F";
+	
+	global.has_rank = true;
 }
 
 function set_fullscreen(fullscreen)

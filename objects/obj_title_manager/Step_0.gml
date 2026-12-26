@@ -35,23 +35,29 @@ if (keyboard_check_pressed(global.keybinds.confirm))
 	// Select Option
 	if (selecting)
 	{
-		// Go to Level
+		// Level
 		if (selected_button == 0)
 		{
 			audio_stop_sound(mus_title);
 			audio_stop_sound(mus_title_hd);
-		
+			
 			room_goto(level);
 		}
-	
-		// Go to Options
+		
+		// Tutorial
 		else if (selected_button == 1)
+		{
+			room_goto(tutorial);
+		}
+	
+		// Options
+		else if (selected_button == 2)
 		{
 			room_goto(rm_options);
 		}
 		
 		// Quit Game
-		else if (selected_button == 2)
+		else if (selected_button == 3)
 		{
 			game_end();
 		}

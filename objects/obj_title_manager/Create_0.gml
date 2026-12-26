@@ -13,10 +13,11 @@ selection_padding = 40;
 
 // Buttons
 selected_button = 0;
-max_buttons = 2;
+max_buttons = 3;
 selecting = false;
 
 level = rm_lvl_winter;
+tutorial = rm_lvl_tutorial;
 
 // Positions
 bottom_of_screen = (global.virtual.height - 12);
