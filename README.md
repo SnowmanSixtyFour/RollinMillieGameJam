@@ -11,10 +11,11 @@
 
 ### An isometric puzzle game, made with [GameMaker](https://gamemaker.io), for [Week Week Jam #3](https://itch.io/jam/week-week-jam-3).
 
+## About
+Collect as many presents as you can!
+
 <div align="center"><a href="https://github.com/SnowmanSixtyFour/RollinMillieGameJam"><img src="Repository/Doc/media.png" alt="Media"></a></div>
 
-## About
-TBA
 ## Compiling
 ### GameMaker
 This game was made with [GameMaker](https://gamemaker.io), and must be installed in order to modify the game.
