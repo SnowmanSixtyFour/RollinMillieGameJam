@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":46.551723,
+  "duration":46.551746,
   "exportDir":"",
   "name":"mus_title_hd",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_title_hd.mp3",
+  "soundFile":"mus_title_hd.wav",
   "volume":1.0,
 }

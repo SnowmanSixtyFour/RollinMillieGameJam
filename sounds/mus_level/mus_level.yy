@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":46.551746,
+  "duration":83.4783,
   "exportDir":"",
   "name":"mus_level",
   "parent":{
