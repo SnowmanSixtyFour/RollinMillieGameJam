@@ -1,4 +1,4 @@
-default_speed = 1;
+default_speed = 2;
 
 function traject(target_x, target_y, move_speed = default_speed)
 {
