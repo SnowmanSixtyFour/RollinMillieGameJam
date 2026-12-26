@@ -6,7 +6,7 @@ circle_rotation = 0;
 circle_rotation_speed = 0.25;
 
 below_logo = 86;
-options_pos = 82;
+options_pos = 80;
 padding = 16;
 
 selection_padding = 40;
