@@ -220,7 +220,7 @@ if (place_meeting(x, y, obj_tree_presents))
 		// End Level
 		if (obj_tree_presents.presents_under_tree >= obj_level_manager.max_presents)
 		{
-			room_goto(rm_win_screen);
+			finish_level();
 		}
 	}
 }

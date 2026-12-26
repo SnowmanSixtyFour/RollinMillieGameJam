@@ -9,6 +9,8 @@ text_target_y = (global.virtual.height / 2) - 20;
 
 text_speed = 0.1;
 
+padding = 20;
+
 // Timer Events
 win_screen_timer = 0; // Timer
 time_until_done = 240; // Time until leaving

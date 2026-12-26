@@ -4,6 +4,9 @@ function restart_game()
 	
 	global.stamina = global.max_stamina;
 	global.presents = 0;
+	
+	global.final_time = "0:00";
+	global.final_rank = "F";
 }
 
 function set_fullscreen(fullscreen)

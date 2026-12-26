@@ -58,6 +58,47 @@ view_enabled = true;
 
 collision_tilemap = layer_tilemap_get_id("Tiles_Col");
 
+// Rooms
+
+function finish_level()
+{
+	global.final_time = obj_gui_level.timer_display;
+	
+	var rank = "F";
+	
+	var time = obj_level_manager.level_time;
+	var best_time = obj_level_manager.best_time;
+	
+	if (time <= best_time)
+	{
+		rank = "S";
+	}
+	else if (time <= (best_time * 2))
+	{
+		rank = "A";
+	}
+	else if (time <= (best_time * 2.5))
+	{
+		rank = "B";
+	}
+	else if (time <= (best_time * 3))
+	{
+		rank = "C";
+	}
+	else if (time <= (best_time * 4))
+	{
+		rank = "D";
+	}
+	else
+	{
+		rank = "F";
+	}
+	
+	global.final_rank = rank;
+	
+	room_goto(rm_win_screen);
+}
+
 // Animations
 
 function set_sprite(sprite_name)

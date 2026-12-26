@@ -31,6 +31,7 @@
     {"$GMObjectProperty":"v2","%Name":"best_time","filters":[],"listItems":[],"multiselect":false,"name":"best_time","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"3600","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"music","filters":[],"listItems":[],"multiselect":false,"name":"music","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"noone","varType":5,},
     {"$GMObjectProperty":"v2","%Name":"music_hd","filters":[],"listItems":[],"multiselect":false,"name":"music_hd","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"level_name","filters":[],"listItems":[],"multiselect":false,"name":"level_name","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"Unnamed","varType":2,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
