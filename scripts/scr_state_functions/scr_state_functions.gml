@@ -10,8 +10,6 @@ function set_screen()
 	}
 }
 
-/// @desc Returns a string for a virtual keyboard key
-/// @param KeyValue
 function key_to_string(argument0){
 	
 	switch argument0

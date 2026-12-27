@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"mus_holiday_retro",
+  "%Name":"mus_holiday_classic",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -12,7 +12,7 @@
   "conversionMode":0,
   "duration":83.4783,
   "exportDir":"",
-  "name":"mus_holiday_retro",
+  "name":"mus_holiday_classic",
   "parent":{
     "name":"Music",
     "path":"folders/Audio/Music.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_holiday_retro.wav",
+  "soundFile":"mus_holiday_classic.wav",
   "volume":1.0,
 }

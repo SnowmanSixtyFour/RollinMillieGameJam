@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"mus_title_retro",
+  "%Name":"mus_title_classic",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -12,7 +12,7 @@
   "conversionMode":0,
   "duration":46.551746,
   "exportDir":"",
-  "name":"mus_title_retro",
+  "name":"mus_title_classic",
   "parent":{
     "name":"Music",
     "path":"folders/Audio/Music.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_title_retro.wav",
+  "soundFile":"mus_title_classic.wav",
   "volume":1.0,
 }
