@@ -49,7 +49,7 @@ else
 		global.best_rank = global.final_rank;
 	}
 }
-save_file();
+if (!global.html) save_file();
 
 // Restart Music Fade
 audio_sound_gain(mus_title, 1, 0);

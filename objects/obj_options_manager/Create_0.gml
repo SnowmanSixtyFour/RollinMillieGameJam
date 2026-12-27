@@ -32,7 +32,7 @@ else hd_music_colour = #ABABAB;
 function leave_options()
 {
 	// Save to File
-	save_options();
+	if (!global.html) save_options();
 	
 	// Go to Title
 	room_goto(rm_title);

@@ -36,8 +36,8 @@
     "path":"sprites/spr_millie_down/spr_millie_down.yy",
   },
   "spriteMaskId":{
-    "name":"spr_millie_collision",
-    "path":"sprites/spr_millie_collision/spr_millie_collision.yy",
+    "name":"spr_millie_collision_html",
+    "path":"sprites/spr_millie_collision_html/spr_millie_collision_html.yy",
   },
   "visible":true,
 }

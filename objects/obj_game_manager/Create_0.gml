@@ -60,10 +60,11 @@ global.virtual =
 global.version = "0.1.0";
 global.debug = false;
 
-global.mobile = false; // Mobile build
-global.in_level = false;
+global.mobile = false;
+global.html = true;
 
 // Flags for events
+global.in_level = false;
 global.hd_music_toggled = false;
 
 // Game values
@@ -94,6 +95,8 @@ global.fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, t
 draw_set_font(global.fnt_press_start);
 
 surface_resize(application_surface, global.virtual.width, global.virtual.height);
+
+if (global.html) display_set_gui_size(global.virtual.width, global.virtual.height);
 
 // Go to Watermark
 room_goto(rm_watermark);

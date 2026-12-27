@@ -34,10 +34,21 @@ else
 	if (press_start_visible) press_start_visible = false;
 }
 
-// Skip all options on mobile
+// Skip on Mobile
 if (global.mobile)
 {
 	if (mouse_check_button_pressed(mb_left))
+	{
+		audio_stop_sound(mus_title);
+		audio_stop_sound(mus_title_hd);
+			
+		room_goto(level);
+	}
+}
+// Skip on HTML5
+else if (global.html)
+{
+	if (keyboard_check_pressed(global.keybinds.confirm))
 	{
 		audio_stop_sound(mus_title);
 		audio_stop_sound(mus_title_hd);
