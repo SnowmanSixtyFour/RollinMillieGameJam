@@ -8,7 +8,7 @@
   "option_linux_display_name":"Rollin' Millie",
   "option_linux_display_splash":false,
   "option_linux_enable_steam":false,
-  "option_linux_homepage":"https://store.steampowered.com/app/5957010/RollinMillie/",
+  "option_linux_homepage":"https://store.steampowered.com/app/5957010/Rollin_Millie/",
   "option_linux_icon":"${options_dir}/linux/icons/64.png",
   "option_linux_interpolate_pixels":false,
   "option_linux_long_desc":"Rollin' Millie is an isometric puzzle platformer made for a game jam in a week.",

@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://snowman64.itch.io/rollin-millie" target="_blank">
+<a href="https://store.steampowered.com/app/5957010/Rollin_Millie/" target="_blank">
   <img align="center" src="Repository/Doc/logo.png" alt="Rollin' Millie">
 </a>
 </div>
@@ -33,7 +33,7 @@ The game's code uses [GML](https://manual.gamemaker.io/lts/en/GameMaker_Language
 ## Downloads
 Download the game jam release of the game in [releases](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/releases).
 
-Alternatively, download the game's latest release on [Steam](https://store.steampowered.com/app/5957010/RollinMillie/), [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
+Alternatively, download the game's latest release on [Steam](https://store.steampowered.com/app/5957010/Rollin_Millie/), [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 ## Credits
 - [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b>, Programmer, Artist
 - [River347](https://river347.bandcamp.com/) - Musician
