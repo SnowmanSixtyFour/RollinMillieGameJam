@@ -25,7 +25,7 @@ if (!selecting)
 	if (press_start_visible)
 	{
 		draw_set_halign(fa_center);
-		draw_text((global.virtual.width / 2), below_logo, ("Press " + key_to_string(global.keybinds.confirm) + " to Start!"));
+		draw_text((global.virtual.width / 2), below_logo, start_string);
 		draw_set_halign(fa_left);
 	}
 }

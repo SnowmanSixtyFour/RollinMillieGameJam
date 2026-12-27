@@ -1,5 +1,8 @@
 // Set Variables
 
+horiz_move = 0;
+vert_move = 0;
+
 walk_speed = 1;
 run_speed = 2;
 walk_anim_speed = 9;
@@ -27,6 +30,8 @@ global.stamina = global.max_stamina;
 global.hit_at_all = false;
 
 secret_room = rm_lvl_test;
+
+running = false;
 
 // Sprite Variables
 x_scale = 1;
@@ -136,12 +141,16 @@ function set_walking()
 {
 	move_speed = walk_speed;
 	anim_speed = walk_anim_speed;
+	
+	running = false;
 }
 
 function set_running()
 {
 	move_speed = run_speed;
 	anim_speed = run_anim_speed;
+	
+	running = true;
 }
 
 // Stamina

@@ -1,3 +1,5 @@
+global.in_level = false;
+
 // Variables
 background_position = 0;
 background_move_speed = 0.5;
@@ -10,6 +12,9 @@ options_pos = 80;
 padding = 16;
 
 selection_padding = 40;
+
+if (!global.mobile) start_string = $"Press {key_to_string(global.keybinds.confirm)} to Start!";
+else  start_string = "Tap to Start!";
 
 // Buttons
 selected_button = 0;

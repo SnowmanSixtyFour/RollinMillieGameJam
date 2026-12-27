@@ -1,7 +1,31 @@
 // Move Player
 
-var horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
-var vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
+if (global.mobile)
+{
+	if (instance_exists(obj_mobile_gui) && obj_mobile_gui.using)
+	{
+		var input = obj_mobile_gui.get_input();
+		var radius = 0.5;
+		
+		if (input.x > radius) horiz_move = 1;
+		else if (input.x < -radius) horiz_move = -1;
+		else horiz_move = 0;
+		
+		if (input.y > radius) vert_move = 1;
+		else if (input.y < -radius) vert_move = -1;
+		else vert_move = 0;
+	}
+	else
+	{
+		horiz_move = 0;
+		vert_move = 0;
+	}
+}
+else
+{
+	horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
+	vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
+}
 
 var collisions =
 [

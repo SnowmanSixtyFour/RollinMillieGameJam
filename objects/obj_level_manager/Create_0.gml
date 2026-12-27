@@ -1,3 +1,5 @@
+global.in_level = true;
+
 // Get Collision Tilemap
 collision_tilemap = layer_get_id("Tiles_Col");
 

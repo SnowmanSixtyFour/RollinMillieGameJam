@@ -8,7 +8,10 @@ layer_get_visible(collision_tilemap)
 level_time++;
 
 // Exit Level
-if (keyboard_check_pressed(global.keybinds.cancel))
+if (!global.mobile)
 {
-	exit_level();
+	if (keyboard_check_pressed(global.keybinds.cancel))
+	{
+		exit_level();
+	}
 }

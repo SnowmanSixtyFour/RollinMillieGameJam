@@ -1,3 +1,5 @@
+global.in_level = false;
+
 // Variables
 
 // Text Position
