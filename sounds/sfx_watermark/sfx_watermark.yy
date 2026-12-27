@@ -15,7 +15,7 @@
   "name":"sfx_watermark",
   "parent":{
     "name":"SFX",
-    "path":"folders/SFX.yy",
+    "path":"folders/Audio/SFX.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

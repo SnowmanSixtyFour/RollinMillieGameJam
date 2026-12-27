@@ -28,12 +28,9 @@ global.preset =
 	// Options
 	width: 768,
 	height: 432,
+	pixel_smoothing: false,
 	show_fps: false,
-	hd_music: false,
-	
-	// Save File
-	beat_tutorial: false,
-	best_rank: "",
+	retro_music: false,
 };
 
 global.keybinds =
@@ -54,31 +51,9 @@ global.virtual =
 	height: 144,
 };
 
-// Set Global Variables
-
 // Game Properties
 global.version = "0.1.0";
 global.debug = false;
-
-global.mobile = false;
-global.html = true;
-
-// Flags for events
-global.in_level = false;
-global.hd_music_toggled = false;
-
-// Game values
-global.score = 0;
-
-global.present_score = 100;
-global.coin_score = 5;
-global.snowball_score_subtraction = 10;
-
-global.max_stamina = 100;
-global.max_score = 9999;
-
-// Game data
-restart_game();
 
 // Load Data
 load_options();
@@ -88,15 +63,13 @@ load_file();
 window_set_size(global.width, global.height);
 window_center();
 
+set_screen();
+
 // Load Assets
 var alphabet = " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]";
 global.fnt_press_start = font_add_sprite_ext(spr_font_press_start, alphabet, true, 0);
 global.fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, true, 0);
 draw_set_font(global.fnt_press_start);
-
-surface_resize(application_surface, global.virtual.width, global.virtual.height);
-
-if (global.html) display_set_gui_size(global.virtual.width, global.virtual.height);
 
 // Go to Watermark
 room_goto(rm_watermark);

@@ -1,16 +1,11 @@
 function save_options()
 {
-	if (variable_global_exists("width")) global.width = window_get_width();
-	else global.width = global.preset.width;
-	
-	if (variable_global_exists("height")) global.height = window_get_height();
-	else global.height = global.preset.height;
-	
+	if (!variable_global_exists("width")) global.width = global.preset.width;
+	if (!variable_global_exists("height")) global.height = global.preset.height;
 	global.fullscreen = window_get_fullscreen();
-	
+	if (!variable_global_exists("pixel_smoothing")) global.pixel_smoothing = global.preset.pixel_smoothing;
 	if (!variable_global_exists("show_fps")) global.show_fps = global.preset.show_fps;
-	
-	if (!variable_global_exists("hd_music")) global.hd_music = global.preset.hd_music;
+	if (!variable_global_exists("retro_music")) global.retro_music = global.preset.retro_music;
 	
 	// Save to JSON File
 	var file = file_text_open_write(global.file.options);
@@ -20,8 +15,9 @@ function save_options()
 		Width: global.width,
 		Height: global.height,
 		Fullscreen: global.fullscreen,
+		PixelSmoothing: global.pixel_smoothing,
 		ShowFPS: global.show_fps,
-		HDMusic: global.hd_music,
+		RetroMusic: global.retro_music,
 		
 		KeyUp: global.keybinds.up,
 		KeyDown: global.keybinds.down,
@@ -55,8 +51,9 @@ function load_options()
 			global.width = struct.Width;
 			global.height = struct.Height;
 			global.fullscreen = struct.Fullscreen;
+			global.pixel_smoothing = struct.PixelSmoothing;
 			global.show_fps = struct.ShowFPS;
-			global.hd_music = struct.HDMusic;
+			global.retro_music = struct.RetroMusic;
 			
 			global.keybinds.up = struct.KeyUp;
 			global.keybinds.down = struct.KeyDown;

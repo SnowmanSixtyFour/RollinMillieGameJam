@@ -1,44 +1,12 @@
-function restart_game()
+function set_screen()
 {
-	global.score = 0;
-	
-	global.stamina = global.max_stamina;
-	global.presents = 0;
-	global.hit_at_all = false;
-	
-	global.final_time = "0:00";
-	global.final_rank = "F";
-	
-	global.has_rank = true;
-}
-
-function best_rank_valid()
-{
-	if (global.best_rank != "S"
-		and global.best_rank != "A"
-		and global.best_rank != "B"
-		and global.best_rank != "C"
-		and global.best_rank != "D"
-		and global.best_rank != "F")
+	if (!global.pixel_smoothing)
 	{
-		global.best_rank = "";
-		save_file();
-		
-		return false;
+		surface_resize(application_surface, global.virtual.width, global.virtual.height);
 	}
-	else return true;
-}
-
-function set_fullscreen(fullscreen)
-{
-	window_set_fullscreen(fullscreen);
-}
-
-function play_music(music, priority = 1, loop = false)
-{
-	if (!audio_is_playing(music))
+	else
 	{
-		audio_play_sound(music, priority, loop);
+		surface_resize(application_surface, window_get_width(), window_get_height());
 	}
 }
 
