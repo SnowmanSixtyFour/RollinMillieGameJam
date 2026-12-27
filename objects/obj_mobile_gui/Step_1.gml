@@ -10,7 +10,7 @@ if (global.in_level)
 	if (mouse_x >= run_x * -multiplier && mouse_x <= run_x + run_width * multiplier
 	&& mouse_y >= run_y * -multiplier && mouse_y <= run_y + run_height * multiplier)
 	{
-		if (mouse_check_button(mb_left))
+		if (device_mouse_check_button(1, mb_left))
 		{
 			obj_player.set_running();
 		}
@@ -34,7 +34,7 @@ if (global.in_level)
 	
 	if (usable)
 	{
-		if (mouse_check_button_pressed(mb_left))
+		if (device_mouse_check_button(0, mb_left))
 		{
 			move_x = 0;
 			move_y = 0;
@@ -42,7 +42,7 @@ if (global.in_level)
 			using = true;
 		}
 
-		if (mouse_check_button_released(mb_left))
+		if (device_mouse_check_button(0, mb_left))
 		{
 			using = false;
 	
