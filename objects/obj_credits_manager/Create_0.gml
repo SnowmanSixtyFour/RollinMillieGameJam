@@ -19,6 +19,8 @@ Press F3 to mess with debug mode!
 NO GENERATIVE AI WAS USED
 IN THE MAKING OF THIS GAME.";
 
+// You're the coolest, Android user!
+
 y_pos = global.virtual.height;
 
 add_to_y = 0.5; // Amount to move text by

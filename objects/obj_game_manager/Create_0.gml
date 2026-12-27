@@ -60,7 +60,7 @@ global.virtual =
 global.version = "0.1.0";
 global.debug = false;
 
-global.mobile = false; // Android build
+global.mobile = false; // Mobile build
 global.in_level = false;
 
 // Flags for events
