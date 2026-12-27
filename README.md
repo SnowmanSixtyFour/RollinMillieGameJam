@@ -12,9 +12,9 @@
 
 ### An isometric puzzle game, made with [GameMaker](https://gamemaker.io), for [Week Week Jam #3](https://itch.io/jam/week-week-jam-3).
 
-## About
-Collect as many presents as you can! Run as fast as you can! <b>Rollin' Millie</b> is an isometric puzzle-platformer, with 8-bit inspired graphics and music.
+Run as fast as you can! <b>Rollin' Millie</b> is an isometric puzzle-platformer, with 8-bit inspired graphics and music.
 
+## About
 Made for a game jam in just a week, Rollin' Millie is an addictive game that'll be sure to keep you replaying levels for the best score.
 
 <div align="center"><a href="https://github.com/SnowmanSixtyFour/RollinMillieGameJam"><img src="Repository/Doc/media.png" alt="Media"></a></div>
@@ -33,7 +33,7 @@ The game's code uses [GML](https://manual.gamemaker.io/lts/en/GameMaker_Language
 ## Downloads
 Download the game jam release of the game in [releases](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/releases).
 
-Alternatively, download the game's latest release on [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
+Alternatively, download the game's latest release on [Steam](https://store.steampowered.com/app/5957010/RollinMillie/), [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 ## Credits
 - [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b>, Programmer, Artist
 - [River347](https://river347.bandcamp.com/) - Musician
