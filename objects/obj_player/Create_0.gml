@@ -31,7 +31,7 @@ global.hit_at_all = false;
 
 secret_room = rm_lvl_test;
 
-running = false;
+mobile_move_speed = walk_speed;
 
 // Sprite Variables
 x_scale = 1;
@@ -141,16 +141,12 @@ function set_walking()
 {
 	move_speed = walk_speed;
 	anim_speed = walk_anim_speed;
-	
-	running = false;
 }
 
 function set_running()
 {
 	move_speed = run_speed;
 	anim_speed = run_anim_speed;
-	
-	running = true;
 }
 
 // Stamina

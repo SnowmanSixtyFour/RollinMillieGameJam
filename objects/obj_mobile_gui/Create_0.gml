@@ -4,6 +4,7 @@ if (!global.mobile)
 }
 
 usable = false;
+running = false;
 
 joy_width = 38;
 joy_height = 38;

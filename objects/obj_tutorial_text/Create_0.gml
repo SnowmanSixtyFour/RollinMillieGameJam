@@ -7,8 +7,8 @@ if (!global.mobile)
 }
 else
 {
-	sprint = @"Sprint using the button to
-	your bottom right!";
+	sprint = @"Tap the button to your
+	bottom right to sprint!";
 }
 
 present = @"Presents will refill your stamina,

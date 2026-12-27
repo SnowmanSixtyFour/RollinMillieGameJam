@@ -28,6 +28,11 @@ if (!selecting)
 		draw_text((global.virtual.width / 2), below_logo, start_string);
 		draw_set_halign(fa_left);
 	}
+	
+	if (global.mobile)
+	{
+		if (best_rank_valid()) draw_text(1, bottom_of_screen - 15, $"Best Rank: {global.best_rank}");
+	}
 }
 else
 {

@@ -68,7 +68,9 @@ if (!(horiz_move != 0 or vert_move != 0))
 // If can move
 if (!grabbed_present)
 {
-	move_and_collide(
+	if (!global.mobile)
+	{
+		move_and_collide(
 		horiz_move * move_speed,
 		vert_move * move_speed,
 		collisions,
@@ -77,7 +79,21 @@ if (!grabbed_present)
 		undefined,
 		move_speed,
 		move_speed
-	);
+		);
+	}
+	else
+	{
+		move_and_collide(
+		horiz_move * mobile_move_speed,
+		vert_move * mobile_move_speed,
+		collisions,
+		undefined,
+		undefined,
+		undefined,
+		mobile_move_speed,
+		mobile_move_speed
+		);
+	}
 }
 
 // Grabbed Present
