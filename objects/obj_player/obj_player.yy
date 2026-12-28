@@ -3,7 +3,6 @@
   "%Name":"obj_player",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
@@ -11,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Characters",
-    "path":"folders/Objects/Level/Characters.yy",
+    "path":"folders/Objects/Characters.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -32,12 +31,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_millie_down",
-    "path":"sprites/spr_millie_down/spr_millie_down.yy",
+    "name":"spr_millie_s",
+    "path":"sprites/spr_millie_s/spr_millie_s.yy",
   },
   "spriteMaskId":{
-    "name":"spr_millie_collision_html",
-    "path":"sprites/spr_millie_collision_html/spr_millie_collision_html.yy",
+    "name":"spr_millie_collision",
+    "path":"sprites/spr_millie_collision/spr_millie_collision.yy",
   },
   "visible":true,
 }

@@ -1,1 +1,0 @@
-y_pos = 11; // Amount to raise counter y position by

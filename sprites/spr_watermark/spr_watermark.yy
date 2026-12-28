@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"Watermark",
-    "path":"folders/Sprites/Menus/Watermark.yy",
+    "path":"folders/Sprites/Watermark.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

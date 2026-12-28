@@ -1,48 +1,9 @@
-// Set Variables
+// --- Variables ---
 
-horiz_move = 0;
-vert_move = 0;
-
-walk_speed = 1;
-run_speed = 2;
-walk_anim_speed = 9;
-run_anim_speed = 13;
-
-move_speed = walk_speed;
-anim_speed = walk_anim_speed;
-
-bounce_speed = 8;
-bouncing = false;
-target_x = 0;
-target_y = 0;
-
-flicker_timer = 0;
-flicker_done_timer = 0;
-time_to_flicker_for = 8;
-time_until_flicker_done = 30;
-hit = false;
-
-stamina_to_remove = 0.5; // Stamina to lose while sprinting
-stamina_to_replenish = 0.35; // Stamina recovery while not moving
-stamina_buff = 7; // Stamina to add when grabbing coin
-
-global.stamina = global.max_stamina;
-global.hit_at_all = false;
-
-secret_room = rm_lvl_test;
-
-mobile_move_speed = walk_speed;
-
-afterimage_visible = false;
-afterimage_timer = 0;
-time_until_next_afterimage = 5;
-
-// Sprite Variables
-x_scale = 1;
-depth = -10;
+// Customization
+skin = "classic";
 
 // Camera
-
 player_viewport = 0;
 
 player_camera = camera_create_view(
@@ -54,157 +15,201 @@ player_camera = camera_create_view(
 	noone
 );
 
-follow_player = true;
-
-// Animations
-
-grabbed_present = false;
-present_y = -20;
-
-grabbed_present_timer = 0;
-grabbed_present_max_time = 30; // How long to hold up present
-
-// Room Properties
 view_visible[player_viewport] = true;
-
 view_camera[player_viewport] = player_camera;
-
 view_enabled = true;
 
-collision_tilemap = layer_tilemap_get_id("Tiles_Col");
-
-// Spawn Hard Mode Boss
-if (global.has_rank)
-{
-	if (global.hard_mode)
-	{
-		instance_create_depth(x + 60, y - 60, -10, obj_sideprofile);
-	}
-}
-
-// Rooms
-
-function finish_level()
-{
-	global.final_time = obj_gui_level.timer_display;
-	
-	var rank = "F";
-	
-	var time = obj_level_manager.level_time;
-	var best_time = obj_level_manager.best_time;
-	
-	// In the game jam, ranks are not dependant on score
-	// Simply dont get hit, and beat the best time
-	
-	// Player passed best time
-	if (time <= best_time)
-	{
-		// If player was not hit
-		if (!global.hit_at_all)
-		{
-			if (global.hard_mode)
-			{
-				// S+ rank
-				rank = "S+";
-			}
-			
-			else
-			{
-				// S rank
-				rank = "S";
-			}
-		}
-		
-		// If player was hit
-		else
-		{
-			// Lock out of S rank
-			rank = "A";
-		}
-	}
-	// Player is under best time (ranks A-F)
-	else if (time <= (best_time * 2))
-	{
-		rank = "A";
-	}
-	else if (time <= (best_time * 2.5))
-	{
-		rank = "B";
-	}
-	else if (time <= (best_time * 3))
-	{
-		rank = "C";
-	}
-	else if (time <= (best_time * 4))
-	{
-		rank = "D";
-	}
-	else
-	{
-		rank = "F";
-	}
-	
-	global.final_rank = rank;
-	
-	room_goto(rm_win_screen);
-}
-
-function die()
-{
-	restart_game();
-	audio_stop_all();
-	room_goto(rm_title);
-}
-
-// Animations
-
-function set_sprite(sprite_name)
-{
-	sprite_index = sprite_name;
-	sprite_set_speed(sprite_index, anim_speed, spritespeed_framespersecond);
-}
+camera_follow = true;
 
 // Movement
+horiz_move = 0;
+vert_move = 0;
 
-function set_walking()
+move_speed = 1;
+on_ground = true;
+running = false;
+
+collisions = all;
+
+// Animation
+idle_up = get_sprite(global.sprites.idle_up, skin);
+idle_down = get_sprite(global.sprites.idle_down, skin);
+idle_horiz = get_sprite(global.sprites.idle_horiz, skin);
+idle_uphoriz = get_sprite(global.sprites.idle_uphoriz, skin);
+idle_downhoriz = get_sprite(global.sprites.idle_downhoriz, skin);
+
+walk_up = get_sprite(global.sprites.walk_up, skin);
+walk_down = get_sprite(global.sprites.walk_down, skin);
+walk_horiz = get_sprite(global.sprites.walk_horiz, skin);
+walk_uphoriz = get_sprite(global.sprites.walk_uphoriz, skin);
+walk_downhoriz = get_sprite(global.sprites.walk_downhoriz, skin);
+
+run_up = get_sprite(global.sprites.run_up, skin);
+run_down = get_sprite(global.sprites.run_down, skin);
+run_horiz = get_sprite(global.sprites.run_horiz, skin);
+run_uphoriz = get_sprite(global.sprites.run_uphoriz, skin);
+run_downhoriz = get_sprite(global.sprites.run_downhoriz, skin);
+
+collect = get_sprite(global.sprites.collect, skin);
+
+x_scale = 1;
+
+anim_speed = 0;
+walk_anim_speed = 20;
+run_anim_speed = 10;
+
+depth = 0;
+
+// --- Step ---
+
+// Interpolate
+global.time.VariableInterpolate("x", "player_x");
+global.time.VariableInterpolate("y", "player_y");
+
+// During Step
+step = function()
 {
-	move_speed = walk_speed;
-	anim_speed = walk_anim_speed;
-}
-
-function set_running()
-{
-	move_speed = run_speed;
-	anim_speed = run_anim_speed;
-}
-
-// Stamina
-
-function max_out_stamina()
-{
-	global.stamina = global.max_stamina;
-}
-
-function deplete_stamina()
-{
-	new_stamina = global.stamina - stamina_to_remove;
+	// Get Input
+	horiz_move = IotaGetInput("right") - IotaGetInput("left");
+	vert_move = IotaGetInput("down") - IotaGetInput("up");
 	
-	if (new_stamina >= 0) global.stamina = new_stamina;
-	else if (new_stamina < 1) global.stamina = 0;
+	// Movement
+	move_and_collide(
+		horiz_move * move_speed,
+		vert_move * move_speed,
+		collisions,
+		undefined,
+		undefined,
+		undefined,
+		move_speed,
+		move_speed
+	);
+	
+	// Camera
+	
+	if (camera_follow)
+	{
+		var new_cam_x = x - (global.virtual.width / 2);
+		var new_cam_y = y - (global.virtual.height / 2);
+	
+		// Prevent camera from leaving room
+		new_cam_x = clamp(new_cam_x, 0, room_width - global.virtual.width);
+		new_cam_y = clamp(new_cam_y, 0, room_height - global.virtual.height);
+	
+		camera_set_view_pos(player_camera, new_cam_x, new_cam_y);
+	}
+	
+	// Animate
+	
+	// Running Sprites
+	if (running)
+	{
+		// Animations
+		move_up = run_up;
+		move_down = run_down;
+		move_horiz = run_horiz;
+		move_uphoriz = run_uphoriz;
+		move_downhoriz = run_downhoriz;
+		
+		// Speed
+		anim_speed = run_anim_speed;
+	}
+	
+	// Walking Sprites
+	else
+	{
+		// Animations
+		move_up = walk_up;
+		move_down = walk_down;
+		move_horiz = walk_horiz;
+		move_uphoriz = walk_uphoriz;
+		move_downhoriz = walk_downhoriz;
+		
+		// Speed
+		anim_speed = walk_anim_speed;
+	}
+	
+	// Set Animation Speed
+	sprite_set_speed(sprite_index, run_anim_speed, global.time.GetUpdateFrequency());
+	
+	// Set Sprites
+	if (on_ground)
+	{
+		// Moving
+		if (horiz_move != 0 or vert_move != 0)
+		{
+			// Up
+			if (vert_move < 0)
+			{
+				if (horiz_move != 0) sprite_index = move_uphoriz;
+				else sprite_index = move_up;
+			}
+			
+			// Down
+			else if (vert_move > 0)
+			{
+				if (horiz_move != 0) sprite_index = move_downhoriz;
+				else sprite_index = move_down;
+			}
+			
+			// Horizontal
+			else if (horiz_move != 0) sprite_index = move_horiz;
+			
+			// Flip Sprite
+			if (horiz_move > 0) x_scale = -1;
+			else x_scale = 1;
+		}
+		
+		// Standing
+		else
+		{
+			if (sprite_index = move_up) sprite_index = idle_up;
+			if (sprite_index = move_down) sprite_index = idle_down;
+			if (sprite_index = move_horiz) sprite_index = idle_horiz;
+			if (sprite_index = move_uphoriz) sprite_index = idle_uphoriz;
+			if (sprite_index = move_downhoriz) sprite_index = idle_downhoriz;
+		}
+	}
 }
 
-function recover_stamina()
-{
-	new_stamina = global.stamina + stamina_to_replenish;
-	
-	if (new_stamina <= global.max_stamina) global.stamina = new_stamina;
-	else if (new_stamina > (global.max_stamina - 1)) global.stamina = global.max_stamina;
-}
+global.time.AddTickMethod(step);
 
-function buff_stamina()
+// --- Functions ---
+
+function get_sprite(sprite_name, skin_name = "")
 {
-	new_stamina = global.stamina + stamina_buff;
+	try
+	{
+		var has_skin = false;
+		var new_skin = "";
+		
+		// Set skin
+		if (skin_name != "")
+		{
+			has_skin = true;
+			new_skin = "_" + skin_name;
+		}
+		
+		// Look for sprite
+		var sprite = asset_get_index(sprite_name);
+		if (has_skin) sprite = asset_get_index(sprite_name + new_skin);
+		
+		// Sprite is valid
+		if (sprite_exists(sprite))
+		{
+			return sprite;
+		}
+		
+		// Sprite does not exist
+		else
+		{
+			return spr_millie_unknown;
+		}
+	}
 	
-	if (new_stamina <= global.max_stamina) global.stamina = new_stamina;
-	else global.stamina = global.max_stamina;
+	// Invalid sprite
+	catch (e)
+	{
+		return spr_millie_unknown;
+	}
 }
