@@ -23,6 +23,8 @@ function set_screen()
 	}
 	
 	// Pixel Smoothing
+	surface_resize(application_surface, global.preset.width, global.preset.height);
+	/*
 	if (!global.pixel_smoothing)
 	{
 		surface_resize(application_surface, global.virtual.width, global.virtual.height);
@@ -31,6 +33,7 @@ function set_screen()
 	{
 		surface_resize(application_surface, window_get_width(), window_get_height());
 	}
+	*/
 }
 
 function key_to_string(argument0)

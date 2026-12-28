@@ -7,7 +7,6 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_63728A29","path":"rooms/rm_initialize/rm_initialize.yy",},
-    {"name":"inst_79488790","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[

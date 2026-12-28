@@ -6,7 +6,7 @@ function save_options()
 	if (!variable_global_exists("height")) global.height = global.preset.height;
 	if (!variable_global_exists("framerate")) global.framerate = global.preset.framerate;
 	global.fullscreen = window_get_fullscreen();
-	if (!variable_global_exists("pixel_smoothing")) global.pixel_smoothing = global.preset.pixel_smoothing;
+	// if (!variable_global_exists("pixel_smoothing")) global.pixel_smoothing = global.preset.pixel_smoothing;
 	if (!variable_global_exists("show_fps")) global.show_fps = global.preset.show_fps;
 	if (!variable_global_exists("retro_music")) global.retro_music = global.preset.retro_music;
 	
@@ -19,7 +19,7 @@ function save_options()
 		Height: global.height,
 		FPS: global.framerate,
 		Fullscreen: global.fullscreen,
-		PixelSmoothing: global.pixel_smoothing,
+		// PixelSmoothing: global.pixel_smoothing,
 		ShowFPS: global.show_fps,
 		RetroMusic: global.retro_music,
 		
@@ -56,7 +56,7 @@ function load_options()
 			global.height = struct.Height;
 			global.framerate = struct.FPS;
 			global.fullscreen = struct.Fullscreen;
-			global.pixel_smoothing = struct.PixelSmoothing;
+			// global.pixel_smoothing = struct.PixelSmoothing;
 			global.show_fps = struct.ShowFPS;
 			global.retro_music = struct.RetroMusic;
 			
