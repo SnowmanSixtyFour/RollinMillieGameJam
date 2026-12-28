@@ -67,8 +67,11 @@ global.mobile = (os_type == os_android or os_type == os_ios);
 global.html = (os_type == os_browser);
 
 // Load Data
-load_options();
-load_file();
+if (!global.mobile && !global.html)
+{
+	load_options();
+	load_file();
+}
 
 // Set Framerate
 global.time = new IotaClock();
