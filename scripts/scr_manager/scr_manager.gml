@@ -1,5 +1,28 @@
 function set_screen()
 {
+	// Window Size
+	window_set_size(global.width, global.height);
+	window_center();
+	
+	// Fullscreen
+	window_set_fullscreen(global.fullscreen);
+	
+	// Framerate
+	switch (global.framerate)
+	{
+		// Unlimited
+	    case -1:
+	        display_set_timing_method(tm_systemtiming);
+	    break;
+		
+		// Capped
+	    default:
+	        display_set_timing_method(tm_sleep);
+	        game_set_speed(global.framerate, gamespeed_fps);
+	    break;
+	}
+	
+	// Pixel Smoothing
 	if (!global.pixel_smoothing)
 	{
 		surface_resize(application_surface, global.virtual.width, global.virtual.height);
@@ -10,8 +33,8 @@ function set_screen()
 	}
 }
 
-function key_to_string(argument0){
-	
+function key_to_string(argument0)
+{
 	switch argument0
 	{
 		case	65:		return "A"       

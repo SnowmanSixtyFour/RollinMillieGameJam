@@ -1,3 +1,5 @@
+/// @desc Save File
+
 function save_file()
 {
 	// if (!variable_global_exists("intro")) global.intro = global.preset.intro;

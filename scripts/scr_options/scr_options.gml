@@ -1,7 +1,10 @@
+/// @desc Options
+
 function save_options()
 {
 	if (!variable_global_exists("width")) global.width = global.preset.width;
 	if (!variable_global_exists("height")) global.height = global.preset.height;
+	if (!variable_global_exists("framerate")) global.framerate = global.preset.framerate;
 	global.fullscreen = window_get_fullscreen();
 	if (!variable_global_exists("pixel_smoothing")) global.pixel_smoothing = global.preset.pixel_smoothing;
 	if (!variable_global_exists("show_fps")) global.show_fps = global.preset.show_fps;
@@ -14,6 +17,7 @@ function save_options()
 	{
 		Width: global.width,
 		Height: global.height,
+		FPS: global.framerate,
 		Fullscreen: global.fullscreen,
 		PixelSmoothing: global.pixel_smoothing,
 		ShowFPS: global.show_fps,
@@ -50,6 +54,7 @@ function load_options()
 			
 			global.width = struct.Width;
 			global.height = struct.Height;
+			global.framerate = struct.FPS;
 			global.fullscreen = struct.Fullscreen;
 			global.pixel_smoothing = struct.PixelSmoothing;
 			global.show_fps = struct.ShowFPS;
@@ -64,7 +69,7 @@ function load_options()
 			global.keybinds.jump = struct.KeyJump;
 			global.keybinds.run = struct.KeyRun;
 			
-			set_fullscreen(global.fullscreen);
+			set_screen();
 			
 			// Finish Reading
 			file_text_close(file);

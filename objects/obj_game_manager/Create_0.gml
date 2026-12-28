@@ -1,18 +1,22 @@
+/// @desc Initialize Game
+
 /*
 Rollin' Millie
 
 Created by Snowman64
 Music by River347
 
-Made for Week Week Jam #3
-https://itch.io/jam/week-week-jam-3
-
-Assets Used
+Additional Assets
 Key Value to String - u/thatsmytrunks
+iota - JujuAdams
 
 Code is licensed under the GNU GPL v3.0.
+
 All non-code assets (such as art and music)
 are owned by their respective creators.
+
+Additional assets are licensed under public
+domain, or the MIT license.
 */
 
 // Set Groups
@@ -28,6 +32,7 @@ global.preset =
 	// Options
 	width: 768,
 	height: 432,
+	framerate: 60,
 	pixel_smoothing: false,
 	show_fps: false,
 	retro_music: false,
@@ -52,18 +57,29 @@ global.virtual =
 };
 
 // Game Properties
-global.version = "0.1.0";
+global.version = "0.2.0";
 global.debug = false;
+
+global.mobile = (os_type == os_android or os_type == os_ios);
+global.html = (os_type == os_browser);
 
 // Load Data
 load_options();
 load_file();
 
-// Set Window Properties
-window_set_size(global.width, global.height);
-window_center();
+// Set Framerate
+global.time = new IotaClock();
+global.time.SetUpdateFrequency(60);
 
-set_screen();
+// Set Input
+global.time.DefineInputMomentary("up", false);
+global.time.DefineInputMomentary("down", false);
+global.time.DefineInputMomentary("left", false);
+global.time.DefineInputMomentary("right", false);
+global.time.DefineInputMomentary("confirm", false);
+global.time.DefineInputMomentary("cancel", false);
+global.time.DefineInputMomentary("jump", false);
+global.time.DefineInputMomentary("run", false);
 
 // Load Assets
 var alphabet = " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]";
@@ -71,5 +87,5 @@ global.fnt_press_start = font_add_sprite_ext(spr_font_press_start, alphabet, tru
 global.fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, true, 0);
 draw_set_font(global.fnt_press_start);
 
-// Go to Watermark
-room_goto(rm_watermark);
+// End Initialization
+room_goto(rm_lvl_test);

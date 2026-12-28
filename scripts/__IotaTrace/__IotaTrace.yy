@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_state_functions",
+  "%Name":"__IotaTrace",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_state_functions",
+  "name":"__IotaTrace",
   "parent":{
-    "name":"State",
-    "path":"folders/Scripts/State.yy",
+    "name":"(System)",
+    "path":"folders/iota/(System).yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
