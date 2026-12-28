@@ -3,6 +3,24 @@
 // Customization
 skin = "classic";
 
+// Camera
+player_viewport = 0;
+
+player_camera = camera_create_view(
+	0,
+	0,
+	global.virtual.width,
+	global.virtual.height,
+	0,
+	noone
+);
+
+view_visible[player_viewport] = true;
+view_camera[player_viewport] = player_camera;
+view_enabled = true;
+
+camera_follow = true;
+
 // Movement
 horiz_move = 0;
 vert_move = 0;
@@ -36,6 +54,10 @@ collect = get_sprite(global.sprites.collect, skin);
 
 x_scale = 1;
 
+anim_speed = 0;
+walk_anim_speed = 20;
+run_anim_speed = 10;
+
 depth = 0;
 
 // --- Step ---
@@ -63,29 +85,57 @@ step = function()
 		move_speed
 	);
 	
+	// Camera
+	
+	if (camera_follow)
+	{
+		var new_cam_x = x - (global.virtual.width / 2);
+		var new_cam_y = y - (global.virtual.height / 2);
+	
+		// Prevent camera from leaving room
+		new_cam_x = clamp(new_cam_x, 0, room_width - global.virtual.width);
+		new_cam_y = clamp(new_cam_y, 0, room_height - global.virtual.height);
+	
+		camera_set_view_pos(player_camera, new_cam_x, new_cam_y);
+	}
+	
 	// Animate
 	
 	// Running Sprites
 	if (running)
 	{
+		// Animations
 		move_up = run_up;
 		move_down = run_down;
 		move_horiz = run_horiz;
 		move_uphoriz = run_uphoriz;
 		move_downhoriz = run_downhoriz;
+		
+		// Speed
+		anim_speed = run_anim_speed;
 	}
+	
 	// Walking Sprites
 	else
 	{
+		// Animations
 		move_up = walk_up;
 		move_down = walk_down;
 		move_horiz = walk_horiz;
 		move_uphoriz = walk_uphoriz;
 		move_downhoriz = walk_downhoriz;
+		
+		// Speed
+		anim_speed = walk_anim_speed;
 	}
 	
+	// Set Animation Speed
+	sprite_set_speed(sprite_index, run_anim_speed, global.time.GetUpdateFrequency());
+	
+	// Set Sprites
 	if (on_ground)
 	{
+		// Moving
 		if (horiz_move != 0 or vert_move != 0)
 		{
 			// Up
@@ -109,6 +159,16 @@ step = function()
 			if (horiz_move > 0) x_scale = -1;
 			else x_scale = 1;
 		}
+		
+		// Standing
+		else
+		{
+			if (sprite_index = move_up) sprite_index = idle_up;
+			if (sprite_index = move_down) sprite_index = idle_down;
+			if (sprite_index = move_horiz) sprite_index = idle_horiz;
+			if (sprite_index = move_uphoriz) sprite_index = idle_uphoriz;
+			if (sprite_index = move_downhoriz) sprite_index = idle_downhoriz;
+		}
 	}
 }
 
@@ -116,7 +176,6 @@ global.time.AddTickMethod(step);
 
 // --- Functions ---
 
-// Set Sprite
 function get_sprite(sprite_name, skin_name = "")
 {
 	try
