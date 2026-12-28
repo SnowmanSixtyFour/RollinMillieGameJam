@@ -88,4 +88,4 @@ global.fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, t
 draw_set_font(global.fnt_press_start);
 
 // End Initialization
-room_goto(rm_lvl_test);
+room_goto(rm_lvl_winter);
