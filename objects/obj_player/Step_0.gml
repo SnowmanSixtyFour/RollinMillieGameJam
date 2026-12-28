@@ -1,3 +1,14 @@
+// After Image
+
+// After Image
+afterimage_timer++;
+if (afterimage_timer >= time_until_next_afterimage)
+{
+	afterimage_timer = 0;
+	
+	if (afterimage_visible) instance_create_depth(x, y, (depth + 1), obj_player_afterimage);
+}
+
 // Move Player
 
 if (global.mobile)
@@ -44,18 +55,27 @@ if (global.stamina > 0)
 	{
 		if (keyboard_check(global.keybinds.run))
 		{
+			afterimage_visible = true;
+			
 			set_running();
-		
 			deplete_stamina();
 		}
 		else
 		{
+			afterimage_visible = false;
+			
 			set_walking();
 		}
+	}
+	else
+	{
+		afterimage_visible = false;
 	}
 }
 else
 {
+	afterimage_visible = false;
+	
 	set_walking();
 }
 
@@ -107,6 +127,7 @@ else
 // Grabbed Present
 if (grabbed_present)
 {
+	afterimage_visible = false;
 	set_sprite(spr_millie_collect);
 }
 
@@ -244,6 +265,12 @@ if (place_meeting(x, y, obj_exit_door))
 	{
 		room_goto(secret_room);
 	}
+}
+
+// Side Profile
+if (place_meeting(x, y, obj_sideprofile))
+{
+	die();
 }
 
 // Christmas Tree Presents

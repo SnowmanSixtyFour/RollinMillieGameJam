@@ -33,6 +33,10 @@ secret_room = rm_lvl_test;
 
 mobile_move_speed = walk_speed;
 
+afterimage_visible = false;
+afterimage_timer = 0;
+time_until_next_afterimage = 5;
+
 // Sprite Variables
 x_scale = 1;
 depth = -10;
@@ -70,9 +74,12 @@ view_enabled = true;
 collision_tilemap = layer_tilemap_get_id("Tiles_Col");
 
 // Spawn Hard Mode Boss
-if (global.hard_mode)
+if (global.has_rank)
 {
-	instance_create_depth(x + 20, y - 30, -10, obj_sideprofile);
+	if (global.hard_mode)
+	{
+		instance_create_depth(x + 60, y - 60, -10, obj_sideprofile);
+	}
 }
 
 // Rooms
@@ -95,8 +102,17 @@ function finish_level()
 		// If player was not hit
 		if (!global.hit_at_all)
 		{
-			// Perfect S rank
-			rank = "S";
+			if (global.hard_mode)
+			{
+				// S+ rank
+				rank = "S+";
+			}
+			
+			else
+			{
+				// S rank
+				rank = "S";
+			}
 		}
 		
 		// If player was hit
@@ -131,6 +147,13 @@ function finish_level()
 	global.final_rank = rank;
 	
 	room_goto(rm_win_screen);
+}
+
+function die()
+{
+	restart_game();
+	audio_stop_all();
+	room_goto(rm_title);
 }
 
 // Animations

@@ -35,6 +35,9 @@
     "name":"spr_side_profile",
     "path":"sprites/spr_side_profile/spr_side_profile.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_side_profile_collision",
+    "path":"sprites/spr_side_profile_collision/spr_side_profile_collision.yy",
+  },
   "visible":true,
 }

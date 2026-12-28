@@ -45,7 +45,7 @@ else
 	draw_text((global.virtual.width / 2), options_pos + (padding * 3), "Quit");
 	
 	draw_set_halign(fa_left);
-	if (best_rank_valid()) draw_text((global.virtual.width - 28), options_pos, $"[{global.best_rank}]");
+	if (best_rank_valid()) draw_text((global.virtual.width - 32), options_pos, $"[{global.best_rank}]");
 	
 	// Selection
 	draw_text(selection_padding, (options_pos + (padding * selected_button + 1)), "-");

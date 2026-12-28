@@ -39,17 +39,19 @@ else
 	// This logic is TERRIBLE, I know, but it's for the game jam
 	
 	if (
-		(global.best_rank == "A" and global.final_rank == "S")
+		(global.best_rank == "S" and global.final_rank == "S+")
+		or (global.best_rank == "A" and global.final_rank == "S")
 		or (global.best_rank == "B" and global.final_rank == "A")
 		or (global.best_rank == "C" and global.final_rank == "B")
 		or (global.best_rank == "D" and global.final_rank == "C")
 		or (global.best_rank == "F" and global.final_rank == "D")
+		or (global.best_rank == "")
 		)
 	{
 		global.best_rank = global.final_rank;
+		if (!global.html) save_file();
 	}
 }
-if (!global.html) save_file();
 
 // Restart Music Fade
 audio_sound_gain(mus_title, 1, 0);

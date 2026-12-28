@@ -30,7 +30,7 @@ else level_button_colour = #ABABAB;
 // Prevent cheaters from using HD music without the proper rank
 if (!global.html)
 {
-	if (!(global.best_rank == "S" or global.best_rank == "A"))
+	if (!(global.best_rank == "S+" or global.best_rank == "S" or global.best_rank == "A"))
 	{
 		global.hd_music = false;
 		global.hd_music_toggled = true;
