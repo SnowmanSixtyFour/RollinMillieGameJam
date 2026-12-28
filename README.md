@@ -10,9 +10,9 @@
 <a href="https://www.gnu.org/licenses/gpl-3.0.en.html"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" height="28" alt="GNU General Public License v3.0"></a>
 <br>
 
-### An isometric puzzle game, made with [GameMaker](https://gamemaker.io), for [Week Week Jam #3](https://itch.io/jam/week-week-jam-3).
+### Run as fast as you can!
 
-Run as fast as you can! <b>Rollin' Millie</b> is an isometric puzzle-platformer, with 8-bit inspired graphics and music.
+<b>Rollin' Millie</b> is an isometric puzzle-platformer, with 8-bit inspired graphics and music.
 
 ## About
 Made for a game jam in just a week, Rollin' Millie is an addictive game that'll be sure to keep you replaying levels for the best score.

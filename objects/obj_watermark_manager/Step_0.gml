@@ -10,7 +10,7 @@ if (appeared)
 {
 	if (!cant_appear_again)
 	{
-		set_sprite(spr_jam_watermark_fade_in);
+		set_sprite(spr_watermark_fade_in);
 	}
 	cant_appear_again = true;
 }
