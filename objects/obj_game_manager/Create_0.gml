@@ -26,7 +26,7 @@ domain, or the MIT license.
 
 // Macros
 
-#macro DEBUG false
+#macro DEBUG true
 
 // Set Groups
 
@@ -67,26 +67,36 @@ global.virtual =
 
 // Game Properties
 global.version = "0.2.0";
-
 global.mobile = (os_type == os_android or os_type == os_ios);
-global.html = (os_type == os_browser);
 
 // Set Default Values
 global.show_fps = false;
 
-// Load Data
-if (!global.mobile && !global.html)
+// Load Data (PC, stored in AppData/Roaming)
+if (!global.mobile)
 {
 	load_options();
 	load_file();
 }
 
-if (global.mobile)
+// Load Data (Mobile)
+else
 {
+	// Controls
+	global.keybinds.confirm = mb_left;
+	
+	// Screen Settings
+	surface_resize(application_surface, global.preset.width, global.preset.height);
+	
+	// Debug Mode
 	if (DEBUG)
 	{
 		global.show_fps = true;
 	}
+	
+	// Load Files
+	load_options_mobile();
+	load_file_mobile();
 }
 
 // Set Framerate

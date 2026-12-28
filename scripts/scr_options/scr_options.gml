@@ -1,5 +1,7 @@
 /// @desc Options
 
+// --- PC ---
+
 function save_options()
 {
 	if (!variable_global_exists("width")) global.width = global.preset.width;
@@ -97,4 +99,14 @@ function load_options()
 		// Load New Options
 		load_options();
 	}
+}
+
+// --- Mobile ---
+
+function save_options_mobile()
+{
+}
+
+function load_options_mobile()
+{
 }

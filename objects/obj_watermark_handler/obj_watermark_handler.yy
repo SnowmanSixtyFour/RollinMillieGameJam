@@ -9,8 +9,8 @@
   "name":"obj_watermark_handler",
   "overriddenProperties":[],
   "parent":{
-    "name":"Menus",
-    "path":"folders/Objects/Handlers/Menus.yy",
+    "name":"Menu",
+    "path":"folders/Objects/Handlers/Menu.yy",
   },
   "parentObjectId":null,
   "persistent":false,

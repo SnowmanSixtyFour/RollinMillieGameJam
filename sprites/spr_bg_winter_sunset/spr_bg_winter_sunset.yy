@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"Winter",
-    "path":"folders/Sprites/Backgrounds/Winter.yy",
+    "path":"folders/Sprites/Backgrounds/Level/Winter.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

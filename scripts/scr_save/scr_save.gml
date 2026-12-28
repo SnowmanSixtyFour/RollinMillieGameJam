@@ -1,5 +1,7 @@
 /// @desc Save File
 
+// --- PC ---
+
 function save_file()
 {
 	// if (!variable_global_exists("intro")) global.intro = global.preset.intro;
@@ -56,4 +58,14 @@ function load_file()
 		// Load New Options
 		load_file();
 	}
+}
+
+// --- Mobile ---
+
+function save_file_mobile()
+{
+}
+
+function load_file_mobile()
+{
 }
