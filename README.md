@@ -25,6 +25,7 @@ Made for a game jam in just a week, Rollin' Millie is an addictive game that'll 
 - Chiptune music by River347, inspired by 8-bit video game soundtracks
 - Ranking system from F to A, including an S rank for perfect runs
 - An optional remixed version of the game's soundtrack, locked behind high ranks
+- A Hard Mode (with an additional S+ rank) only for the worthy
 
 ## Compiling
 ### GameMaker
