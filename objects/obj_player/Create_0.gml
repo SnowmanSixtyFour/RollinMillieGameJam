@@ -69,6 +69,12 @@ view_enabled = true;
 
 collision_tilemap = layer_tilemap_get_id("Tiles_Col");
 
+// Spawn Hard Mode Boss
+if (global.hard_mode)
+{
+	instance_create_depth(x + 20, y - 30, -10, obj_sideprofile);
+}
+
 // Rooms
 
 function finish_level()

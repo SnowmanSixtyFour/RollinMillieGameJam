@@ -17,15 +17,17 @@ disabled = "OFF";
 // Options
 
 selected_button = 0;
-max_buttons = 3;
+max_buttons = 4;
 
 selection_padding = 12;
 
 options_pos = 32;
 option_padding = 16;
 
-if (global.best_rank == "S" or global.best_rank == "A") hd_music_colour = c_white;
+if (global.best_rank == "S+" or global.best_rank == "S" or global.best_rank == "A") hd_music_colour = c_white;
 else hd_music_colour = #ABABAB;
+
+hard_mode_colour = #FF0101;
 
 // Functions
 

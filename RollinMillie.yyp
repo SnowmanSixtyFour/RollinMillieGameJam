@@ -67,6 +67,8 @@
     {"id":{"name":"obj_mobile_gui","path":"objects/obj_mobile_gui/obj_mobile_gui.yy",},},
     {"id":{"name":"obj_options_manager","path":"objects/obj_options_manager/obj_options_manager.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_sideprofile_afterimage","path":"objects/obj_sideprofile_afterimage/obj_sideprofile_afterimage.yy",},},
+    {"id":{"name":"obj_sideprofile","path":"objects/obj_sideprofile/obj_sideprofile.yy",},},
     {"id":{"name":"obj_snowball","path":"objects/obj_snowball/obj_snowball.yy",},},
     {"id":{"name":"obj_spring","path":"objects/obj_spring/obj_spring.yy",},},
     {"id":{"name":"obj_title_manager","path":"objects/obj_title_manager/obj_title_manager.yy",},},

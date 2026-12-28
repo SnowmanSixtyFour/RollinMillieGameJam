@@ -14,7 +14,8 @@ function restart_game()
 
 function best_rank_valid()
 {
-	if (global.best_rank != "S"
+	if (global.best_rank != "S+"
+		and global.best_rank != "S"
 		and global.best_rank != "A"
 		and global.best_rank != "B"
 		and global.best_rank != "C"

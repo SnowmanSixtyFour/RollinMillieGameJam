@@ -57,15 +57,21 @@ global.virtual =
 // Set Global Variables
 
 // Game Properties
-global.version = "0.1.0";
+global.version = "0.1.1";
 global.debug = false;
 
 global.mobile = false;
-global.html = true;
+global.html = false;
+switch (os_type)
+{
+    case os_android: global.mobile = true; break;
+    case os_browser: global.html = true; break;
+}
 
 // Flags for events
 global.in_level = false;
 global.hd_music_toggled = false;
+global.hard_mode = false;
 
 // Game values
 global.score = 0;

@@ -26,7 +26,9 @@ draw_text(options_pos, options_pos, ("Fullscreen: " + string(global.fullscreen ?
 draw_text(options_pos, options_pos + option_padding, "Show FPS: " + string(global.show_fps ? enabled : disabled));
 draw_text_colour(options_pos, options_pos + (option_padding * 2), "HD Music: " + string(global.hd_music ? enabled : disabled),
 				hd_music_colour, hd_music_colour, hd_music_colour, hd_music_colour, true);
-draw_text(options_pos, options_pos + (option_padding * 3), "Back");
+draw_text_colour(options_pos, options_pos + (option_padding * 3), "Hard Mode: " + string(global.hard_mode ? enabled : disabled),
+				hard_mode_colour, hard_mode_colour, hard_mode_colour, hard_mode_colour, true);
+draw_text(options_pos, options_pos + (option_padding * 4), "Back");
 
 draw_text(selection_padding, (options_pos + (option_padding * selected_button + 1)), "-");
 draw_set_halign(fa_right);
