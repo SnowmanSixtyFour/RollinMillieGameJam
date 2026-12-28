@@ -4,7 +4,7 @@
 var display_frames = $"FPS: {game_get_speed(gamespeed_fps)}";
 
 // Convert total used memory to MB
-var memory = debug_event("DumpMemory").totalUsed / (1024 * 1024);
+var memory = debug_event("DumpMemory", true).totalUsed / (1024 * 1024);
 
 // Display Memory
 var display_memory = $"Memory: {memory} MB";

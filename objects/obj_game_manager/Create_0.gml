@@ -19,6 +19,10 @@ Additional assets are licensed under public
 domain, or the MIT license.
 */
 
+// Macros
+
+#macro DEBUG_MODE false
+
 // Set Groups
 
 global.file =
@@ -58,7 +62,6 @@ global.virtual =
 
 // Game Properties
 global.version = "0.2.0";
-global.debug = false;
 
 global.mobile = (os_type == os_android or os_type == os_ios);
 global.html = (os_type == os_browser);

@@ -83,6 +83,9 @@ function load_options()
 			// Rewrite Options
 			file_delete(global.file.options);
 			save_options();
+			
+			// Reload Options
+			load_options();
 		}
 	}
 	
