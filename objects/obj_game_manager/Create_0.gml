@@ -6,6 +6,11 @@ Rollin' Millie
 Created by Snowman64
 Music by River347
 
+Originally developed from Dec. 21 - 27, 2026
+For Week Week Jam #3, came in 1st place scoring 49/50 points
+
+0.2.0 developed from Dec. 27, 2026 onwards
+
 Additional Assets
 Key Value to String - u/thatsmytrunks
 iota - JujuAdams
@@ -21,7 +26,7 @@ domain, or the MIT license.
 
 // Macros
 
-#macro DEBUG_MODE false
+#macro DEBUG false
 
 // Set Groups
 
@@ -66,11 +71,22 @@ global.version = "0.2.0";
 global.mobile = (os_type == os_android or os_type == os_ios);
 global.html = (os_type == os_browser);
 
+// Set Default Values
+global.show_fps = false;
+
 // Load Data
 if (!global.mobile && !global.html)
 {
 	load_options();
 	load_file();
+}
+
+if (global.mobile)
+{
+	if (DEBUG)
+	{
+		global.show_fps = true;
+	}
 }
 
 // Set Framerate
@@ -94,4 +110,4 @@ global.fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, t
 draw_set_font(global.fnt_press_start);
 
 // End Initialization
-room_goto(rm_lvl_winter);
+room_goto(rm_watermark);

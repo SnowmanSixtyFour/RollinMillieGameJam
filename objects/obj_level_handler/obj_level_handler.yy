@@ -8,8 +8,8 @@
   "name":"obj_level_handler",
   "overriddenProperties":[],
   "parent":{
-    "name":"Handlers",
-    "path":"folders/Objects/Handlers.yy",
+    "name":"Levels",
+    "path":"folders/Objects/Handlers/Levels.yy",
   },
   "parentObjectId":null,
   "persistent":false,

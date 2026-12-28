@@ -8,7 +8,7 @@ if (sprite_index == spr_watermark_fade_out)
 // Fade In
 if (sprite_index == spr_watermark_fade_in)
 {
-	set_sprite(spr_watermark);
+	sprite_index = spr_watermark;
 	
 	if (sfx_hasnt_played)
 	{
@@ -23,6 +23,6 @@ if (sprite_index == spr_watermark)
 {
 	if (fade_out)
 	{
-		set_sprite(spr_watermark_fade_out);
+		sprite_index = spr_watermark_fade_out;
 	}
 }
