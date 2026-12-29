@@ -1,3 +1,17 @@
+// Visuals
+circle_rotation = 0;
+circle_rotation_speed = 0.25;
+
+press_start_visible = false;
+
+press_start_timer = 0;
+press_start_countdown = 25;
+press_start_visible = true;
+
+start_string = $"Press {key_to_string(global.keybinds.confirm)} to Start!";
+if (global.mobile) start_string = "Tap Anywhere to Start!";
+
+// Transition
 move_transition = false;
 transition_finished = false;
 
@@ -7,10 +21,29 @@ transition_edge = -12;
 transition_speed = 6;
 trans_depth = -1;
 
+// Step
 step = function()
 {
+	// Visuals
+	circle_rotation += circle_rotation_speed;
+	
+	press_start_timer++;
+	if (press_start_timer >= press_start_countdown)
+	{
+		press_start_timer = 0;
+		press_start_visible = !press_start_visible;
+	}
+	
 	// Confirm
-	if (IotaGetInput("confirm")) move_transition = true;
+	if (!move_transition)
+	{
+		if (IotaGetInput("confirm"))
+		{
+			move_transition = true;
+			
+			press_start_countdown /= 5;
+		}
+	}
 	
 	// Transition into Menu
 	if (move_transition)
