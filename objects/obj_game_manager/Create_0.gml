@@ -24,9 +24,9 @@ Additional assets are licensed under public
 domain, or the MIT license.
 */
 
-// Macros
+// Debug
 
-#macro DEBUG true
+global.debug = false;
 
 // Set Groups
 
@@ -68,7 +68,8 @@ global.virtual =
 // Game Properties
 global.version = "0.2.0";
 
-global.mobile = (os_type == os_android or os_type == os_ios);
+// global.mobile = (os_type == os_android or os_type == os_ios);
+global.mobile = true;
 
 // Set Default Values
 global.show_fps = false;
@@ -90,7 +91,7 @@ else
 	surface_resize(application_surface, global.preset.width, global.preset.height);
 	
 	// Debug Mode
-	if (DEBUG)
+	if (global.debug)
 	{
 		global.show_fps = true;
 	}
