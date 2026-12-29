@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_millie_s",
-    "path":"sprites/spr_millie_s/spr_millie_s.yy",
+    "name":"spr_millie_s_classic",
+    "path":"sprites/spr_millie_s_classic/spr_millie_s_classic.yy",
   },
   "spriteMaskId":{
     "name":"spr_millie_collision",

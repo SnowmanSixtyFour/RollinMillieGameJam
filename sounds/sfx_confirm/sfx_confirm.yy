@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"sfx_item_drop_retro",
+  "%Name":"sfx_confirm",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.040770974,
+  "duration":0.43891156,
   "exportDir":"",
-  "name":"sfx_item_drop_retro",
+  "name":"sfx_confirm",
   "parent":{
     "name":"SFX",
     "path":"folders/Audio/SFX.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"sfx_item_drop_retro.wav",
+  "soundFile":"sfx_confirm.wav",
   "volume":1.0,
 }
