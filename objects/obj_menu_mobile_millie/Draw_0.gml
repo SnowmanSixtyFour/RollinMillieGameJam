@@ -1,4 +1,4 @@
-draw_sprite(sprite_index, image_index, x, y);
+draw_sprite(sprite_index, image_index, x, new_millie_y);
 
 if (global.debug)
 {

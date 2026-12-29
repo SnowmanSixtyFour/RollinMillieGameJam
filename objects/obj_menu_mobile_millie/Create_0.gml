@@ -18,9 +18,21 @@ nose_boop_height = y + 87;
 unboop_timer = 0;
 time_until_unbooped = 40;
 
+// Lerp
+lerp_speed = 0.1;
+millie_target_y = 7;
+millie_y = millie_target_y + 30;
+
+// Interpolate
+global.time.VariableInterpolate("millie_y", "new_millie_y");
+
 // Step
 step = function()
 {
+	// Move on Start
+	millie_y = lerp(millie_y, millie_target_y, lerp_speed);
+	
+	// Tapped
 	if (IotaGetInput("confirm"))
 	{
 		// Nose boop

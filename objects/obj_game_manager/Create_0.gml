@@ -68,8 +68,7 @@ global.virtual =
 // Game Properties
 global.version = "0.2.0";
 
-// global.mobile = (os_type == os_android or os_type == os_ios);
-global.mobile = true;
+global.mobile = (os_type == os_android or os_type == os_ios);
 
 // Set Default Values
 global.show_fps = false;
