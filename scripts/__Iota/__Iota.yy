@@ -6,7 +6,7 @@
   "name":"__Iota",
   "parent":{
     "name":"(System)",
-    "path":"folders/iota/(System).yy",
+    "path":"folders/Plugins/iota/(System).yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

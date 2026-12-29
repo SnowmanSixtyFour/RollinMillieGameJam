@@ -26,7 +26,7 @@ domain, or the MIT license.
 
 // Debug
 
-global.debug = false;
+global.debug = true;
 
 // Set Groups
 
@@ -55,6 +55,7 @@ global.keybinds =
 	right: vk_right,
 	confirm: vk_enter,
 	cancel: vk_escape,
+	debug: vk_f3,
 	jump: ord("Z"),
 	run: ord("X"),
 };
@@ -121,4 +122,6 @@ global.fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, t
 draw_set_font(global.fnt_press_start);
 
 // End Initialization
-room_goto(rm_watermark);
+// room_goto(rm_watermark);
+
+room_goto(rm_level_editor);

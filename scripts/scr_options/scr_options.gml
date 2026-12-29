@@ -31,6 +31,7 @@ function save_options()
 		KeyRight: global.keybinds.right,
 		KeyConfirm: global.keybinds.confirm,
 		KeyCancel: global.keybinds.cancel,
+		KeyDebug: global.keybinds.debug,
 		KeyJump: global.keybinds.jump,
 		KeyRun: global.keybinds.run,
 	};
@@ -68,6 +69,7 @@ function load_options()
 			global.keybinds.right = struct.KeyRight;
 			global.keybinds.confirm = struct.KeyConfirm;
 			global.keybinds.cancel = struct.KeyCancel;
+			global.keybinds.debug = struct.KeyDebug;
 			global.keybinds.jump = struct.KeyJump;
 			global.keybinds.run = struct.KeyRun;
 			

@@ -39,13 +39,20 @@ HTML5 versions of the game are playable on web browsers on [Newgrounds](https://
 ## Credits
 - [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b>, Programmer, Artist
 - [River347](https://river347.bandcamp.com/) - Musician
-### Extensions
+### Plugins
 - [iota](https://github.com/JujuAdams/iota/)
+- [ImGM](https://github.com/knno/ImGM)
 
 No AI was used in the making of this game.
 # Copyright
+#### Rollin' Millie
 Created by Snowman64 2026. Source code is free to use and edit under its [license](https://github.com/SnowmanSixtyFour/RollinMillieGameJam?tab=License-1-ov-file).
 
-iota created by [JujuAdams](https://github.com/JujuAdams).
+Its [Terms of Service](https://github.com/SnowmanSixtyFour/RollinMillieGameJam?tab=security-ov-file) and [Privacy Policy](https://github.com/SnowmanSixtyFour/RollinMillieGameJam?tab=security-ov-file) can be found in [security](https://github.com/SnowmanSixtyFour/RollinMillieGameJam?tab=security-ov-file).
 
+#### MIT License
+- iota created by [JujuAdams](https://github.com/JujuAdams).
+- ImGM (ImGui Wrapper) created by [knno](https://github.com/knno) and [JujuAdams](https://github.com/JujuAdams).
+
+#### GameMaker
 GameMaker is owned by YoYo Games.

@@ -6,7 +6,7 @@
   "name":"IotaSkipInterpolation",
   "parent":{
     "name":"iota",
-    "path":"folders/iota.yy",
+    "path":"folders/Plugins/iota.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
