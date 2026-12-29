@@ -35,7 +35,7 @@ The game's code uses [GML](https://manual.gamemaker.io/lts/en/GameMaker_Language
 ## Downloads
 Download the game's latest releases for PC and Mobile devices on [Steam](https://store.steampowered.com/app/5957010/Rollin_Millie/), [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 
-HTML5 versions of the game are updated less consistently, but playable on web browsers on [Newgrounds](https://www.newgrounds.com/portal/view/1070990), or [itch.io](https://snowman64.itch.io/rollin-millie) and [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
+HTML5 versions of the game are playable on web browsers on [Newgrounds](https://www.newgrounds.com/portal/view/1070990), or [itch.io](https://snowman64.itch.io/rollin-millie) and [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233), but are not officially maintained.
 ## Credits
 - [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b>, Programmer, Artist
 - [River347](https://river347.bandcamp.com/) - Musician
