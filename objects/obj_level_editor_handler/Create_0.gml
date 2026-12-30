@@ -37,6 +37,11 @@ function exit_tilemap_editor()
 	}
 }
 
+function exit_level_editor()
+{
+	room_goto(rm_menu);
+}
+
 // Saving and Loading
 
 function save_level()

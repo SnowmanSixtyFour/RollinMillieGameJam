@@ -10,8 +10,8 @@
   "name":"obj_tilemap_editor",
   "overriddenProperties":[],
   "parent":{
-    "name":"Editor",
-    "path":"folders/Objects/Editor.yy",
+    "name":"SubEditor",
+    "path":"folders/Objects/Handlers/Editor/SubEditor.yy",
   },
   "parentObjectId":null,
   "persistent":false,

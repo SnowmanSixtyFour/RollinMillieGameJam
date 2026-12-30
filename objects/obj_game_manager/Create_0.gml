@@ -105,8 +105,15 @@ global.time.DefineInputMomentary("up", false);
 global.time.DefineInputMomentary("down", false);
 global.time.DefineInputMomentary("left", false);
 global.time.DefineInputMomentary("right", false);
+
+global.time.DefineInputMomentary("up_press", false);
+global.time.DefineInputMomentary("down_press", false);
+global.time.DefineInputMomentary("left_press", false);
+global.time.DefineInputMomentary("right_press", false);
+
 global.time.DefineInputMomentary("confirm", false);
 global.time.DefineInputMomentary("cancel", false);
+
 global.time.DefineInputMomentary("jump", false);
 global.time.DefineInputMomentary("run", false);
 

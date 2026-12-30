@@ -13,6 +13,7 @@ global.time.VariableInterpolate("transition_y", "new_transition_y");
 // Step
 step = function()
 {
+	// Move Transition
 	if (transition_y <= global.virtual.height) transition_y += trans_move_speed;
 }
 

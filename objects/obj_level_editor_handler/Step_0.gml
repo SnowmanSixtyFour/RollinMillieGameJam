@@ -27,6 +27,11 @@ if (!testing)
 			{
 				prompt_load = true;
 			});
+			
+			ui_button("Exit Level Editor", level_properties, function()
+			{
+				exit_level_editor();
+			});
 		}
 	
 		// Tilemap Editor
