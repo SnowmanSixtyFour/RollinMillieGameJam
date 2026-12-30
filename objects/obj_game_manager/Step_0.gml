@@ -13,3 +13,6 @@ global.time.SetInput("run", keyboard_check_pressed(global.keybinds.run));
 
 // Update Framerate
 global.time.Update();
+
+// Keep Aspect Ratio
+surface_resize(application_surface, global.preset.width, global.preset.height);

@@ -26,7 +26,7 @@ domain, or the MIT license.
 
 // Debug
 
-global.debug = true;
+global.debug = false;
 
 // Set Groups
 
@@ -41,6 +41,7 @@ global.preset =
 	// Options
 	width: 768,
 	height: 432,
+	fullscreen: false,
 	framerate: 60,
 	pixel_smoothing: false,
 	show_fps: false,
@@ -85,15 +86,6 @@ else
 {
 	// Controls
 	global.keybinds.confirm = mb_left;
-	
-	// Screen Settings
-	surface_resize(application_surface, global.preset.width, global.preset.height);
-	
-	// Debug Mode
-	if (global.debug)
-	{
-		global.show_fps = true;
-	}
 	
 	// Load Files
 	load_options_mobile();
