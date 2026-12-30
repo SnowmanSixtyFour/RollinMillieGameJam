@@ -1,5 +1,8 @@
 /// @desc Initialize Editor, Functions
 
+// Stop Music
+audio_stop_all();
+
 // --- Variables ---
 
 // State

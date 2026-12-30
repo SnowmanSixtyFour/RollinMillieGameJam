@@ -96,7 +96,7 @@ function leave_title()
 {
 	if (!global.mobile)
 	{
-		room_goto(rm_menu);
+		room_goto(rm_level_editor);
 	}
 	else
 	{

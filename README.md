@@ -9,10 +9,6 @@
 <a href="https://manual.gamemaker.io/lts/en/GameMaker_Language.htm"><img src="https://img.shields.io/badge/GML-&logoColor=fff" height="28" alt="GML"></a>
 <a href="https://www.gnu.org/licenses/gpl-3.0.en.html"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" height="28" alt="GNU General Public License v3.0"></a>
 <br>
-<a href="http://www.jujuadams.com/iota/"><img src="https://img.shields.io/badge/-iota-inactive?style=flat" height="28" alt="iota"></a>
-<a href="https://knno.github.io/ImGM/"><img src="https://img.shields.io/badge/-ImGM-blue?style=flat" height="28" alt="ImGM"></a>
-<a href="https://github.com/stoozey/SSave"><img src="https://img.shields.io/badge/-SSave-green?style=flat" height="28" alt="SSave"></a>
-<br>
 
 ### Run as fast as you can!
 
