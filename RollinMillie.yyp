@@ -177,6 +177,7 @@
     {"id":{"name":"spr_millie_walk_s_classic","path":"sprites/spr_millie_walk_s_classic/spr_millie_walk_s_classic.yy",},},
     {"id":{"name":"spr_millie_walk_sh_classic","path":"sprites/spr_millie_walk_sh_classic/spr_millie_walk_sh_classic.yy",},},
     {"id":{"name":"spr_tileset_test","path":"sprites/spr_tileset_test/spr_tileset_test.yy",},},
+    {"id":{"name":"spr_transition_gradient","path":"sprites/spr_transition_gradient/spr_transition_gradient.yy",},},
     {"id":{"name":"spr_transition_spikes","path":"sprites/spr_transition_spikes/spr_transition_spikes.yy",},},
     {"id":{"name":"spr_watermark_fade_in","path":"sprites/spr_watermark_fade_in/spr_watermark_fade_in.yy",},},
     {"id":{"name":"spr_watermark_fade_out","path":"sprites/spr_watermark_fade_out/spr_watermark_fade_out.yy",},},

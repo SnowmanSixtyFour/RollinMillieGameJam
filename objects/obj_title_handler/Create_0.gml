@@ -41,6 +41,7 @@ global.time.VariableInterpolate("logo_y", "new_logo_y");
 global.time.VariableInterpolate("start_y", "new_start_y");
 global.time.VariableInterpolate("credits_y", "new_credits_y");
 global.time.VariableInterpolate("version_y", "new_version_y");
+global.time.VariableInterpolate("transition_x", "new_transition_x");
 
 // Step
 step = function()

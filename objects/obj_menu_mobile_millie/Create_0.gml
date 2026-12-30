@@ -63,7 +63,7 @@ step = function()
 		if (unboop_timer >= (time_until_unbooped / 2))
 		{
 			unboop_timer = 0;
-			boop_counter--;
+			if (boop_counter > 0) boop_counter--;
 		}
 	}
 }
