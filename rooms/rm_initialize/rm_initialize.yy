@@ -18,8 +18,8 @@
   ],
   "name":"rm_initialize",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"Startup",
+    "path":"folders/Rooms/Startup.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

@@ -1,3 +1,5 @@
+/// @desc Initialize Main Menu
+
 // Transition
 transition_y = -12;
 trans_move_speed = 6;
@@ -10,13 +12,15 @@ text_padding = 8;
 text_spacing = 16;
 
 options = [
-"Start Game",
-"Level Editor",
-"Back"
+	"Start Game",
+	"Options",
+	"Credits",
+	"Level Editor",
+	"Back",
 ];
 
 selected_option = 0;
-new_selected_option = 0;
+new_selected_option = 0; // Hold selection before applying
 
 // Position
 x = ((global.virtual.width / 2) - (width / 2)); // Center
@@ -56,7 +60,7 @@ step = function()
 	// Go Back to Title
 	if (IotaGetInput("cancel"))
 	{
-		go_to_title();
+		room_goto(rm_title);
 	}
 	
 	// On Confirm
@@ -64,21 +68,34 @@ step = function()
 	{
 		switch (selected_option)
 		{
+			// Start Game
 			case 0:
 				room_goto(rm_lvl_winter);
 				break;
 			
+			// Options
 			case 1:
+				room_goto(rm_options);
+				break;
+			
+			// Credits
+			case 2:
+				room_goto(rm_credits);
+				break;
+			
+			// Level Editor
+			case 3:
 				room_goto(rm_level_editor);
 				break;
 			
-			case 2:
-				go_to_title();
+			// Back
+			case 4:
+				room_goto(rm_title);
 				break;
 			
 			// Could not find an option
 			default:
-				show_debug_message("Error! Button could not be used.");
+				print_error();
 				break;
 		}
 	}
@@ -88,7 +105,7 @@ global.time.AddTickMethod(step);
 
 // Functions
 
-function go_to_title()
+function print_error()
 {
-	room_goto(rm_title);
+	show_debug_message("Error! Button could not be used.");
 }

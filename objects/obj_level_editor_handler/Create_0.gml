@@ -12,10 +12,13 @@ testing = false;
 level_editor = "Level Editor";
 level_properties = "Level Properties";
 tilemap_editor = "Tilemap Editor";
+object_editor = "Object Editor";
 
 prompt_load = false;
 properties_visible = true;
+
 tilemap_editor_open = false;
+object_editor_open = false;
 
 // Objects
 selectable_objects = [/* TODO: Add all objects (obj_snowman, obj_coin, etc.) */];
@@ -24,6 +27,7 @@ selectable_objects = [/* TODO: Add all objects (obj_snowman, obj_coin, etc.) */]
 default_x = 20;
 default_y = 20;
 default_width = 240;
+default_height = 100;
 
 // --- Functions ---
 
@@ -32,6 +36,14 @@ default_width = 240;
 function exit_tilemap_editor()
 {
 	with (obj_tilemap_editor)
+	{
+		instance_destroy();
+	}
+}
+
+function exit_object_editor()
+{
+	with (obj_object_editor)
 	{
 		instance_destroy();
 	}

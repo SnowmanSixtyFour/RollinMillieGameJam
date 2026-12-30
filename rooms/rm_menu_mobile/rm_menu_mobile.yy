@@ -23,7 +23,7 @@
   "name":"rm_menu_mobile",
   "parent":{
     "name":"Mobile",
-    "path":"folders/Rooms/Mobile.yy",
+    "path":"folders/Rooms/Menus/Mobile.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

@@ -7,7 +7,6 @@ draw_sprite_ext(sprite_index, image_index,
 				0, c_white, 1);
 
 // Options
-draw_set_valign(fa_top);
 draw_set_halign(fa_left);
 for (var i = 0; i < array_length(options); i++)
 {

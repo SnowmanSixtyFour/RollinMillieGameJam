@@ -38,11 +38,23 @@ if (!testing)
 		if (tilemap_editor_open)
 		{
 			ui_position(default_x, default_y);
-			ui_size(default_width, 50);
+			ui_size(200, 50);
 		
 			ui_button("Exit Tilemap Editor", tilemap_editor, function()
 			{
 				exit_tilemap_editor();
+			});
+		}
+		
+		// Object Editor
+		else if (object_editor_open)
+		{
+			ui_position(default_x, default_y);
+			ui_size(default_width, 150);
+			
+			ui_button("Exit Object Editor", object_editor, function()
+			{
+				exit_object_editor();
 			});
 		}
 	
@@ -50,12 +62,20 @@ if (!testing)
 		else
 		{
 			ui_position(default_x, default_y);
-			ui_size(default_width, 50);
+			ui_size(default_width, default_height);
 		
 			// Buttons
+			
+			// Open Tilemap Editor
 			ui_button("Edit Tilemap", level_editor, function()
 			{
 				instance_create_depth(0, 0, depth, obj_tilemap_editor);
+			});
+			
+			// Open Object Editor
+			ui_button("Edit Objects", level_editor, function()
+			{
+				instance_create_depth(0, 0, depth, obj_object_editor);
 			});
 		}
 	}
@@ -63,7 +83,7 @@ if (!testing)
 	{
 		var warning = ui_yes_no("Reset Current Level?",
 		"Are you sure you wish to reset the current level?\n\nAny unsaved data will be lost.",
-		"New Level", "Cancel");
+		"Load", "Cancel");
 	
 		// Reset Existing Level
 		if (warning == true)
@@ -80,6 +100,7 @@ if (!testing)
 	}
 	
 	// Check Flags
-	properties_visible = !tilemap_editor_open;
+	properties_visible = !tilemap_editor_open && !object_editor_open;
 	tilemap_editor_open = instance_number(obj_tilemap_editor) > 0;
+	object_editor_open = instance_number(obj_object_editor) > 0;
 }

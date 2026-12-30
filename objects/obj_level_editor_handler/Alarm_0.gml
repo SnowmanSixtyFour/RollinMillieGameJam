@@ -1,5 +1,7 @@
 /// @desc Continue Loading Level
 
+// For the start of the load, see the bottom of Create
+
 var new_level = ssave_get(ssave_config_level, $"{global.level_name}_");
 
 global.level_display_name = new_level.get("display_name");
