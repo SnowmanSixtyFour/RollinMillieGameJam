@@ -16,7 +16,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"ImGM",
-    "path":"folders/Plugins/ImGM.yy",
+    "path":"folders/Plugins/iota/ImGM.yy",
   },
   "parentObjectId":null,
   "persistent":true,

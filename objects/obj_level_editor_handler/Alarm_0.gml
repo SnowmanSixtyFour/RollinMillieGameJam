@@ -2,6 +2,8 @@
 
 var new_level = ssave_get(ssave_config_level, $"{global.level_name}_");
 
+global.level_display_name = new_level.get("display_name");
+
 var instances = new_level.get("instances");
 var tilemap = new_level.get("tilemap");
 

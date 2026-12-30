@@ -6,7 +6,7 @@
   "name":"__ImGM",
   "parent":{
     "name":"Scripts",
-    "path":"folders/Plugins/ImGM/Scripts.yy",
+    "path":"folders/Plugins/iota/ImGM/Scripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

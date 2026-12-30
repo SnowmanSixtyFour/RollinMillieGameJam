@@ -46,6 +46,9 @@ function save_level()
 	var save_instances = [];
 	var save_tilemap = [];
 	
+	// Save Level Info
+	new_level.set("display_name", global.level_display_name);
+	
 	// Save Objects
 	var objects = [/* TODO: Add all objects (obj_snowman, obj_coin, etc.) */];
 	for (var i = 0; i < array_length(objects); i++)
