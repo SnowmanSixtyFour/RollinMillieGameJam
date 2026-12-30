@@ -6,7 +6,7 @@
   "name":"ImGui_Extras",
   "parent":{
     "name":"ImGui",
-    "path":"folders/Plugins/iota/ImGM/Scripts/ImGui.yy",
+    "path":"folders/Plugins/ImGM/Scripts/ImGui.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

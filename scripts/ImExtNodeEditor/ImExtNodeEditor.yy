@@ -6,7 +6,7 @@
   "name":"ImExtNodeEditor",
   "parent":{
     "name":"ImExt",
-    "path":"folders/Plugins/iota/ImGM/Scripts/ImExt.yy",
+    "path":"folders/Plugins/ImGM/Scripts/ImExt.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -101,7 +101,7 @@ else
 }
 
 // Level Data
-global.level_display_name = "Test";
+global.level_display_name = "Test Level";
 global.level_name = "test";
 
 // Set Framerate

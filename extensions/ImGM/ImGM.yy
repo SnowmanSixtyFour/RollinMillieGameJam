@@ -660,7 +660,7 @@
   "packageId":"",
   "parent":{
     "name":"Extensions",
-    "path":"folders/Plugins/iota/ImGM/Extensions.yy",
+    "path":"folders/Plugins/ImGM/Extensions.yy",
   },
   "productId":"",
   "resourceType":"GMExtension",

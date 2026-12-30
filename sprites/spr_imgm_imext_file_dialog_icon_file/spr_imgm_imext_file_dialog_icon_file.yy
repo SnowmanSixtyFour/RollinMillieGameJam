@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"Sprites",
-    "path":"folders/Plugins/iota/ImGM/Sprites.yy",
+    "path":"folders/Plugins/ImGM/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
