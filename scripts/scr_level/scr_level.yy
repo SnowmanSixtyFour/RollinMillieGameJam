@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_level",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_level",
+  "parent":{
+    "name":"Files",
+    "path":"folders/Scripts/Files.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

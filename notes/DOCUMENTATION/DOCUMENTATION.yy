@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"DOCUMENTATION",
+  "name":"DOCUMENTATION",
+  "parent":{
+    "name":"SSave",
+    "path":"folders/Plugins/SSave.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

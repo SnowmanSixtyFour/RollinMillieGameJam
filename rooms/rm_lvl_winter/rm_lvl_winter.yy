@@ -1,16 +1,16 @@
 {
   "$GMRoom":"v1",
-  "%Name":"rm_lvl_winter_1",
+  "%Name":"rm_lvl_winter",
   "creationCodeFile":"",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_4DC30BCD","path":"rooms/rm_lvl_winter_1/rm_lvl_winter_1.yy",},
-    {"name":"inst_56354F9E","path":"rooms/rm_lvl_winter_1/rm_lvl_winter_1.yy",},
-    {"name":"inst_30F11501","path":"rooms/rm_lvl_winter_1/rm_lvl_winter_1.yy",},
-    {"name":"inst_4D147F47","path":"rooms/rm_lvl_winter_1/rm_lvl_winter_1.yy",},
-    {"name":"inst_1C74F1AB","path":"rooms/rm_lvl_winter_1/rm_lvl_winter_1.yy",},
+    {"name":"inst_4DC30BCD","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
+    {"name":"inst_56354F9E","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
+    {"name":"inst_30F11501","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
+    {"name":"inst_4D147F47","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
+    {"name":"inst_1C74F1AB","path":"rooms/rm_lvl_winter/rm_lvl_winter.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -42,7 +42,7 @@
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
-  "name":"rm_lvl_winter_1",
+  "name":"rm_lvl_winter",
   "parent":{
     "name":"Winter",
     "path":"folders/Rooms/Levels/Winter.yy",

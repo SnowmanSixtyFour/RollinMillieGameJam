@@ -68,7 +68,6 @@ global.virtual =
 
 // Game Properties
 global.version = "0.2.0";
-
 global.mobile = (os_type == os_android or os_type == os_ios);
 
 // Set Default Values
@@ -101,6 +100,10 @@ else
 	load_file_mobile();
 }
 
+// Level Data
+global.level_display_name = "Test";
+global.level_name = "test";
+
 // Set Framerate
 global.time = new IotaClock();
 global.time.SetUpdateFrequency(60);
@@ -122,6 +125,4 @@ global.fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, t
 draw_set_font(global.fnt_press_start);
 
 // End Initialization
-// room_goto(rm_watermark);
-
-room_goto(rm_level_editor);
+room_goto(rm_watermark);
