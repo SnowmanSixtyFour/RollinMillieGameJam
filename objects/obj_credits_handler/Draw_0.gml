@@ -32,5 +32,13 @@ text_colour = c_white;
 draw_text_colour(x, new_credits_y, "\n\n\n\n\n\n\n\n\n\n\n\n\n\nKey to String - u/thatsmytrunks",
 				text_colour, text_colour, text_colour, text_colour, 1);
 
+text_colour = yellow;
+draw_text_colour(x, new_credits_y, "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSpecial Thanks",
+				text_colour, text_colour, text_colour, text_colour, 1);
+
+text_colour = c_white;
+draw_text_colour(x, new_credits_y, "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGameMaker - Engine and Tutorials",
+				text_colour, text_colour, text_colour, text_colour, 1);
+
 // Reset Font
 draw_set_font(global.fnt_press_start);

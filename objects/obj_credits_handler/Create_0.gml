@@ -6,7 +6,7 @@ x = (global.virtual.width / 2)
 credits_y = global.virtual.height;
 
 move_speed = 0.25;
-credits_end_goal = -300;
+credits_end_goal = -360;
 
 // Interpolate
 global.time.VariableInterpolate("credits_y", "new_credits_y");
