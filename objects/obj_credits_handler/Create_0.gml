@@ -1,7 +1,12 @@
 /// @desc Move Credits
 
-// Variables
-credits_y = 0;
+yellow = #FFFF01;
+
+x = (global.virtual.width / 2)
+credits_y = global.virtual.height;
+
+move_speed = 0.25;
+credits_end_goal = -300;
 
 // Interpolate
 global.time.VariableInterpolate("credits_y", "new_credits_y");
@@ -9,6 +14,14 @@ global.time.VariableInterpolate("credits_y", "new_credits_y");
 // Step
 step = function()
 {
+	// --- Credits ---
+	
+	// Move Text
+	credits_y -= move_speed;
+	
+	// End Credits
+	if (credits_y <= credits_end_goal) room_goto(rm_menu);
+	
 	// --- Input ---
 	
 	// PC

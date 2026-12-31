@@ -11,10 +11,6 @@ For Week Week Jam #3, came in 1st place scoring 49/50 points
 
 0.2.0 developed from Dec. 27, 2026 onwards
 
-Additional Assets
-Key Value to String - u/thatsmytrunks
-iota - JujuAdams
-
 Code is licensed under the GNU GPL v3.0.
 
 All non-code assets (such as art and music)
@@ -124,4 +120,4 @@ global.fnt_vcr_osd_mono = font_add_sprite_ext(spr_font_vcr_osd_mono, alphabet, t
 draw_set_font(global.fnt_press_start);
 
 // End Initialization
-room_goto(rm_watermark);
+room_goto(rm_credits);

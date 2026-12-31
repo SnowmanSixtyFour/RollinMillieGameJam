@@ -40,6 +40,10 @@ video_options =
 
 audio_options =
 [
+	"Master",
+	"Music",
+	"SFX",
+	"Back",
 ];
 
 controls_options =
@@ -52,6 +56,7 @@ selected_option = 0;
 new_selected_option = 0; // Hold selection before applying
 
 can_select = true;
+can_choose_option = false;
 
 start_x = 2;
 start_y = 16;
@@ -64,6 +69,9 @@ enum Menu {
 }
 
 current_menu = Menu.Options;
+
+// Start on Main Options
+change_menu(Menu.Options);
 
 // --- Update ---
 
@@ -80,10 +88,10 @@ step = function()
 	// In Main Options
 	if (current_menu == Menu.Options)
 	{
-		current_options = main_options;
-		
 		if (IotaGetInput("confirm"))
 		{
+			can_choose_option = false;
+			
 			switch (selected_option)
 			{
 				// Video
@@ -108,9 +116,11 @@ step = function()
 				
 				// Could not find an option
 				default:
-					print_error();
 					break;
 			}
+			
+			// Delay before allowing another selection
+			alarm_set(0, 5);
 		}
 		
 		// Go Back to Menu
@@ -130,55 +140,87 @@ step = function()
 	}
 	
 	// During SubMenus
-	if (current_menu == Menu.Video)
+	if (can_choose_option)
 	{
-		// Set Options
-		current_options = video_options;
-		
-		// Update Options
-		video_options[0] = $"Fullscreen: {global.fullscreen ? on : off}";
-		video_options[1] = $"FPS: {global.framerate}";
-		video_options[2] = $"Show Stats: {global.show_fps ? on : off}";
-		
-		// On Confirm
-		if (IotaGetInput("confirm"))
+		if (current_menu == Menu.Video)
 		{
-			switch (selected_option)
+			// Update Options
+			video_options[0] = $"Fullscreen: {global.fullscreen ? on : off}";
+			video_options[1] = $"FPS: {global.framerate}";
+			video_options[2] = $"Show Stats: {global.show_fps ? on : off}";
+		
+			// On Left/Right
+			if (IotaGetInput("left_press") || IotaGetInput("right_press"))
 			{
-				// Fullscreen
-				case 0:
-					global.fullscreen = !global.fullscreen;
-					window_set_fullscreen(global.fullscreen);
-					break;
+				var input_direction = IotaGetInput("right_press") - IotaGetInput("left_press");
+			
+				switch (selected_option)
+				{
+					// Framerate
+					case 1:
+						if (input_direction > 0)
+						{
+							global.framerate++;
+						}
+						else if (input_direction < 0)
+						{
+							global.framerate--;
+						}
+						break;
 				
-				// Framerate
-				case 1:
-					break;
+					default:
+						break;
+				}
+			}
+		
+			// On Confirm
+			if (IotaGetInput("confirm"))
+			{
+				switch (selected_option)
+				{
+					// Fullscreen
+					case 0:
+						global.fullscreen = !global.fullscreen;
+						window_set_fullscreen(global.fullscreen);
+						break;
 				
-				// Show FPS
-				case 2:
-					global.show_fps = !global.show_fps;
-					break;
+					// Show FPS
+					case 2:
+						global.show_fps = !global.show_fps;
+						break;
 				
-				// Back
-				case 3:
-					change_menu(Menu.Options);
-					save_options();
-					break;
+					// Back
+					case 3:
+						change_menu(Menu.Options);
+						save_options();
+						break;
 				
-				default:
-					print_error();
-					break;
+					default:
+						break;
+				}
 			}
 		}
-	}
-	else if (current_menu == Menu.Audio)
-	{
-		current_options = audio_options;
-	}
-	else if (current_menu == Menu.Controls)
-	{
-		current_options = controls_options;
+		else if (current_menu == Menu.Audio)
+		{
+			// On Confirm
+			if (IotaGetInput("confirm"))
+			{
+				switch (selected_option)
+				{
+					// Back
+					case 3:
+						change_menu(Menu.Options);
+						save_options();
+						break;
+				
+					default:
+						break;
+				}
+			}
+		}
+		else if (current_menu == Menu.Controls)
+		{
+		}
 	}
 	
 	// Select Option
@@ -201,9 +243,30 @@ function print_error()
 
 function change_menu(new_menu = Menu.Options)
 {
-	// Update Options Menu
 	current_menu = new_menu;
 	
+	if (current_menu == Menu.Video)
+	{
+		menu_name = name_video;
+		current_options = video_options;
+	}
+	else if (current_menu == Menu.Audio)
+	{
+		menu_name = name_audio;
+		current_options = audio_options;
+	}
+	else if (current_menu == Menu.Controls)
+	{
+		menu_name = name_controls;
+		current_options = controls_options;
+	}
+	else
+	{
+		menu_name = name_options;
+		current_options = main_options;
+	}
+	
 	// Reset Selection
+	new_selected_option = 0;
 	selected_option = 0;
 }
