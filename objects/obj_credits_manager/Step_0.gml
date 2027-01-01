@@ -1,3 +1,7 @@
+// Music
+if (global.hd_music) play_music(mus_title_hd);
+else play_music(mus_title);
+
 // Move Credits
 if (y_pos < end_value)
 {

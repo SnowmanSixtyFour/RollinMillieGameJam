@@ -1,3 +1,13 @@
+// Music
+if (global.has_rank)
+{
+	stop_music(mus_title);
+	stop_music(mus_title_hd);
+	
+	if (global.hd_music) play_music(mus_level_hd);
+	else play_music(mus_level);
+}
+
 // Hide Collision Tilemap
 layer_get_visible(collision_tilemap)
 {

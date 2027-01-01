@@ -1,3 +1,6 @@
+// Stop Music
+audio_stop_all();
+
 // Variables
 anim_speed = 12;
 

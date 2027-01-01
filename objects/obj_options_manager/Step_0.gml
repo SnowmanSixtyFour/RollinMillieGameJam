@@ -1,3 +1,7 @@
+// Music
+if (global.hd_music) play_music(mus_title_hd);
+else play_music(mus_title);
+
 // BG
 
 bg_position += bg_move_speed;

@@ -42,6 +42,14 @@ function play_music(music, priority = 1, loop = false)
 	}
 }
 
+function stop_music(music)
+{
+	if (audio_is_playing(music))
+	{
+		audio_stop_sound(music);
+	}
+}
+
 /// @desc Returns a string for a virtual keyboard key
 /// @param KeyValue
 function key_to_string(argument0){
