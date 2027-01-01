@@ -45,17 +45,18 @@ else
 		)
 	{
 		global.best_rank = global.final_rank;
-		
-		// Achievements
-		if (global.newgrounds_release)
-		{
-			if (global.final_rank == "S")
-			{
-				ng_unlockmedal(96295);
-			}
-		}
 	}
 }
+
+// S Rank Achievement
+if (global.newgrounds_release)
+{
+	if (global.final_rank == "S")
+	{
+		ng_unlockmedal(96295);
+	}
+}
+
 save_file();
 
 // Functions

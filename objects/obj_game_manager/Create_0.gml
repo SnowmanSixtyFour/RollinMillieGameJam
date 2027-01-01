@@ -85,6 +85,7 @@ if (global.newgrounds_release)
 {
 	ng_connect("63558:n5qWWovz", "Itu7xDZBwDR9DOMONrkwyA==");
 	ng_initialize_medals_and_scoreboard();
+	ng_request_login();
 }
 
 // Load Assets
