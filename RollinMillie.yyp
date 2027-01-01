@@ -3,6 +3,8 @@
   "%Name":"RollinMillie",
   "AudioGroups":[
     {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"ag_music","exportDir":"","name":"ag_music","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"ag_sfx","exportDir":"","name":"ag_sfx","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
   "configs":{
     "children":[],
@@ -44,6 +46,7 @@
     {"$GMFolder":"","%Name":"Startup","folderPath":"folders/Rooms/Startup.yy","name":"Startup","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Files","folderPath":"folders/Scripts/Files.yy","name":"Files","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"SubOptions","folderPath":"folders/Scripts/Files/SubOptions.yy","name":"SubOptions","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Scripts/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"State","folderPath":"folders/Scripts/State.yy","name":"State","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"String","folderPath":"folders/Scripts/State/String.yy","name":"String","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -137,6 +140,7 @@
     {"id":{"name":"IotaIsAlarm","path":"scripts/IotaIsAlarm/IotaIsAlarm.yy",},},
     {"id":{"name":"IotaIsClock","path":"scripts/IotaIsClock/IotaIsClock.yy",},},
     {"id":{"name":"IotaSkipInterpolation","path":"scripts/IotaSkipInterpolation/IotaSkipInterpolation.yy",},},
+    {"id":{"name":"scr_audio_settings","path":"scripts/scr_audio_settings/scr_audio_settings.yy",},},
     {"id":{"name":"scr_key_to_string","path":"scripts/scr_key_to_string/scr_key_to_string.yy",},},
     {"id":{"name":"scr_level","path":"scripts/scr_level/scr_level.yy",},},
     {"id":{"name":"scr_manager","path":"scripts/scr_manager/scr_manager.yy",},},

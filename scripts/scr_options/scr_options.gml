@@ -9,7 +9,11 @@ function save_options()
 	if (!variable_global_exists("framerate")) global.framerate = global.preset.framerate;
 	if (!variable_global_exists("fullscreen")) global.fullscreen = global.preset.fullscreen;
 	if (!variable_global_exists("show_fps")) global.show_fps = global.preset.show_fps;
-	if (!variable_global_exists("retro_music")) global.retro_music = global.preset.retro_music;
+	
+	if (!variable_global_exists("volume_master")) global.volume_master = global.preset.volume_master;
+	if (!variable_global_exists("volume_music")) global.volume_music = global.preset.volume_music;
+	if (!variable_global_exists("volume_sfx")) global.volume_sfx = global.preset.volume_sfx;
+	if (!variable_global_exists("classic_music")) global.classic_music = global.preset.classic_music;
 	
 	// Save to JSON File
 	var file = file_text_open_write(global.file.options);
@@ -21,7 +25,11 @@ function save_options()
 		FPS: global.framerate,
 		Fullscreen: global.fullscreen,
 		ShowFPS: global.show_fps,
-		RetroMusic: global.retro_music,
+		
+		VolumeMaster: global.volume_master,
+		VolumeMusic: global.volume_music,
+		VolumeSFX: global.volume_sfx,
+		ClassicMusic: global.classic_music,
 		
 		KeyUp: global.keybinds.up,
 		KeyDown: global.keybinds.down,
@@ -58,7 +66,11 @@ function load_options()
 			global.framerate = struct.FPS;
 			global.fullscreen = struct.Fullscreen;
 			global.show_fps = struct.ShowFPS;
-			global.retro_music = struct.RetroMusic;
+			
+			global.volume_master = struct.VolumeMaster;
+			global.volume_music = struct.VolumeMusic;
+			global.volume_sfx = struct.VolumeSFX;
+			global.classic_music = struct.ClassicMusic;
 			
 			global.keybinds.up = struct.KeyUp;
 			global.keybinds.down = struct.KeyDown;
@@ -98,6 +110,9 @@ function load_options()
 		// Load New Options
 		load_options();
 	}
+	
+	// Load Audio Settings
+	set_audio_volume();
 }
 
 // --- Mobile ---

@@ -43,6 +43,7 @@ audio_options =
 	"Master",
 	"Music",
 	"SFX",
+	"Classic Music",
 	"Back",
 ];
 
@@ -60,6 +61,14 @@ can_choose_option = false;
 
 start_x = 2;
 start_y = 16;
+
+min_framerate = 60;
+max_framerate = 120;
+framerate_increment = 10;
+
+max_volume = 1.0;
+min_volume = 0.0;
+volume_increment = 0.1;
 
 enum Menu {
 	Options,
@@ -142,6 +151,9 @@ step = function()
 	// During SubMenus
 	if (can_choose_option)
 	{
+		// Get Input Direction
+		var input_direction = IotaGetInput("right_press") - IotaGetInput("left_press");
+		
 		if (current_menu == Menu.Video)
 		{
 			// Update Options
@@ -152,20 +164,12 @@ step = function()
 			// On Left/Right
 			if (IotaGetInput("left_press") || IotaGetInput("right_press"))
 			{
-				var input_direction = IotaGetInput("right_press") - IotaGetInput("left_press");
-			
 				switch (selected_option)
 				{
 					// Framerate
 					case 1:
-						if (input_direction > 0)
-						{
-							global.framerate++;
-						}
-						else if (input_direction < 0)
-						{
-							global.framerate--;
-						}
+						var new_framerate = (global.framerate + (input_direction * framerate_increment));
+						if (new_framerate >= min_framerate && new_framerate <= max_framerate) global.framerate = new_framerate;
 						break;
 				
 					default:
@@ -202,13 +206,55 @@ step = function()
 		}
 		else if (current_menu == Menu.Audio)
 		{
+			// Update Options
+			var volume_multiplier = 100;
+			audio_options[0] = $"Master: {round(global.volume_master * volume_multiplier)}";
+			audio_options[1] = $"Music: {round(global.volume_music * volume_multiplier)}";
+			audio_options[2] = $"SFX: {round(global.volume_sfx * volume_multiplier)}";
+			audio_options[3] = $"Classic Music: {global.classic_music ? on : off}";
+			
+			// On Left/Right
+			if (IotaGetInput("left_press") || IotaGetInput("right_press"))
+			{
+				switch (selected_option)
+				{
+					// Update Volume
+					
+					// Master
+					case 0:
+						var new_volume_master = (global.volume_master + (input_direction * volume_increment));
+						if (new_volume_master >= min_volume && new_volume_master <= max_volume) global.volume_master = new_volume_master;
+						set_audio_volume();
+						break;
+				
+					// Music
+					case 1:
+						var new_volume_music = (global.volume_music + (input_direction * volume_increment));
+						if (new_volume_music >= min_volume && new_volume_music <= max_volume) global.volume_music = new_volume_music;
+						set_audio_volume();
+						break;
+				
+					// SFX
+					case 2:
+						var new_volume_sfx = (global.volume_sfx + (input_direction * volume_increment));
+						if (new_volume_sfx >= min_volume && new_volume_sfx <= max_volume) global.volume_sfx = new_volume_sfx;
+						set_audio_volume();
+						break;
+				}
+			}
+			
 			// On Confirm
 			if (IotaGetInput("confirm"))
 			{
 				switch (selected_option)
 				{
-					// Back
+					// Classic Music
 					case 3:
+						global.classic_music = !global.classic_music;
+						break;
+					
+					// Back
+					case 4:
 						change_menu(Menu.Options);
 						save_options();
 						break;

@@ -5,7 +5,7 @@ draw_set_font(global.fnt_vcr_osd_mono);
 // Draw Credits
 
 text_colour = c_white;
-draw_text_colour(x, new_credits_y, "Rollin' Millie\n\nCreated by Snowman64\nMusic by River347",
+draw_text_colour(x, new_credits_y, $"Rollin' Millie {global.version}\n\nCreated by Snowman64\nMusic by River347",
 				text_colour, text_colour, text_colour, text_colour, 1);
 
 text_colour = yellow;

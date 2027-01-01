@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_audio_settings",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_audio_settings",
+  "parent":{
+    "name":"SubOptions",
+    "path":"folders/Scripts/Files/SubOptions.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

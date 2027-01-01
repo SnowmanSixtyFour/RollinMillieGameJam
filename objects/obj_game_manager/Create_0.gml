@@ -20,8 +20,15 @@ Additional assets are licensed under public
 domain, or the MIT license.
 */
 
-// Debug
+// Game Properties
+global.version = "0.2.0";
+global.mobile = (os_type == os_android or os_type == os_ios);
 
+// Platform
+global.gamejolt_release = false;
+global.steam_release = false;
+
+// Debug
 global.debug = false;
 
 // Set Groups
@@ -34,14 +41,18 @@ global.file =
 
 global.preset =
 {
-	// Options
+	// Video
 	width: 768,
 	height: 432,
 	fullscreen: false,
 	framerate: 60,
-	pixel_smoothing: false,
 	show_fps: false,
-	retro_music: false,
+	
+	// Audio
+	volume_master: 1.0,
+	volume_music: 1.0,
+	volume_sfx: 1.0,
+	classic_music: false,
 };
 
 global.keybinds =
@@ -62,10 +73,6 @@ global.virtual =
 	width: 256,
 	height: 144,
 };
-
-// Game Properties
-global.version = "0.2.0";
-global.mobile = (os_type == os_android or os_type == os_ios);
 
 // Set Default Values
 global.show_fps = false;
@@ -91,6 +98,10 @@ else
 // Level Data
 global.level_display_name = "Test Level";
 global.level_name = "test";
+
+// Load Audio Groups
+audio_group_load(ag_music);
+audio_group_load(ag_sfx);
 
 // Set Framerate
 global.time = new IotaClock();
