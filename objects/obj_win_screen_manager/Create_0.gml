@@ -54,12 +54,6 @@ else
 				ng_unlockmedal(96295);
 			}
 		}
-		if (global.gamejolt_release)
-		{
-			if (global.final_rank == "S")
-			{
-			}
-		}
 	}
 }
 save_file();

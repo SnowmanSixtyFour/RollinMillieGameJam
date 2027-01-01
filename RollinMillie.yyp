@@ -10,7 +10,6 @@
   },
   "defaultScriptType":1,
   "Folders":[
-    {"$GMFolder":"","%Name":"Newgrounds GMS2 API","folderPath":"folders/Plugins/Newgrounds GMS2 API.yy","name":"Newgrounds GMS2 API","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Music","folderPath":"folders/Music.yy","name":"Music","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Base","folderPath":"folders/Music/Base.yy","name":"Base","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"HD","folderPath":"folders/Music/HD.yy","name":"HD","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -23,6 +22,7 @@
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects/Level/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Managers","folderPath":"folders/Objects/Managers.yy","name":"Managers","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Plugins","folderPath":"folders/Plugins.yy","name":"Plugins","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Newgrounds GMS2 API","folderPath":"folders/Plugins/Newgrounds GMS2 API.yy","name":"Newgrounds GMS2 API","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Files","folderPath":"folders/Scripts/Files.yy","name":"Files","resourceType":"GMFolder","resourceVersion":"2.0",},

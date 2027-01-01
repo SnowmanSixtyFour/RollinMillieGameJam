@@ -14,7 +14,6 @@ are owned by their respective creators.
 */
 
 // HTML5 Releases
-global.gamejolt_release = false;
 global.newgrounds_release = false;
 
 // Set Groups

@@ -34,7 +34,7 @@ The game's code uses [GML](https://manual.gamemaker.io/lts/en/GameMaker_Language
 Play the game on [Newgrounds](https://www.newgrounds.com/portal/view/1070990), [itch.io](https://snowman64.itch.io/rollin-millie), or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 
 ### Achievements
-Do note that the <b>Game Jolt</b> release only supports trophies unlockable in 0.1.0.
+Do note that the <b>Game Jolt</b> release only supports achievements on PC, not web browsers.
 
 The itch.io build does not feature achievements at all. Achievements exclusive to future content and updates will remain impossible to unlock.
 
