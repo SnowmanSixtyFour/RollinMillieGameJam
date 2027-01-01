@@ -53,7 +53,7 @@ if (global.newgrounds_release)
 {
 	if (global.final_rank == "S")
 	{
-		ng_unlockmedal(96295);
+		// ng_unlockmedal();
 	}
 }
 
