@@ -45,6 +45,20 @@ else
 		)
 	{
 		global.best_rank = global.final_rank;
+		
+		// Achievements
+		if (global.newgrounds_release)
+		{
+			if (global.final_rank == "S")
+			{
+			}
+		}
+		if (global.gamejolt_release)
+		{
+			if (global.final_rank == "S")
+			{
+			}
+		}
 	}
 }
 save_file();

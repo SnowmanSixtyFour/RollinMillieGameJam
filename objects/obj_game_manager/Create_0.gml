@@ -39,7 +39,7 @@ global.keybinds =
 	left: vk_left,
 	right: vk_right,
 	confirm: vk_enter,
-	cancel: vk_escape,
+	cancel: vk_backspace,
 	jump: ord("Z"),
 	run: ord("X"),
 };
@@ -58,10 +58,10 @@ global.debug = false;
 
 global.in_level = false;
 
-global.hd_music = false;
-global.beat_tutorial = false;
-
 global.show_fps = false;
+global.hd_music = false;
+
+global.beat_tutorial = false;
 global.best_rank = "";
 
 // Game values

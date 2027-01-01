@@ -31,3 +31,8 @@ draw_text(selection_padding, (options_pos + (option_padding * selected_button + 
 draw_set_halign(fa_right);
 draw_text((global.virtual.width - selection_padding), (options_pos + (option_padding * selected_button + 1)), "-");
 draw_set_halign(fa_left);
+
+// Notice
+
+draw_text_colour(12, 100, $"Note: On browser, going\nback or exiting a level\nis {key_to_string(global.keybinds.cancel)}!",
+				gray, gray, gray, gray, 1);
