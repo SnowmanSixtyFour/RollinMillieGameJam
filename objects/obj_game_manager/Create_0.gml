@@ -81,6 +81,13 @@ restart_game();
 load_options();
 load_file();
 
+// Load API
+if (global.newgrounds_release)
+{
+	ng_connect("63558:n5qWWovz", "Itu7xDZBwDR9DOMONrkwyA==");
+	ng_initialize_medals_and_scoreboard();
+}
+
 // Load Assets
 var alphabet = " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]";
 global.fnt_press_start = font_add_sprite_ext(spr_font_press_start, alphabet, true, 0);

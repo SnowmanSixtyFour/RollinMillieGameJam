@@ -51,6 +51,7 @@ else
 		{
 			if (global.final_rank == "S")
 			{
+				ng_unlockmedal(96295);
 			}
 		}
 		if (global.gamejolt_release)

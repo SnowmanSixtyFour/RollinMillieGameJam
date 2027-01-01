@@ -34,14 +34,16 @@ The game's code uses [GML](https://manual.gamemaker.io/lts/en/GameMaker_Language
 Play the game on [Newgrounds](https://www.newgrounds.com/portal/view/1070990), [itch.io](https://snowman64.itch.io/rollin-millie), or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233).
 
 ### Achievements
-Do note that only the <b>Newgrounds</b> and <b>Game Jolt</b> releases support trophies and achievements obtainable in 0.1.0.
+Do note that the <b>Game Jolt</b> release only supports trophies unlockable in 0.1.0.
 
-The itch.io build does not feature any, and achievements exclusive to future content and updates will remain impossible to unlock.
+The itch.io build does not feature achievements at all. Achievements exclusive to future content and updates will remain impossible to unlock.
 
 Alternatively, download the game's PC and Mobile builds on [Steam](https://store.steampowered.com/app/5957010/Rollin_Millie/), [itch.io](https://snowman64.itch.io/rollin-millie) or [Game Jolt](https://gamejolt.com/games/rollin-millie/1071233). All achievements are unlockable in their latest versions.
 ## Credits
 - [Snowman64](https://github.com/SnowmanSixtyFour) - <b>Creator</b>, Programmer, Artist
 - [River347](https://river347.bandcamp.com/) - Musician
+### Plugins
+- [Newgrounds.io API](https://github.com/PsychoGoldfishNG/ngio-gms2-api)
 
 No AI was used in the making of this game.
 # Copyright
@@ -49,6 +51,7 @@ No AI was used in the making of this game.
 Created by Snowman64 2026. Source code is free to use and edit under its [license](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5?tab=License-1-ov-file).
 
 Its [Terms of Service](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5?tab=security-ov-file) and [Privacy Policy](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5?tab=security-ov-file) can be found in [security](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5?tab=security-ov-file).
-
+#### Open-Source Plugins
+- Newgrounds.io API created by [PsychoGoldfishNG](https://github.com/PsychoGoldfishNG), [AntonPetrochenko](https://github.com/AntonPetrochenko), [jefvel](https://github.com/jefvel), and [CookiebunnyToys](https://github.com/CookiebunnyToys).
 #### GameMaker
 GameMaker is owned by YoYo Games.
