@@ -14,7 +14,7 @@ are owned by their respective creators.
 */
 
 // HTML5 Releases
-global.newgrounds_release = false;
+global.newgrounds_release = true;
 
 // Set Groups
 
@@ -83,7 +83,7 @@ load_file();
 // Load API
 if (global.newgrounds_release)
 {
-	// ng_connect();
+	ng_connect("GAME ID", "ENCRYPTION KEY");
 	ng_initialize_medals_and_scoreboard();
 	ng_request_login();
 }
