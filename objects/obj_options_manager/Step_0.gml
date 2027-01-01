@@ -41,8 +41,14 @@ if (keyboard_check_pressed(global.keybinds.confirm))
 		}
 	}
 	
-	// Back
+	// Hard Mode
 	if (selected_button == 2)
+	{
+		global.hard_mode = !global.hard_mode;
+	}
+	
+	// Back
+	if (selected_button == 3)
 	{
 		leave_options();
 	}

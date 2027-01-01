@@ -12,23 +12,6 @@ function restart_game()
 	global.has_rank = true;
 }
 
-function best_rank_valid()
-{
-	if (global.best_rank != "S"
-		and global.best_rank != "A"
-		and global.best_rank != "B"
-		and global.best_rank != "C"
-		and global.best_rank != "D"
-		and global.best_rank != "F")
-	{
-		global.best_rank = "";
-		save_file();
-		
-		return false;
-	}
-	else return true;
-}
-
 function set_fullscreen(fullscreen)
 {
 	window_set_fullscreen(fullscreen);

@@ -4,7 +4,7 @@
 </a>
 </div>
 <br>
-<a href="https://github.com/SnowmanSixtyFour/RollinMillieGameJam/releases"><img src="https://img.shields.io/badge/0.1.0-000000" height="28" alt="Version"></a>
+<a href="https://github.com/SnowmanSixtyFour/RollinMillieGameJam/releases"><img src="https://img.shields.io/badge/0.1.1-000000" height="28" alt="Version"></a>
 <a href="https://gamemaker.io"><img src="https://img.shields.io/badge/GameMaker-000?logo=gamemaker&logoColor=fff" height="28" alt="GameMaker"></a>
 <a href="https://manual.gamemaker.io/lts/en/GameMaker_Language.htm"><img src="https://img.shields.io/badge/GML-&logoColor=fff" height="28" alt="GML"></a>
 <a href="https://www.gnu.org/licenses/gpl-3.0.en.html"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" height="28" alt="GNU General Public License v3.0"></a>
@@ -17,7 +17,7 @@
 ## About
 Made for a game jam in just a week, Rollin' Millie is an addictive game that'll be sure to keep you replaying levels for the best score.
 
-<div align="center"><a href="https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5"><img src="Repository/Doc/media.png" alt="Media"></a></div>
+<div align="center"><a href="https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.X-html5"><img src="Repository/Doc/media.png" alt="Media"></a></div>
 
 ### Features
 - High-speed singleplayer action, in a winter-themed campaign
@@ -50,7 +50,7 @@ No AI was used in the making of this game.
 #### Rollin' Millie
 Created by Snowman64 2026. Source code is free to use and edit under its [license](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5?tab=License-1-ov-file).
 
-Its [Terms of Service](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5?tab=security-ov-file) and [Privacy Policy](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5?tab=security-ov-file) can be found in [security](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.0-html5?tab=security-ov-file).
+Its [Terms of Service](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.X-html5?tab=security-ov-file) and [Privacy Policy](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.X-html5?tab=security-ov-file) can be found in [security](https://github.com/SnowmanSixtyFour/RollinMillieGameJam/tree/0.1.X-html5?tab=security-ov-file).
 #### Open-Source Plugins
 - Newgrounds.io API created by [PsychoGoldfishNG](https://github.com/PsychoGoldfishNG), [AntonPetrochenko](https://github.com/AntonPetrochenko), [jefvel](https://github.com/jefvel), and [CookiebunnyToys](https://github.com/CookiebunnyToys).
 #### GameMaker

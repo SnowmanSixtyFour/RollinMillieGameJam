@@ -1,5 +1,8 @@
 global.in_level = false;
 
+// Load Save
+load_file();
+
 // Variables
 background_position = 0;
 background_move_speed = 0.5;

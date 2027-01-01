@@ -14,7 +14,7 @@ are owned by their respective creators.
 */
 
 // HTML5 Releases
-global.newgrounds_release = true;
+global.newgrounds_release = false;
 
 // Set Groups
 
@@ -52,18 +52,24 @@ global.virtual =
 // Set Global Variables
 
 // Game Properties
-global.version = "0.1.0";
+global.version = "0.1.1";
 global.debug = false;
 
 global.in_level = false;
 
+// --- Initialize Data ---
+
+// Options
 global.show_fps = false;
 global.hd_music = false;
+global.hard_mode = false;
 
+// Save File
 global.beat_tutorial = false;
 global.best_rank = "";
 
-// Game values
+// --- Set Variables ---
+
 global.score = 0;
 
 global.present_score = 100;

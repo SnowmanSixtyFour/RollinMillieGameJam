@@ -20,21 +20,30 @@ function save_file()
 
 function load_file()
 {
-	var new_buffer = buffer_load(savefile);
-	if (new_buffer != -1)
+	try
 	{
-		var json = buffer_read(new_buffer, buffer_string);
-		var save_data = json_parse(json);
+		var new_buffer = buffer_load(savefile);
+		if (new_buffer != -1)
+		{
+			var json = buffer_read(new_buffer, buffer_string);
+			var save_data = json_parse(json);
 		
-		// Load Save File
-		global.beat_tutorial = save_data.beat_tutorial;
-		global.best_rank = save_data.best_rank;
+			// Load Save File
+			global.beat_tutorial = save_data.beat_tutorial;
+			global.best_rank = save_data.best_rank;
 		
-		buffer_delete(new_buffer);
+			buffer_delete(new_buffer);
+		}
+	
+		// Write New Save File
+		else
+		{
+			save_file();
+		}
 	}
 	
-	// Write New Save File
-	else
+	// Invalid Save File
+	catch (e)
 	{
 		save_file();
 	}

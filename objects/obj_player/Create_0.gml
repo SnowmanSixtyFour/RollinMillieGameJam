@@ -89,8 +89,17 @@ function finish_level()
 		// If player was not hit
 		if (!global.hit_at_all)
 		{
-			// Perfect S rank
-			rank = "S";
+			// S Rank
+			if (!global.hard_mode)
+			{
+				rank = "S";
+			}
+			
+			// S+ Rank (Hard)
+			else
+			{
+				rank = "S+";
+			}
 		}
 		
 		// If player was hit
@@ -123,7 +132,6 @@ function finish_level()
 	}
 	
 	global.final_rank = rank;
-	
 	room_goto(rm_win_screen);
 }
 

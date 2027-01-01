@@ -1,3 +1,6 @@
+// Load Settings
+load_options();
+
 // BG
 
 bg_colour = #5501AB;
@@ -17,7 +20,7 @@ disabled = "OFF";
 // Options
 
 selected_button = 0;
-max_buttons = 3;
+max_buttons = 4;
 
 selection_padding = 12;
 

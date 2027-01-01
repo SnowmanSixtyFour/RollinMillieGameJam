@@ -13,7 +13,7 @@ if (!selecting)
 	draw_text(1, bottom_of_screen, string(global.version));
 	
 	draw_set_halign(fa_right);
-	draw_text(global.virtual.width - 1, bottom_of_screen - 15, "SNOWMAN64 2026\nMusic by RIVER347");
+	draw_text(global.virtual.width - 1, bottom_of_screen - 15, "Snowman64 2026-2027\nMusic by River347");
 	draw_set_halign(fa_left);
 }
 
@@ -39,7 +39,7 @@ else
 	draw_text((global.virtual.width / 2), options_pos + (padding * 2), "Options");
 	
 	draw_set_halign(fa_left);
-	if (best_rank_valid()) draw_text((global.virtual.width - 28), options_pos, $"[{global.best_rank}]");
+	if (global.best_rank != "") draw_text((global.virtual.width - 28), options_pos, $"[{global.best_rank}]");
 	
 	// Selection
 	draw_text(selection_padding, (options_pos + (padding * selected_button + 1)), "-");
