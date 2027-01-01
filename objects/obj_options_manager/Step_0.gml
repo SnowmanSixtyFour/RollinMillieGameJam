@@ -21,21 +21,14 @@ if (keyboard_check_pressed(vk_up))
 // On Button Selected
 if (keyboard_check_pressed(global.keybinds.confirm))
 {
-	// Fullscreen
-	if (selected_button == 0)
-	{
-		global.fullscreen = !global.fullscreen;
-		set_fullscreen(global.fullscreen);
-	}
-	
 	// FPS
-	if (selected_button == 1)
+	if (selected_button == 0)
 	{
 		global.show_fps = !global.show_fps;
 	}
 	
 	// HD Music
-	if (selected_button == 2)
+	if (selected_button == 1)
 	{
 		if (global.best_rank == "S" or global.best_rank == "A")
 		{
@@ -45,7 +38,7 @@ if (keyboard_check_pressed(global.keybinds.confirm))
 	}
 	
 	// Back
-	if (selected_button == 3)
+	if (selected_button == 2)
 	{
 		leave_options();
 	}

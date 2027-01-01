@@ -9,8 +9,8 @@
   },
   "name":"ts_collision",
   "out_columns":2,
-  "out_tilehborder":2,
-  "out_tilevborder":2,
+  "out_tilehborder":1,
+  "out_tilevborder":1,
   "parent":{
     "name":"Tilesets",
     "path":"folders/Tilesets.yy",

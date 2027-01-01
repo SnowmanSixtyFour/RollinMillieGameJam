@@ -28,11 +28,6 @@ if (!selecting)
 		draw_text((global.virtual.width / 2), below_logo, start_string);
 		draw_set_halign(fa_left);
 	}
-	
-	if (global.mobile)
-	{
-		if (best_rank_valid()) draw_text(1, bottom_of_screen - 15, $"Best Rank: {global.best_rank}");
-	}
 }
 else
 {
@@ -42,7 +37,6 @@ else
 		level_button_colour, level_button_colour, level_button_colour, level_button_colour, true);
 	draw_text((global.virtual.width / 2), options_pos + padding, "Tutorial");
 	draw_text((global.virtual.width / 2), options_pos + (padding * 2), "Options");
-	draw_text((global.virtual.width / 2), options_pos + (padding * 3), "Quit");
 	
 	draw_set_halign(fa_left);
 	if (best_rank_valid()) draw_text((global.virtual.width - 28), options_pos, $"[{global.best_rank}]");

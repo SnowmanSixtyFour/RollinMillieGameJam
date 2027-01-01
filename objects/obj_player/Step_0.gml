@@ -1,31 +1,7 @@
 // Move Player
 
-if (global.mobile)
-{
-	if (instance_exists(obj_mobile_gui) && obj_mobile_gui.using)
-	{
-		var input = obj_mobile_gui.get_input();
-		var radius = 0.5;
-		
-		if (input.x > radius) horiz_move = 1;
-		else if (input.x < -radius) horiz_move = -1;
-		else horiz_move = 0;
-		
-		if (input.y > radius) vert_move = 1;
-		else if (input.y < -radius) vert_move = -1;
-		else vert_move = 0;
-	}
-	else
-	{
-		horiz_move = 0;
-		vert_move = 0;
-	}
-}
-else
-{
-	horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
-	vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
-}
+horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
+vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
 
 var collisions =
 [
@@ -68,32 +44,16 @@ if (!(horiz_move != 0 or vert_move != 0))
 // If can move
 if (!grabbed_present)
 {
-	if (!global.mobile)
-	{
-		move_and_collide(
-		horiz_move * move_speed,
-		vert_move * move_speed,
-		collisions,
-		undefined,
-		undefined,
-		undefined,
-		move_speed,
-		move_speed
-		);
-	}
-	else
-	{
-		move_and_collide(
-		horiz_move * mobile_move_speed,
-		vert_move * mobile_move_speed,
-		collisions,
-		undefined,
-		undefined,
-		undefined,
-		mobile_move_speed,
-		mobile_move_speed
-		);
-	}
+	move_and_collide(
+	horiz_move * move_speed,
+	vert_move * move_speed,
+	collisions,
+	undefined,
+	undefined,
+	undefined,
+	move_speed,
+	move_speed
+	);
 }
 
 // Grabbed Present

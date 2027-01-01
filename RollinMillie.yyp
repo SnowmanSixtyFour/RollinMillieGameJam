@@ -64,7 +64,6 @@
     {"id":{"name":"obj_level_manager","path":"objects/obj_level_manager/obj_level_manager.yy",},},
     {"id":{"name":"obj_lvl_background","path":"objects/obj_lvl_background/obj_lvl_background.yy",},},
     {"id":{"name":"obj_lvl_foreground","path":"objects/obj_lvl_foreground/obj_lvl_foreground.yy",},},
-    {"id":{"name":"obj_mobile_gui","path":"objects/obj_mobile_gui/obj_mobile_gui.yy",},},
     {"id":{"name":"obj_options_manager","path":"objects/obj_options_manager/obj_options_manager.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_snowball","path":"objects/obj_snowball/obj_snowball.yy",},},

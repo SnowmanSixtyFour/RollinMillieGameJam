@@ -1,11 +1,9 @@
 /*
 Rollin' Millie
+0.1.0 HTML5 Port
 
 Created by Snowman64
 Music by River347
-
-Made for Week Week Jam #3
-https://itch.io/jam/week-week-jam-3
 
 Assets Used
 Key Value to String - u/thatsmytrunks
@@ -15,13 +13,11 @@ All non-code assets (such as art and music)
 are owned by their respective creators.
 */
 
-// Set Groups
+// HTML5 Releases
+global.gamejolt_release = false;
+global.newgrounds_release = false;
 
-global.file =
-{
-	options: "options.json",
-	save: "save.json"
-};
+// Set Groups
 
 global.preset =
 {
@@ -60,11 +56,13 @@ global.virtual =
 global.version = "0.1.0";
 global.debug = false;
 
-global.mobile = false; // Mobile build
 global.in_level = false;
 
-// Flags for events
-global.hd_music_toggled = false;
+global.hd_music = false;
+global.beat_tutorial = false;
+
+global.show_fps = false;
+global.best_rank = "";
 
 // Game values
 global.score = 0;
@@ -82,10 +80,6 @@ restart_game();
 // Load Data
 load_options();
 load_file();
-
-// Set Window Properties
-window_set_size(global.width, global.height);
-window_center();
 
 // Load Assets
 var alphabet = " 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!;%:?*()_+-=.,/|'@#$^&{}[]";

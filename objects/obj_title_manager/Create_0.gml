@@ -11,18 +11,14 @@ below_logo = 86;
 options_pos = 80;
 padding = 16;
 
-selection_padding = 40;
+selection_padding = 44;
 
-if (!global.mobile) start_string = $"Press {key_to_string(global.keybinds.confirm)} to Start!";
-else  start_string = "Tap to Start!";
+start_string = $"Press {key_to_string(global.keybinds.confirm)} to Start!";
 
 // Buttons
 selected_button = 0;
-max_buttons = 3;
+max_buttons = 2;
 selecting = false;
-
-level = rm_lvl_winter;
-tutorial = rm_lvl_tutorial;
 
 if (global.beat_tutorial) level_button_colour = c_white;
 else level_button_colour = #ABABAB;
