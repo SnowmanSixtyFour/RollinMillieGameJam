@@ -1,5 +1,6 @@
 // Load Settings
 load_options();
+load_file(); // Make sure rank is valid for HD Music
 
 // BG
 
@@ -28,6 +29,7 @@ options_pos = 32;
 option_padding = 16;
 
 gray = #ABABAB;
+new_red = #FF5555;
 
 if (global.best_rank == "S" or global.best_rank == "A") hd_music_colour = c_white;
 else hd_music_colour = gray;

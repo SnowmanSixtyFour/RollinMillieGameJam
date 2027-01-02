@@ -31,7 +31,22 @@ if (global.stamina > 0)
 {
 	if (horiz_move != 0 or vert_move != 0)
 	{
-		if (keyboard_check(global.keybinds.run) || obj_mobile_gui.running)
+		try
+		{
+			if (object_exists(obj_mobile_gui))
+			{
+				mobile_running = obj_mobile_gui.running;
+			}
+			else
+			{
+				mobile_running = false;
+			}
+		}
+		catch (e)
+		{
+		}
+		
+		if (keyboard_check(global.keybinds.run) || mobile_running)
 		{
 			set_running();
 		

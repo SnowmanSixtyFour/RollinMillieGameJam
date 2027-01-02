@@ -39,7 +39,7 @@ else
 	draw_text((global.virtual.width / 2), options_pos + (padding * 2), "Options");
 	
 	draw_set_halign(fa_left);
-	if (global.best_rank != "") draw_text((global.virtual.width - 28), options_pos, $"[{global.best_rank}]");
+	if (best_rank_exists()) draw_text((global.virtual.width - 28), options_pos, $"[{global.best_rank}]");
 	
 	// Selection
 	draw_text(selection_padding, (options_pos + (padding * selected_button + 1)), "-");

@@ -1,4 +1,4 @@
-savefile = "RollinMillie/save.json";
+savefile = "save.json";
 
 function save_file()
 {

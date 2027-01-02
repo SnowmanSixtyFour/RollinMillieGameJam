@@ -70,6 +70,10 @@ global.hard_mode = false;
 global.beat_tutorial = false;
 global.best_rank = "";
 
+// Load Data
+load_options();
+load_file();
+
 // --- Set Variables ---
 
 global.score = 0;

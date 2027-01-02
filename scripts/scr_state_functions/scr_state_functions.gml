@@ -33,6 +33,18 @@ function stop_music(music)
 	}
 }
 
+function best_rank_exists()
+{
+	// Make sure best rank actually exists
+	if (global.best_rank != ""
+		&& global.best_rank != undefined
+		&& global.best_rank != noone)
+	{
+		return true;
+	}
+	else return false;
+}
+
 /// @desc Returns a string for a virtual keyboard key
 /// @param KeyValue
 function key_to_string(argument0){

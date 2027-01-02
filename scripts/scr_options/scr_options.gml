@@ -1,4 +1,4 @@
-optionsfile = "RollinMillie/options.json";
+optionsfile = "options.json";
 
 function save_options()
 {

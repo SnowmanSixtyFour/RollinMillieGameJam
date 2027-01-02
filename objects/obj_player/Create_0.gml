@@ -3,6 +3,8 @@
 horiz_move = 0;
 vert_move = 0;
 
+mobile_running = false;
+
 walk_speed = 1;
 run_speed = 2;
 walk_anim_speed = 9;
