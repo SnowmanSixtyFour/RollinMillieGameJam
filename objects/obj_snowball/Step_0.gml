@@ -1,3 +1,15 @@
+// After Image
+if (global.hard_mode)
+{
+	timer++;
+	if (timer >= time_until_next_afterimage)
+	{
+		timer = 0;
+	
+		instance_create_depth(x, y, (depth + 1), obj_snowball_afterimage);
+	}
+}
+
 // Disappear after hitting player
 if (place_meeting(x, y, obj_player))
 {

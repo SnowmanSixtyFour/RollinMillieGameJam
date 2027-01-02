@@ -35,9 +35,22 @@ secret_room = rm_lvl_test;
 
 mobile_move_speed = walk_speed;
 
+afterimage_visible = false;
+afterimage_timer = 0;
+time_until_next_afterimage = 5;
+
 // Sprite Variables
 x_scale = 1;
 depth = -10;
+
+// Hard Mode
+if (global.hard_mode)
+{
+	if (global.has_rank)
+	{
+		instance_create_depth(x + 100, y - 150, depth - 1, obj_sideprofile);
+	}
+}
 
 // Camera
 
@@ -135,6 +148,14 @@ function finish_level()
 	
 	global.final_rank = rank;
 	room_goto(rm_win_screen);
+}
+
+function die()
+{
+	// ng_unlockmedal(MEDAL);
+	
+	audio_stop_all();
+	room_goto(rm_title);
 }
 
 // Animations

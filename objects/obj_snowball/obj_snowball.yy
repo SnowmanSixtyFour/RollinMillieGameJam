@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_snowball",
-    "path":"sprites/spr_snowball/spr_snowball.yy",
+    "name":"spr_snowball1",
+    "path":"sprites/spr_snowball1/spr_snowball1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

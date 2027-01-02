@@ -1,4 +1,5 @@
 global.in_level = false;
+global.has_rank = true;
 
 // Variables
 background_position = 0;

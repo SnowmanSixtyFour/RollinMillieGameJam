@@ -1,7 +1,3 @@
-// Load Settings
-load_options();
-load_file(); // Make sure rank is valid for HD Music
-
 // BG
 
 bg_colour = #5501AB;

@@ -1,3 +1,18 @@
+// After Image
+afterimage_timer++;
+if (afterimage_timer >= time_until_next_afterimage)
+{
+	afterimage_timer = 0;
+	
+	if (afterimage_visible) instance_create_depth(x, y, (depth + 1), obj_player_afterimage);
+}
+
+// Touching Side Profile
+if (place_meeting(x, y, obj_sideprofile))
+{
+	die();
+}
+
 // Move Player
 
 // PC Controls
@@ -48,24 +63,31 @@ if (global.stamina > 0)
 		
 		if (keyboard_check(global.keybinds.run) || mobile_running)
 		{
+			afterimage_visible = true;
+			
 			set_running();
-		
 			deplete_stamina();
 		}
 		else
 		{
+			afterimage_visible = false;
+			
 			set_walking();
 		}
 	}
 }
 else
 {
+	afterimage_visible = false;
+	
 	set_walking();
 }
 
 // Recover stamina if not moving
 if (!(horiz_move != 0 or vert_move != 0))
 {
+	afterimage_visible = false;
+	
 	recover_stamina();
 }
 
@@ -95,6 +117,8 @@ else
 // Grabbed Present
 if (grabbed_present)
 {
+	afterimage_visible = false;
+	
 	set_sprite(spr_millie_collect);
 }
 
