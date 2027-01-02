@@ -1,6 +1,14 @@
 // Music
-if (global.hd_music) play_music(mus_title_hd);
-else play_music(mus_title);
+if (global.hd_music)
+{
+	stop_music(mus_title);
+	play_music(mus_title_hd);
+}
+else
+{
+	stop_music(mus_title_hd);
+	play_music(mus_title);
+}
 
 // BG
 

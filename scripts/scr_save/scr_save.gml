@@ -1,5 +1,8 @@
 savefile = "save.json";
 
+global.beat_tutorial = false;
+global.best_rank = "";
+
 function save_file()
 {
 	// Write Save File
@@ -29,8 +32,8 @@ function load_file()
 			var save_data = json_parse(json);
 		
 			// Load Save File
-			global.beat_tutorial = save_data.beat_tutorial;
-			global.best_rank = save_data.best_rank;
+			if (variable_struct_exists(save_data, "beat_tutorial")) global.beat_tutorial = save_data.beat_tutorial;
+			if (variable_struct_exists(save_data, "best_rank")) global.best_rank = save_data.best_rank;
 		
 			buffer_delete(new_buffer);
 		}

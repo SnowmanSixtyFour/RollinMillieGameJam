@@ -1,5 +1,9 @@
 optionsfile = "options.json";
 
+global.show_fps = false;
+global.hd_music = false;
+global.hard_mode = false;
+
 function save_options()
 {
 	// Write Options

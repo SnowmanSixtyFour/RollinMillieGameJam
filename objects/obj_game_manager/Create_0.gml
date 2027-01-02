@@ -61,15 +61,6 @@ global.in_level = false;
 
 // --- Initialize Data ---
 
-// Options
-global.show_fps = false;
-global.hd_music = false;
-global.hard_mode = false;
-
-// Save File
-global.beat_tutorial = false;
-global.best_rank = "";
-
 // Load Data
 load_options();
 load_file();

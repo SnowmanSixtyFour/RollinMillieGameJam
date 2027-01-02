@@ -24,7 +24,11 @@ fade_time = 10 * 1000; // Time to fade out music for
 // Play Music
 if (has_rank)
 {
-	audio_stop_all()
+	stop_music(mus_level);
+	stop_music(mus_level_hd);
+	
+	if (!global.hd_music) play_music(mus_title);
+	else play_music(mus_title_hd);
 }
 
 // Save
@@ -36,14 +40,21 @@ else
 {
 	// This logic is TERRIBLE, I know, but it's for the game jam
 	
-	if (
-		(global.best_rank == "S" and global.final_rank == "S+")
-		or (global.best_rank == "A" and global.final_rank == "S")
-		or (global.best_rank == "B" and global.final_rank == "A")
-		or (global.best_rank == "C" and global.final_rank == "B")
-		or (global.best_rank == "D" and global.final_rank == "C")
-		or (global.best_rank == "F" and global.final_rank == "D")
-		)
+	if (global.best_rank != "")
+	{
+		if (
+			(global.best_rank == "S" and global.final_rank == "S+")
+			or (global.best_rank == "A" and global.final_rank == "S")
+			or (global.best_rank == "B" and global.final_rank == "A")
+			or (global.best_rank == "C" and global.final_rank == "B")
+			or (global.best_rank == "D" and global.final_rank == "C")
+			or (global.best_rank == "F" and global.final_rank == "D")
+			)
+		{
+			global.best_rank = global.final_rank;
+		}
+	}
+	else
 	{
 		global.best_rank = global.final_rank;
 	}
@@ -55,16 +66,17 @@ if (global.newgrounds_release)
 	// S Rank Achievement
 	if (global.final_rank == "S")
 	{
-		ng_unlockmedal(MEDAL);
+		// ng_unlockmedal(MEDAL);
 	}
 	
 	// S+ Rank Achievement
 	else if (global.final_rank == "S+")
 	{
-		ng_unlockmedal(MEDAL);
+		// ng_unlockmedal(MEDAL);
 	}
 }
 
+// Save Data
 save_file();
 
 // Functions
