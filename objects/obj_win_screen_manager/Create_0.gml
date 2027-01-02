@@ -63,16 +63,19 @@ else
 // Winning Achievements
 if (global.newgrounds_release)
 {
-	// S Rank Achievement
-	if (global.final_rank == "S")
+	if (has_rank)
 	{
-		// ng_unlockmedal(MEDAL);
-	}
+		// S Rank Achievement
+		if (global.final_rank == "S")
+		{
+			// ng_unlockmedal(MEDAL);
+		}
 	
-	// S+ Rank Achievement
-	else if (global.final_rank == "S+")
-	{
-		// ng_unlockmedal(MEDAL);
+		// S+ Rank Achievement
+		if (global.final_rank == "S+")
+		{
+			// ng_unlockmedal(MEDAL);
+		}
 	}
 }
 
