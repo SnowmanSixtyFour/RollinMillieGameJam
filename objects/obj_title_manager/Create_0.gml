@@ -16,7 +16,8 @@ padding = 16;
 
 selection_padding = 44;
 
-start_string = $"Press {key_to_string(global.keybinds.confirm)} to Start!";
+if (!global.mobile) start_string = $"Press {key_to_string(global.keybinds.confirm)} to Start!";
+else start_string = "Tap Anywhere to Start!";
 
 // Buttons
 selected_button = 0;

@@ -1,3 +1,6 @@
+// Mobile
+if (global.mobile) instance_create_depth(x, y, depth, obj_mobile_gui);
+
 // Text
 
 display_score = "";

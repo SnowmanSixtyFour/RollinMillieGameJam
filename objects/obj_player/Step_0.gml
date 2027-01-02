@@ -1,7 +1,20 @@
 // Move Player
 
-horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
-vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
+// PC Controls
+if (!global.mobile)
+{
+	horiz_move = keyboard_check(global.keybinds.right) - keyboard_check(global.keybinds.left);
+	vert_move = keyboard_check(global.keybinds.down) - keyboard_check(global.keybinds.up);
+}
+
+// Mobile Controls
+else
+{
+	var stick_deadzone = 0.25;
+	
+	horiz_move = abs(obj_mobile_gui.stick_x) > stick_deadzone ? sign(obj_mobile_gui.stick_x) : 0;
+	vert_move = abs(obj_mobile_gui.stick_y) > stick_deadzone ? sign(obj_mobile_gui.stick_y) : 0;
+}
 
 var collisions =
 [
@@ -18,7 +31,7 @@ if (global.stamina > 0)
 {
 	if (horiz_move != 0 or vert_move != 0)
 	{
-		if (keyboard_check(global.keybinds.run))
+		if (keyboard_check(global.keybinds.run) || obj_mobile_gui.running)
 		{
 			set_running();
 		

@@ -8,16 +8,16 @@ Made for Week Week Jam #3
 Playtesters
 River347
 Hazel.xml
-Maple2n3e
 
 Special Thanks
 u/thatsmytrunks - Key Value Script
 GameMaker - Engine & Tutorials
 
-Press F3 to mess with debug mode!
-
 NO GENERATIVE AI WAS USED
 IN THE MAKING OF THIS GAME.";
+
+if (!global.mobile) additional_line = "Press F3 to mess with debug mode!";
+else additional_line = "You're the coolest, mobile user!";
 
 // You're the coolest, Android user!
 

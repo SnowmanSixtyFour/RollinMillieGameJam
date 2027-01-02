@@ -8,6 +8,9 @@ background_position += background_move_speed;
 // Rotate Circle
 circle_rotation += circle_rotation_speed;
 
+// Mobile (Skip Options)
+if (global.mobile) if (mouse_check_button_pressed(mb_left)) room_goto(rm_lvl_winter);
+
 if (!selecting)
 {
 	// Press Start Timer

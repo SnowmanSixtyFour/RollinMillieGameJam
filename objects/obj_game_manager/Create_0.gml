@@ -6,6 +6,7 @@ Created by Snowman64
 Music by River347
 
 Assets Used
+Newgrounds.io API - PsychoGoldfishNG, AntonPetrochenko, jefvel, CookiebunnyToys
 Key Value to String - u/thatsmytrunks
 
 Code is licensed under the GNU GPL v3.0.
@@ -15,6 +16,7 @@ are owned by their respective creators.
 
 // HTML5 Releases
 global.newgrounds_release = false;
+global.mobile = (os_type == os_android || os_type == os_ios);
 
 // Set Groups
 
